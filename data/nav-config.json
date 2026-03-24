@@ -1,0 +1,41 @@
+{
+  "siteName": "BSE3702 Study Guide",
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "path": "index.html",
+      "type": "core"
+    },
+    {
+      "id": "study-map",
+      "title": "Study Map",
+      "path": "study-map.html",
+      "type": "core"
+    },
+    {
+      "id": "flashcards",
+      "title": "Flashcards",
+      "path": "flashcards.html",
+      "type": "core"
+    },
+    {
+      "id": "last-minute-review",
+      "title": "Last-Minute Review",
+      "path": "last-minute-review.html",
+      "type": "core"
+    },
+    {
+      "id": "sample-questions",
+      "title": "Sample Questions",
+      "path": "sample-questions.html",
+      "type": "core"
+    },
+    {
+      "id": "practice-exams",
+      "title": "Practice Exams",
+      "path": "practice-exams.html",
+      "type": "core"
+    }
+  ]
+}

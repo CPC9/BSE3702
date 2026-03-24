@@ -1,0 +1,469 @@
+{
+  "examId": "practice-exam-2",
+  "title": "Practice Exam 2",
+  "description": "Practice exam covering Lectures 2, 5, 8 (focus) with cross-coverage of all BSE3702 topics.",
+  "focusAreas": [
+    "Horizontal Boundaries",
+    "Economies of Scale",
+    "Diseconomies of Scale",
+    "U-Shaped Cost Curve",
+    "L-Shaped Cost Curve",
+    "Economies of Scope",
+    "Property Rights Theory",
+    "Vertical Integration",
+    "Asset Ownership and Control",
+    "Technical Efficiency vs Agency Efficiency",
+    "Tapered Integration",
+    "Franchising",
+    "Strategic Alliances and Joint Ventures",
+    "Strategic Commitment",
+    "Sources of Commitment",
+    "Strategic Complements and Substitutes",
+    "Tough and Soft Commitments",
+    "Direct and Strategic Effects",
+    "Flexibility and Real Options",
+    "Dynamic Price Competition",
+    "Tit-for-Tat and Grim Trigger Strategies",
+    "Folk Theorem",
+    "Focal Points",
+    "Coordination in Oligopoly"
+  ],
+  "questions": [
+    {
+      "id": "practice-exam-2-q-001",
+      "type": "multiple-choice",
+      "question": "According to Lecture 2, what is the formal condition for economies of scale to exist?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Marginal cost equals average cost" },
+        { "id": "b", "text": "Marginal cost is less than average cost (MC < AC)" },
+        { "id": "c", "text": "Average cost is rising as output increases" },
+        { "id": "d", "text": "Total fixed costs exceed total variable costs" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Economies of scale exist when MC < AC, which means every additional unit produced pulls the average cost down. When MC = AC, average cost is at its minimum (minimum efficient scale). When MC > AC, diseconomies of scale are present."
+    },
+    {
+      "id": "practice-exam-2-q-002",
+      "type": "multiple-choice",
+      "question": "The L-shaped average cost curve, supported by empirical studies including Vinod Gupta's analysis of 29 Indian manufacturing industries, implies which of the following?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Every industry has a unique optimal firm size where diseconomies eventually set in" },
+        { "id": "b", "text": "Average cost falls sharply at low output and then levels off, with no significant upturn" },
+        { "id": "c", "text": "Firms below the minimum efficient scale always have higher average costs than large firms" },
+        { "id": "d", "text": "Diseconomies of scale are stronger in capital-intensive industries than in service industries" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The L-shaped average cost curve drops sharply from high costs at low output (where fixed costs are spread thinly) but then flattens across a wide range rather than rising again. Gupta found 18 of 29 Indian manufacturing industries showed this pattern. This implies there is no natural upper bound on efficient firm size in these industries."
+    },
+    {
+      "id": "practice-exam-2-q-003",
+      "type": "multiple-choice",
+      "question": "The Motorola case study in Lecture 2 is used to illustrate which concept?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Economies of scope from diversification into new product lines" },
+        { "id": "b", "text": "Diseconomies of scale — rapid growth can raise average costs through bureaucracy and coordination failures" },
+        { "id": "c", "text": "The L-shaped cost curve prevailing in the technology industry" },
+        { "id": "d", "text": "Minimum efficient scale in microprocessor manufacturing" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Despite growing revenues from $10 billion (1989) to $37 billion (2000), Motorola's Fortune 500 ranking fell from 24th to 109th and profit dropped from $1.8 billion to $1.3 billion, illustrating how rapid organisational growth can trigger diseconomies of scale through bureaucracy, complacency, and rising coordination costs."
+    },
+    {
+      "id": "practice-exam-2-q-004",
+      "type": "multiple-choice",
+      "question": "Which of the following correctly states the economies of scope inequality as presented in Lecture 2?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "TC(Q_X, Q_Y) > TC(Q_X, 0) + TC(0, Q_Y)" },
+        { "id": "b", "text": "TC(Q_X, 0) < TC(Q_X, Q_Y) + TC(0, Q_Y)" },
+        { "id": "c", "text": "TC(Q_X, Q_Y) < TC(Q_X, 0) + TC(0, Q_Y)" },
+        { "id": "d", "text": "TC(Q_X, Q_Y) = TC(Q_X, 0) × TC(0, Q_Y)" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "Economies of scope exist when the joint cost of producing both goods is strictly less than the sum of the standalone costs. If TC(Q_X, Q_Y) < TC(Q_X, 0) + TC(0, Q_Y), joint production saves cost relative to specialisation, confirming scope economies."
+    },
+    {
+      "id": "practice-exam-2-q-005",
+      "type": "multiple-choice",
+      "question": "Haidilao's set lunch offering is used in Lecture 2 as an example of which concept?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Diseconomies of scale arising from capacity overload during peak hours" },
+        { "id": "b", "text": "Economies of scope exploited by using idle capacity to serve an additional market segment" },
+        { "id": "c", "text": "Minimum efficient scale in the restaurant industry" },
+        { "id": "d", "text": "The U-shaped cost curve reaching its minimum at lunch service volume" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Haidilao's set lunch uses capacity (kitchen, staff, premises) that would otherwise sit idle between dinner services. The incremental cost of the lunch offering is low because fixed costs are already borne for evening operations, illustrating economies of scope through shared inputs."
+    },
+    {
+      "id": "practice-exam-2-q-006",
+      "type": "short-answer",
+      "question": "Distinguish between the U-shaped and L-shaped long-run average cost curves. Which does empirical evidence more strongly support, and what is the strategic implication of the L-shaped curve?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "hard",
+      "correctAnswer": "The U-shaped curve predicts costs decline then rise, implying a unique minimum efficient scale and an optimal firm size. The L-shaped curve predicts costs fall sharply at low output and then flatten, with no significant upturn, implying no natural diseconomy constrains large firm size. Empirical evidence (Dean, Johnston, Gupta's 29-industry study where 18 showed L-shapes) more strongly supports the L-shaped curve. The strategic implication is that in L-shaped industries, competitive advantage comes from achieving threshold scale quickly and then competing on non-cost dimensions (innovation, brand, service), rather than trying to find an elusive optimal size.",
+      "acceptableKeywords": ["U-shaped", "L-shaped", "minimum efficient scale", "Gupta", "empirical", "flattens", "diseconomies", "threshold scale", "non-cost"]
+    },
+    {
+      "id": "practice-exam-2-q-007",
+      "type": "multiple-choice",
+      "question": "According to the Property Rights Theory (PRT) in Lecture 5, what are residual rights of control?",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Rights to receive the firm's profits after all contractual obligations are paid" },
+        { "id": "b", "text": "Rights to make decisions about an asset that are not explicitly stipulated in a contract, retained by the asset owner" },
+        { "id": "c", "text": "Rights granted to managers through explicit employment contracts to govern day-to-day operations" },
+        { "id": "d", "text": "Rights of shareholders to approve major capital expenditure above a specified threshold" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Residual rights of control are all decision-making authority over an asset that is not explicitly allocated by contract. They are automatically held by the asset's owner. Because contracts are incomplete, the owner retains authority over all situations not covered by the contract — which is the core mechanism through which ownership matters in the PRT."
+    },
+    {
+      "id": "practice-exam-2-q-008",
+      "type": "multiple-choice",
+      "question": "In the T + A framework from Lecture 5, what is always true about the technical efficiency cost difference T(k)?",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "T(k) is always negative because integration is more technically efficient than market exchange" },
+        { "id": "b", "text": "T(k) is always positive (or zero) because the market is at least as technically efficient as in-house production" },
+        { "id": "c", "text": "T(k) is negative at low asset specificity and positive at high asset specificity" },
+        { "id": "d", "text": "T(k) equals zero when the vertical chain has no relationship-specific assets" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "T(k) measures the cost of in-house production minus the cost of market production. It is always positive (or zero) because specialised market suppliers achieve lower production costs through scale and learning. The market is always at least as technically efficient as internal production, so T ≥ 0 everywhere. As asset specificity k increases, T declines (the market advantage shrinks) but never becomes negative."
+    },
+    {
+      "id": "practice-exam-2-q-009",
+      "type": "multiple-choice",
+      "question": "According to Lecture 5, the GXS Bank joint venture between Grab and Singtel is best described as an example of:",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Forward integration by Grab into financial services" },
+        { "id": "b", "text": "A strategic alliance relying on trust and reciprocity without creating a new legal entity" },
+        { "id": "c", "text": "A joint venture creating a new jointly owned organisation to pool complementary assets" },
+        { "id": "d", "text": "Tapered integration, with Grab owning some banking capacity while buying the rest from Singtel" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "GXS Bank is a jointly owned digital bank created as a new independent entity by Grab and Singtel. This is a joint venture: a strategic alliance in which participating firms create and jointly own a new independent organisation to pursue a shared objective. It is distinguished from a simple strategic alliance because a new legal entity is created, and from integration because neither firm acquired the other."
+    },
+    {
+      "id": "practice-exam-2-q-010",
+      "type": "multiple-choice",
+      "question": "In Lecture 5's governance alternatives spectrum, franchising is best characterised by which feature?",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "The franchisor owns all physical assets and employs franchisees as salaried managers" },
+        { "id": "b", "text": "The franchisee provides capital and bears residual risk while the franchisor retains brand control through operational standards" },
+        { "id": "c", "text": "The franchisor and franchisee share ownership equally in all outlet assets" },
+        { "id": "d", "text": "Franchising is indistinguishable from a strategic alliance because no asset transfer occurs" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "In franchising, the franchisee puts up capital to build and operate outlets, bearing residual risk, while the franchisor retains brand control through operational standards, supplier requirements, and design guidelines without owning the assets outright. Marriott, Hilton, and Hyatt illustrate this — the chains do not own most of their properties."
+    },
+    {
+      "id": "practice-exam-2-q-011",
+      "type": "multiple-choice",
+      "question": "The T + A decision rule in Lecture 5 says vertical integration is preferred when:",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "T(k) > 0 and A(k) > 0" },
+        { "id": "b", "text": "T(k) + A(k) > 0" },
+        { "id": "c", "text": "T(k) + A(k) < 0" },
+        { "id": "d", "text": "A(k) > T(k)" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "According to the T + A decision rule, vertical integration is preferred if and only if T(k) + A(k) < 0. This occurs when the agency cost savings from integration (A negative) exceed the production cost premium of in-house versus market production (T positive). The crossover typically occurs above a threshold level of asset specificity k*."
+    },
+    {
+      "id": "practice-exam-2-q-012",
+      "type": "short-answer",
+      "question": "Explain the difference between tapered integration and a strategic alliance as alternatives to full vertical integration. Give one real-world example of each from Lecture 5.",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "hard",
+      "correctAnswer": "Tapered integration is a hybrid in which a firm produces some portion of an input in-house while purchasing the remainder from external suppliers (e.g., Coca-Cola and Pepsi own some bottling plants while using franchised or independent bottlers for the rest). A strategic alliance is a cooperative arrangement between independent firms involving coordination, information sharing, and joint activity, relying on trust and reciprocity rather than detailed contracts, without creating a new organisation (e.g., Barnes & Noble and Starbucks placing Starbucks cafes inside bookstores). Tapered integration preserves internal production capability and uses market benchmarking; a strategic alliance preserves full independence of both parties.",
+      "acceptableKeywords": ["tapered integration", "strategic alliance", "in-house", "external suppliers", "Coca-Cola", "Pepsi", "Barnes & Noble", "Starbucks", "trust", "benchmarking", "independent"]
+    },
+    {
+      "id": "practice-exam-2-q-013",
+      "type": "multiple-choice",
+      "question": "Which of the following best describes what makes a strategic commitment credible, according to Lecture 8?",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "It is announced in advance through press releases and investor communications" },
+        { "id": "b", "text": "It is irreversible, visible, understandable, and credible — the committing firm cannot easily undo it" },
+        { "id": "c", "text": "It is legally binding through a signed contract with a major business partner" },
+        { "id": "d", "text": "It involves spending more on R&D than any competitor in the same year" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "A strategic commitment must be irreversible, visible, understandable, and credible to have strategic value. The Cortés and Xiang Yu examples show that irreversibility is the key property — removing the option to retreat forces the firm into a course of action and makes the commitment believable to rivals. A mere announcement without irreversibility is 'cheap talk' that rivals will ignore."
+    },
+    {
+      "id": "practice-exam-2-q-014",
+      "type": "multiple-choice",
+      "question": "In Lecture 8's taxonomy of strategic commitments, when a firm makes a TOUGH commitment and the competitive variable involves strategic SUBSTITUTES (e.g., Cournot quantities), the strategic effect on the committing firm is:",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "hard",
+      "options": [
+        { "id": "a", "text": "Negative — rivals also expand output in response, pushing down market price" },
+        { "id": "b", "text": "Ambiguous — depends on the magnitude of the capacity investment" },
+        { "id": "c", "text": "Positive — rivals reduce their output in response, raising the market price further" },
+        { "id": "d", "text": "Zero — under strategic substitutes, rivals do not change behaviour" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "When actions are strategic substitutes (downward-sloping best-response functions), a tough commitment causes the rival to pull back — this is the 'Top Dog' strategy. The rival reduces output (or capacity), which raises market price, creating a positive strategic effect that reinforces the direct benefit of the commitment. This is quantitatively illustrated in the Stackelberg model where the leader earns twice the follower's profit."
+    },
+    {
+      "id": "practice-exam-2-q-015",
+      "type": "multiple-choice",
+      "question": "The folk theorem in Lecture 8 states that cooperative pricing between oligopolists can be sustained as a Nash equilibrium when:",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Firms have sufficiently high discount rates, indicating they prioritise current profits over future ones" },
+        { "id": "b", "text": "Firms expect to interact indefinitely and have sufficiently low discount rates (i.e., they are patient)" },
+        { "id": "c", "text": "The number of competing firms is exactly two, creating a symmetric duopoly" },
+        { "id": "d", "text": "Firms sign binding contracts with third-party arbiters to enforce the cooperative price" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The folk theorem states that if firms expect to interact indefinitely and have sufficiently low discount rates (high discount factors δ, meaning they are patient), any price between the monopoly price and marginal cost can be sustained as a Nash equilibrium. Low discount rates ensure that the present value of future cooperative profits outweighs the short-run gain from defection."
+    },
+    {
+      "id": "practice-exam-2-q-016",
+      "type": "multiple-choice",
+      "question": "According to Lecture 8, how did Boeing respond to Airbus's commitment to the A380 superjumbo, and which strategic concept does this illustrate?",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Boeing matched Airbus by building a competing superjumbo, illustrating strategic complements" },
+        { "id": "b", "text": "Boeing developed the fuel-efficient 787 Dreamliner targeting a different segment, illustrating strategic substitutes" },
+        { "id": "c", "text": "Boeing exited the long-haul segment entirely, illustrating a grim trigger response" },
+        { "id": "d", "text": "Boeing lowered 747 prices to undercut the A380, illustrating a tough commitment with complements" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Boeing responded to Airbus's A380 superjumbo commitment by developing the 787 Dreamliner — a mid-capacity, fuel-efficient aircraft for point-to-point routes. This is the classic strategic substitutes best response: when one firm moves in one direction (massive scale), the rival's optimal response is to move in the opposite direction. The A380 was eventually discontinued in 2021, validating Boeing's differentiation."
+    },
+    {
+      "id": "practice-exam-2-q-017",
+      "type": "multiple-choice",
+      "question": "In the Philip Morris vs. B.A.T. Costa Rica price war (1993–1994) described in the course, what outcome demonstrates the destructive nature of price wars under strategic complements?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Philip Morris gained significant market share after cutting prices 40%, validating the tough commitment strategy" },
+        { "id": "b", "text": "Both firms suffered large losses — Philip Morris $8 million worse off, B.A.T. $20 million worse off — with neither gaining market share" },
+        { "id": "c", "text": "B.A.T. exited the Costa Rican market, demonstrating the effectiveness of grim trigger" },
+        { "id": "d", "text": "The government intervened to set a floor price, ending the war after three months" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The Philip Morris/B.A.T. price war in Costa Rica left Philip Morris $8 million worse off and B.A.T. $20 million worse off after roughly a year, with neither firm gaining market share. This illustrates the grim trigger dynamic: B.A.T.'s near-marginal-cost pricing was a credible punishment. Under strategic complements (prices), a tough commitment triggers matching cuts from rivals, making both sides worse off."
+    },
+    {
+      "id": "practice-exam-2-q-018",
+      "type": "short-answer",
+      "question": "Explain what a focal point (Schelling point) is and why it is strategically important in the context of the folk theorem. Give an example from Lecture 8.",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "hard",
+      "correctAnswer": "A focal point (Schelling point) is a solution that people tend to choose by default in the absence of explicit communication, because it is salient or mutually understood given the context. It is strategically important because the folk theorem establishes that many different prices (any between monopoly price and marginal cost) can be equilibria in repeated games — but this multiplicity creates a coordination problem. A focal point resolves this by giving firms a reference price to converge on without needing illegal explicit communication. Example from Lecture 8: the Barry Nalebuff Washington D.C. experiment where 5 out of 6 pairs of strangers independently met at the Washington Monument at noon — the most salient landmark at the most salient time. In pricing, round-number price points (e.g., $300 for a digital music player) serve as focal points.",
+      "acceptableKeywords": ["focal point", "Schelling point", "salient", "coordination", "folk theorem", "multiple equilibria", "Washington Monument", "round numbers", "communication", "implicit"]
+    },
+    {
+      "id": "practice-exam-2-q-019",
+      "type": "multiple-choice",
+      "question": "Anheuser-Busch's acquisition of minority stakes in Grupo Modelo and Asia Brewery in the 1990s, described in Lecture 8, is an example of:",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "A grim trigger strategy to deter rival beer manufacturers from entering emerging markets" },
+        { "id": "b", "text": "A real options strategy — small initial investments purchased the right to make larger investments once market potential was better understood" },
+        { "id": "c", "text": "A soft commitment strategy to soften competition in developed markets" },
+        { "id": "d", "text": "Forward integration into brewing distribution to capture retailer margins" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Anheuser-Busch's minority stake investments in Grupo Modelo (Mexico) and Asia Brewery (Philippines) are textbook real options plays. Small initial investments purchased the right — but not the obligation — to make much larger investments once market potential was better understood. This is the business analogue of a financial call option, preserving flexibility while creating the option to expand. The strategy proved highly profitable as Grupo Modelo became the brewer of Corona beer."
+    },
+    {
+      "id": "practice-exam-2-q-020",
+      "type": "multiple-choice",
+      "question": "According to Lecture 9's treatment of impediments to coordination, what distinguishes the tit-for-tat strategy from the grim trigger strategy in sustaining cooperative pricing?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Tit-for-tat punishes defection permanently, while grim trigger forgives after one period" },
+        { "id": "b", "text": "Grim trigger reverts to marginal cost pricing permanently after defection, while tit-for-tat's punishment is finite and reversible" },
+        { "id": "c", "text": "Tit-for-tat requires explicit communication between firms, while grim trigger does not" },
+        { "id": "d", "text": "Grim trigger is nicer — it cooperates for two periods before punishing — while tit-for-tat punishes immediately" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Grim trigger reverts to the stage-game Nash equilibrium (e.g., marginal cost pricing) permanently after the first defection — it never returns to cooperation. Tit-for-tat matches the rival's previous action, meaning punishment lasts only one period and forgiveness is automatic once the rival returns to cooperation. Tit-for-tat is described as 'nice, provocable, and forgiving' — its forgiveness property makes it practically superior in real markets prone to misunderstandings."
+    },
+    {
+      "id": "practice-exam-2-q-021",
+      "type": "multiple-choice",
+      "question": "According to Lecture 1, a sunk cost differs from a fixed cost in that:",
+      "sourceLecture": "Lecture 1",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Fixed costs can be recovered if a project is abandoned, while sunk costs cannot" },
+        { "id": "b", "text": "Sunk costs have already been incurred and cannot be recovered, while some fixed costs are avoidable" },
+        { "id": "c", "text": "Sunk costs vary with output in the short run, while fixed costs do not" },
+        { "id": "d", "text": "Fixed costs are never relevant to forward-looking decisions, while sunk costs sometimes are" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Sunk costs are costs already incurred that cannot be recovered regardless of future decisions, and should therefore be ignored in forward-looking choices. Fixed costs do not vary with output, but some fixed costs are avoidable (e.g., a lease that can be cancelled). Not all fixed costs are sunk, and not all sunk costs are fixed — the distinction is strategically important for entry, exit, and continuation decisions."
+    },
+    {
+      "id": "practice-exam-2-q-022",
+      "type": "multiple-choice",
+      "question": "In Lecture 3, the cube-square rule is cited as a structural source of economies of scale. What does it state?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "When vessel dimensions double, volume doubles but surface area quadruples" },
+        { "id": "b", "text": "When linear dimensions of a 3D vessel are scaled by factor k, volume scales as k³ while surface area scales as k²" },
+        { "id": "c", "text": "A vessel three times as large is twice as efficient per unit capacity" },
+        { "id": "d", "text": "Volume scales proportionally with surface area in pipeline and warehouse design" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The cube-square rule states that when the linear dimensions of a three-dimensional vessel are scaled by factor k, volume scales as k³ (cubed) and surface area scales as k² (squared). Since container costs tend to scale with surface area while capacity scales with volume, larger containers are disproportionately cheaper per unit of capacity — a physics-based source of scale economies independent of organisational factors."
+    },
+    {
+      "id": "practice-exam-2-q-023",
+      "type": "multiple-choice",
+      "question": "According to Lecture 4, which of the following is explicitly identified as a make-or-buy FALLACY?",
+      "sourceLecture": "Lecture 4",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Vertical integration reduces holdup risk when relationship-specific assets are involved" },
+        { "id": "b", "text": "Making instead of buying captures the profit margin currently earned by the supplier" },
+        { "id": "c", "text": "Transaction costs of market exchange must be included in the total cost of buying" },
+        { "id": "d", "text": "Some fixed costs of vertical integration are avoidable if the firm exits the activity" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The belief that backward integration allows a firm to capture the supplier's profit margin is explicitly identified as a fallacy in Lecture 4. The supplier's margin often reflects genuine efficiency or scale advantages that the integrating firm cannot replicate. If the firm cannot match the specialist supplier's cost efficiency, integration may actually increase costs rather than capturing a margin."
+    },
+    {
+      "id": "practice-exam-2-q-024",
+      "type": "multiple-choice",
+      "question": "The Herfindahl-Hirschman Index (HHI) in Lecture 6 is calculated as:",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "The sum of market shares of the top 4 firms, expressed as a percentage" },
+        { "id": "b", "text": "The sum of the squared market shares (on a 0–100 scale) of all firms in the industry" },
+        { "id": "c", "text": "The largest firm's market share divided by the second-largest firm's market share" },
+        { "id": "d", "text": "The square root of the sum of all firms' market shares expressed as decimals" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "The HHI is calculated by summing the squared market shares (expressed as percentages on a 0–100 scale, not decimals) of all firms in the market. It ranges from near 0 (highly fragmented) to 10,000 (pure monopoly). In the Penguin Random House/Simon & Schuster merger case, the DOJ used a post-merger HHI of 3,113 (up 891 points) to block the merger."
+    },
+    {
+      "id": "practice-exam-2-q-025",
+      "type": "multiple-choice",
+      "question": "According to Lecture 7, what distinguishes 'blockaded entry' from 'deterred entry' in Bain's typology?",
+      "sourceLecture": "Lecture 7",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Blockaded entry requires the incumbent to actively invest in capacity expansion to prevent entry" },
+        { "id": "b", "text": "Deterred entry means structural barriers alone prevent entry without any incumbent action; blockaded entry requires strategic investment" },
+        { "id": "c", "text": "Blockaded entry occurs naturally when structural barriers are so strong that no incumbent action is needed; deterred entry requires the incumbent to employ an entry-deterring strategy" },
+        { "id": "d", "text": "There is no meaningful distinction — both result in no new entry occurring" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "Blockaded entry means structural barriers are sufficiently strong that the incumbent does not need to take any action to prevent entry — existing market conditions alone make entry unprofitable. Deterred entry means structural barriers are insufficient on their own, but the incumbent can profitably employ an entry-deterring strategy (limit pricing, predatory pricing, or capacity expansion) to prevent entry. The distinction matters because deterrence requires active investment and a cost-benefit analysis."
+    },
+    {
+      "id": "practice-exam-2-q-026",
+      "type": "multiple-choice",
+      "question": "According to Lecture 9, which of the following is the MOST INSIDIOUS impediment to sustained cooperative pricing in oligopoly?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Volatility of demand, because it makes the industry cyclical" },
+        { "id": "b", "text": "Misreads, because they cause a firm to punish a rival's cooperative behaviour, generating retaliatory spirals" },
+        { "id": "c", "text": "Lumpiness of orders, because it reduces the frequency of interactions" },
+        { "id": "d", "text": "Private transactions, because they prevent firms from observing rivals' true prices" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Lecture 9 describes misreads as the most insidious impediment because they cause one firm to punish cooperative behaviour from a rival — breaking coordination without any party originally intending to defect. Additional misreads compound the instability. The Dow Chemicals case illustrates how misreading a rival's cost-driven pricing as predatory intent led to costly misdirected retaliation."
+    },
+    {
+      "id": "practice-exam-2-q-027",
+      "type": "multiple-choice",
+      "question": "The value creation formula from Lecture 9 (also used in Lecture 10) states that total value created equals:",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "easy",
+      "options": [
+        { "id": "a", "text": "Price (P) minus cost (C), i.e., the firm's margin per unit" },
+        { "id": "b", "text": "Benefit (B) minus price (P), i.e., the consumer's surplus" },
+        { "id": "c", "text": "Benefit (B) minus cost (C), split between consumer surplus (B − P) and producer surplus (P − C)" },
+        { "id": "d", "text": "Revenue minus accounting cost, equal to accounting profit" }
+      ],
+      "correctAnswer": "c",
+      "explanation": "Total value created = B − C, where B is the consumer's maximum willingness to pay and C is the cost of production. This total is divided between consumer surplus (B − P) and producer surplus/margin (P − C) by the transaction price P. A product is only viable if B > C. Firms compete on both B and C to maximise the B − C gap relative to rivals."
+    },
+    {
+      "id": "practice-exam-2-q-028",
+      "type": "multiple-choice",
+      "question": "According to Lecture 10, a firm 'stuck in the middle' in Porter's generic strategy framework is one that:",
+      "sourceLecture": "Lecture 10",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "Competes in both the cost leadership and benefit leadership segments simultaneously" },
+        { "id": "b", "text": "Fails to commit to either cost leadership or differentiation, achieving neither the lowest cost nor the highest perceived benefit" },
+        { "id": "c", "text": "Pursues a focus strategy in an overly narrow segment with insufficient market size" },
+        { "id": "d", "text": "Has achieved cost parity but not yet benefit parity with the industry's benefit leader" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "A firm stuck in the middle fails to commit to either cost leadership (lowest cost structure) or differentiation/benefit leadership (highest perceived benefit). It achieves neither position effectively, resulting in below-average profitability because it cannot compete effectively against focused rivals on either cost or benefit. Porter identifies this as a particularly dangerous strategic condition."
+    },
+    {
+      "id": "practice-exam-2-q-029",
+      "type": "multiple-choice",
+      "question": "According to Lecture 10, 'causal ambiguity' as an impediment to imitation means:",
+      "sourceLecture": "Lecture 10",
+      "difficulty": "medium",
+      "options": [
+        { "id": "a", "text": "The legal cause of a firm's intellectual property rights is unclear, making imitation legally risky" },
+        { "id": "b", "text": "A firm's source of competitive advantage is imperfectly understood, even by those within the firm itself, making replication by rivals nearly impossible" },
+        { "id": "c", "text": "Rivals can identify the cause of the incumbent's advantage but face ambiguity about the regulatory barriers to entering" },
+        { "id": "d", "text": "The firm deliberately obscures its cost structure to prevent rivals from bidding away its key employees" }
+      ],
+      "correctAnswer": "b",
+      "explanation": "Causal ambiguity arises when a firm's superior ability to create value is obscure and imperfectly understood — even internally. Like the embodied skill of an expert golfer who cannot fully explain their own technique, much organisational know-how is tacit and impossible to articulate or transfer. This makes replication by rivals nearly impossible, even when they recognise the advantage exists."
+    },
+    {
+      "id": "practice-exam-2-q-030",
+      "type": "short-answer",
+      "question": "Define 'network effects' as presented in Lecture 10, distinguish between actual networks and virtual networks, and explain why network effects constitute an early mover advantage.",
+      "sourceLecture": "Lecture 10",
+      "difficulty": "hard",
+      "correctAnswer": "Network effects exist when the value a customer derives from a product depends on how many other customers are also using it. Actual networks involve direct physical connection — telephones, social networks like Facebook, where more users directly increases value for every user. Virtual networks arise from complementary goods — as more consumers adopt a platform (e.g., PCs), demand for compatible complements grows (e.g., software), increasing the platform's overall value without direct connection. Network effects create early mover advantage because a firm that enters early and builds a large user base makes its product more valuable than rivals' smaller networks. Later entrants face a self-reinforcing cycle: the incumbent's larger network is more valuable, attracting still more users, making entry increasingly difficult and switching costs high.",
+      "acceptableKeywords": ["network effects", "value", "number of users", "actual networks", "virtual networks", "complementary goods", "early mover", "self-reinforcing", "switching costs", "platform"]
+    }
+  ],
+  "metadata": {
+    "totalQuestions": 30,
+    "questionTypes": {
+      "multiple-choice": 26,
+      "short-answer": 4
+    },
+    "generatedAt": "2026-03-25T05:45:00Z",
+    "verifiedAgainstNotes": true
+  },
+  "autoResolvedFlags": []
+}

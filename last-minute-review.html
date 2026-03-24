@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Last-Minute Review — BSE3702 — Economics of Strategy</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <style>
+    .review-page {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: var(--padding-page);
+    }
+
+    .review-page header {
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .review-page h1 {
+      color: var(--white);
+      margin-bottom: var(--spacing);
+    }
+
+    .review-page > .subtitle {
+      color: var(--text-mute);
+      font-size: 1rem;
+    }
+
+    /* Two-column layout on desktop */
+    .review-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+    }
+
+    @media (max-width: 768px) {
+      .review-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Content blocks */
+    .review-section {
+      margin-bottom: var(--spacing-lg);
+      break-inside: avoid;
+    }
+
+    .review-section h2 {
+      font-size: 1.2rem;
+      color: var(--white);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: var(--spacing);
+      margin-bottom: var(--spacing);
+    }
+
+    .review-section ul {
+      padding-left: 1.25rem;
+      margin: 0;
+    }
+
+    .review-section li {
+      margin-bottom: 0.35rem;
+      line-height: 1.5;
+    }
+
+    /* Formula reference cards */
+    .formula-card {
+      background: var(--formula-bg);
+      border: 1px solid var(--formula-border);
+      border-radius: var(--radius);
+      padding: var(--spacing);
+      margin-bottom: var(--spacing);
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+    }
+
+    /* Critical terms */
+    .critical-term {
+      background: var(--bg-sub);
+      padding: 0.1rem 0.35rem;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      color: var(--accent-hi);
+      border-bottom: 2px solid var(--accent);
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        font-size: 10pt;
+        color: #000;
+        background: #fff;
+      }
+
+      .review-page {
+        padding: 0;
+        max-width: none;
+      }
+
+      .review-columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .review-section h2 {
+        border-bottom-color: #000;
+        color: #000;
+      }
+
+      .formula-card {
+        border-color: #999;
+        background: #f5f5f5;
+      }
+
+      .critical-term {
+        background: none;
+        text-decoration: underline;
+        font-weight: bold;
+        color: inherit;
+      }
+
+      nav, footer, .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="review-page">
+    <header role="banner">
+      <h1>Last-Minute Review</h1>
+      <p class="subtitle">Quick-scan reference — everything on one page</p>
+    </header>
+
+    <main role="main">
+      <div class="review-columns">
+
+        <!-- Lecture 1 -->
+        <div class="review-section">
+          <h2>Lecture 1: Introduction and Economic Primers</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Economic cost</span> includes opportunity costs; accounting cost does not — always use economic cost for strategic decisions</li>
+            <li><span class="critical-term">Sunk cost</span>: already paid, cannot recover — ignore in all forward-looking decisions</li>
+            <li><span class="critical-term">Avoidable cost</span>: can be eliminated by a decision — always relevant</li>
+            <li><span class="critical-term">Fixed cost</span>: does not vary with output in the relevant period (may be sunk OR avoidable)</li>
+            <li><span class="critical-term">Marginal cost</span> is the decision-relevant cost for output choices, not average cost</li>
+            <li><span class="critical-term">Price elasticity η &lt; 1</span>: inelastic — firm can raise price to increase revenue</li>
+            <li><span class="critical-term">Price elasticity η &gt; 1</span>: elastic — price increase reduces revenue</li>
+            <li><span class="critical-term">Nash equilibrium</span>: no player can improve by unilaterally deviating; may be collectively suboptimal</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">TC = TFC + TVC — Cost decomposition for break-even and leverage analysis</div>
+          <div class="formula-card">AC = TC / Q — Per-unit cost; shows economies of scale when declining</div>
+          <div class="formula-card">MC = ΔTC / ΔQ — Output expansion decisions (expand if MR &gt; MC)</div>
+          <div class="formula-card">η = |%ΔQ / %ΔP| — Pricing power and revenue impact of price changes</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Sunk Cost</span>: Irrecoverable; ignore in decisions. Example: non-refundable equipment purchase</li>
+            <li><span class="critical-term">Fixed Cost</span>: Does not vary with output; may or may not be sunk. Example: monthly lease — fixed but avoidable if cancelled</li>
+            <li><span class="critical-term">Average Cost</span>: Total cost per unit; used for profitability assessment; declines when MC &lt; AC</li>
+            <li><span class="critical-term">Marginal Cost</span>: Cost of one more unit; used for output decisions; the decision-relevant cost at the margin</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>A sunk cost is never the same as a fixed cost. A lease is fixed but avoidable; an R&amp;D expense already spent is sunk but was variable before it was made. Always ask: "Can this cost be recovered or avoided?"</p>
+          <p>Nash equilibrium does NOT require that the outcome is efficient or good for either player — the Honda/Toyota "Build Large / Build Large" yields $0,$0, far worse than mutual restraint. Equilibrium just means stable given rivals' strategies.</p>
+        </div>
+
+        <!-- Lecture 2 -->
+        <div class="review-section">
+          <h2>Lecture 2: Introduction to Horizontal Boundaries</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Economies of scale</span>: AC falls as Q rises (MC &lt; AC)</li>
+            <li><span class="critical-term">Diseconomies of scale</span>: AC rises as Q rises (MC &gt; AC) — caused by capacity constraints and bureaucracy</li>
+            <li><span class="critical-term">Minimum Efficient Scale (MES)</span>: lowest Q at which AC reaches its minimum</li>
+            <li><span class="critical-term">U-shaped curve</span>: predicts unique optimal firm size; traditional model</li>
+            <li><span class="critical-term">L-shaped curve</span>: empirical evidence (Dean, Johnston, Gupta) shows AC flattens — no inevitable diseconomy, many industries have no upper bound on efficient size</li>
+            <li><span class="critical-term">Economies of scope</span>: TC(Q_X, Q_Y) &lt; TC(Q_X, 0) + TC(0, Q_Y) — joint production cheaper than separate</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">Economies of scale: MC &lt; AC — When AC is still falling; expand output</div>
+          <div class="formula-card">Scope condition: TC(X,Y) &lt; TC(X,0) + TC(0,Y) — Test whether joint production saves cost</div>
+          <div class="formula-card">Incremental cost of X given Y = TC(X,Y) − TC(0,Y) &lt; TC(X,0) — Check if producing Y reduces the marginal cost of X</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">U-Shaped Cost Curve</span>: Unique optimal firm size; diseconomies inevitable. Theory: capacity constraints cause rise.</li>
+            <li><span class="critical-term">L-Shaped Cost Curve</span>: Costs flatten; no natural upper bound on efficient size. Empirical: many industries see no rising portion.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>Economies of SCALE concern size (how much of one product). Economies of SCOPE concern variety (multiple products sharing inputs). These are independent — a firm can have one without the other.</p>
+        </div>
+
+        <!-- Lecture 3 -->
+        <div class="review-section">
+          <h2>Lecture 3: Sources of Horizontal Boundaries</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">8 sources of scale economies</span>: (1) spreading fixed costs, (2) R&amp;D, (3) specialization, (4) density/hub-spoke, (5) inventory, (6) purchasing, (7) cube-square rule, (8) advertising</li>
+            <li><span class="critical-term">Cube-square rule</span>: volume scales as k³, surface area as k² — larger physical vessels are disproportionately cheaper per unit of capacity</li>
+            <li><span class="critical-term">Learning curve</span>: unit cost falls as cumulative experience grows — this is across TIME, not across scale</li>
+            <li><span class="critical-term">Diseconomies</span>: higher wages at large firms (~16% premium), spreading specialized resources thin, bureaucracy</li>
+            <li><span class="critical-term">Umbrella branding</span>: economies from shared brand reduce per-product ad cost; risk: failure propagates across all products</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">Ad cost per consumer = Cost per message / Actual consumers acquired — Compare ad efficiency between large and small firms</div>
+          <div class="formula-card">Cube-square: volume ∝ k³, area ∝ k² — Physical infrastructure cost advantage of large scale</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Economies of Scale</span>: More output at a POINT IN TIME reduces unit cost. Cross-sectional. Relevant for: capacity decisions.</li>
+            <li><span class="critical-term">Learning Curve</span>: More CUMULATIVE output over TIME reduces unit cost. Time-series. Relevant for: entry timing, experience accumulation.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>The cube-square rule applies only to physical vessels and infrastructure. Do not apply it to organizational scale or service industries where geometry is irrelevant.</p>
+        </div>
+
+        <!-- Lecture 4 -->
+        <div class="review-section">
+          <h2>Lecture 4: The Vertical Boundaries of the Firm</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Make-or-buy</span> is a spectrum (full integration → hybrid → full market), not a binary</li>
+            <li><span class="critical-term">Three fallacies</span> to reject: (1) always make assets that provide competitive advantage; (2) outsourcing automatically reduces cost; (3) making captures the supplier's profit margin</li>
+            <li><span class="critical-term">Benefits of using market</span>: scale economies, specialization, stronger incentives, avoidance of bureaucracy</li>
+            <li><span class="critical-term">Costs of using market</span>: transaction costs, hold-up risk, loss of control/IP, coordination problems, foreclosure risk</li>
+            <li><span class="critical-term">Vertical foreclosure</span>: integrated firm denies rivals access to critical upstream/downstream resource</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">EV(Buy) = Σ pᵢ × Costᵢ — Compare expected cost of buying vs. making</div>
+          <div class="formula-card">EV(Make) = Fixed Cost/unit + Variable Cost/unit — When market prices are uncertain, compare to make's fixed cost</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Make Decision</span>: Firm owns assets, employs workers, bears all costs. Reduces holdup risk; reduces scale efficiency.</li>
+            <li><span class="critical-term">Buy Decision</span>: External firm supplies; transaction costs apply. Accesses scale/specialization; exposes to holdup.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>When expected costs of make and buy are EQUAL, "make" converts a variable cost to a fixed cost. The decision then depends on risk tolerance and variance — risk-averse firms may prefer the certainty of make even at equal expected cost.</p>
+        </div>
+
+        <!-- Lecture 5 -->
+        <div class="review-section">
+          <h2>Lecture 5: Integration and Its Alternatives</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Property Rights Theory (PRT)</span>: ownership = residual rights of control over all decisions not specified in contract</li>
+            <li><span class="critical-term">Optimal ownership assignment</span>: the party whose investment is MORE critical to value creation should own the assets</li>
+            <li><span class="critical-term">Technical efficiency (T)</span>: market is always technically superior (T always &gt; 0) due to specialization and scale</li>
+            <li><span class="critical-term">Agency efficiency (A)</span>: positive at low asset specificity (market better), becomes negative at high specificity (integration better)</li>
+            <li><span class="critical-term">Decision rule</span>: Integrate if T + A &lt; 0 — i.e., holdup savings exceed production cost premium</li>
+            <li><span class="critical-term">Threshold k*</span>: the asset specificity level at which A crosses zero</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">Integrate iff T(k) + A(k) &lt; 0 — Core make-or-buy decision (T = technical efficiency diff; A = agency efficiency diff; k = asset specificity)</div>
+          <div class="formula-card">T always &gt; 0 (market cheaper to produce) — T is never negative; integration is never technically superior</div>
+          <div class="formula-card">A &lt; 0 when k &gt; k* — Holdup dominates when assets are highly specific</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Strategic Alliance</span>: No new entity created; trust-based; disputes via negotiation. Example: Barnes &amp; Noble / Starbucks.</li>
+            <li><span class="critical-term">Joint Venture</span>: New jointly owned legal entity created; shared governance. Example: GXS Bank (Grab + Singtel).</li>
+            <li><span class="critical-term">Tapered Integration</span>: Firm makes some internally AND buys some from market — creates benchmarks; reduces holdup.</li>
+            <li><span class="critical-term">Franchising</span>: Franchisee owns assets; pays fee for brand/system access — rapid scale without capital commitment from franchisor.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>T is ALWAYS positive. The market is always at least as good technically. Vertical integration wins only because A turns negative (holdup dominates) — never because integration is cheaper to produce.</p>
+        </div>
+
+        <!-- Lecture 6 -->
+        <div class="review-section">
+          <h2>Lecture 6: Competitors and Competition</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">HHI</span> = sum of squared market shares (on 0–100 scale, not decimal) — ranges 0 to 10,000</li>
+            <li><span class="critical-term">HHI thresholds</span>: &lt;1,500 unconcentrated; 1,500–2,500 moderately concentrated; &gt;2,500 highly concentrated</li>
+            <li><span class="critical-term">DOJ merger trigger</span>: post-merger HHI &gt; 2,500 AND increase &gt; 200 points = presumptively illegal</li>
+            <li><span class="critical-term">3 conditions for fierce price competition</span>: many sellers + homogeneous products + excess capacity</li>
+            <li><span class="critical-term">Excess capacity</span>: lowers pricing floor from AC to MC; makes sub-average-cost pricing rational</li>
+            <li><span class="critical-term">Cournot = quantities</span> (strategic substitutes); <span class="critical-term">Bertrand = prices</span> (strategic complements with homogeneous goods → price = MC)</li>
+            <li><span class="critical-term">Monopoly innovation</span>: restricting monopolist profits can harm dynamic efficiency (innovation incentives)</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">CRN = Σ sᵢ (top N firms, %) — Simple concentration measure</div>
+          <div class="formula-card">HHI = Σ sᵢ² (all firms, % NOT decimal) — Full concentration measure; antitrust analysis</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Vertical Differentiation</span>: All consumers agree on quality ranking. Quality premium; luxury vs. economy.</li>
+            <li><span class="critical-term">Horizontal Differentiation</span>: Consumers disagree; idiosyncratic preferences. Geographic location; taste differences.</li>
+            <li><span class="critical-term">Cournot Competition</span>: Compete on quantities/capacity; P &gt; MC at equilibrium. Strategic substitutes: rival reduces quantity when you expand.</li>
+            <li><span class="critical-term">Bertrand Competition</span>: Compete on prices; P = MC with homogeneous goods. Strategic complements: rival cuts price when you cut.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>HHI uses PERCENTAGE shares (e.g., 25), NOT decimal shares (e.g., 0.25). Using decimals gives a result 10,000 times too small — a very common error.</p>
+          <p>Bertrand competition with CAPACITY CONSTRAINTS does NOT produce P = MC. The polar vortex electricity case shows prices can spike 5x when demand exceeds capacity.</p>
+        </div>
+
+        <!-- Lecture 7 -->
+        <div class="review-section">
+          <h2>Lecture 7: Entry and Exit</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Diversifying entry</span> (existing firm enters new market) is far more dangerous than greenfield entry — enters at incumbent scale (DRS finding)</li>
+            <li><span class="critical-term">60% of entrants fail within 10 years</span> — growth is a precondition for survival, not a bonus</li>
+            <li><span class="critical-term">Bain's typology</span>: Blockaded (structural barriers sufficient) → Deterred (strategic deterrence profitable) → Accommodated (no profitable deterrence)</li>
+            <li><span class="critical-term">3 structural barriers</span>: control of essential resources, economies of scale/scope, marketing advantage of incumbency</li>
+            <li><span class="critical-term">Limit pricing</span>: targets POTENTIAL entrants (pre-entry); signals low post-entry profits</li>
+            <li><span class="critical-term">Predatory pricing</span>: targets ACTUAL entrants (post-entry); prices below MC to drive rival out; then recoup with monopoly profits</li>
+            <li><span class="critical-term">Capacity expansion</span>: credible commitment to aggressive post-entry pricing via sunk investment</li>
+          </ul>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Structural Barrier</span>: Natural; exists without incumbent action. Patents, scale economies, brand. More sustainable.</li>
+            <li><span class="critical-term">Strategic Barrier</span>: Deliberate incumbent investment. Limit pricing, predatory pricing, capacity. Only worthwhile if monopoly profit &gt; deterrence cost + duopoly profit.</li>
+            <li><span class="critical-term">Limit Pricing</span>: Pre-entry; targets potential entrant; reduces entrant's expected post-entry profit; legal (usually).</li>
+            <li><span class="critical-term">Predatory Pricing</span>: Post-entry; targets actual entrant; drives entrant out by pricing below MC; illegal when intent to monopolize provable.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>Accommodated entry is RATIONAL when deterrence costs exceed the profit benefit of remaining a monopolist. Do not treat all entry as something the incumbent should fight — sometimes letting competitors in is the profit-maximizing choice.</p>
+        </div>
+
+        <!-- Lecture 8 -->
+        <div class="review-section">
+          <h2>Lecture 8: Commitment and Competing Across Time</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Strategic commitment</span>: irreversible, visible, understandable, credible — changes rivals' expectations</li>
+            <li><span class="critical-term">Top Dog</span> (Tough + Substitutes): expand capacity → rival cuts output → you gain more. Best strategy.</li>
+            <li><span class="critical-term">Lean and Hungry Look</span> (Tough + Complements): cut price → rival also cuts price. Direct gain partly offset.</li>
+            <li><span class="critical-term">Fat Cat</span> (Soft + Substitutes): reduce capacity → rival expands → you lose. Usually bad.</li>
+            <li><span class="critical-term">Puppy Dog Ploy</span> (Soft + Complements): appear small → rival raises price → both benefit. Can be smart.</li>
+            <li><span class="critical-term">Tit-for-tat</span>: cooperate first, then mirror rival. Nice + provocable + forgiving.</li>
+            <li><span class="critical-term">Grim trigger</span>: cooperate until defection, then price at MC forever. Maximally severe but potentially incredible.</li>
+            <li><span class="critical-term">Folk theorem</span>: any price between monopoly and MC is sustainable if δ is high enough (firms are patient)</li>
+            <li><span class="critical-term">Focal point</span>: salient coordination point that resolves the multiple-equilibria problem in folk theorem</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">Cooperation condition: δ ≥ (πᴰ − πᴹ) / (πᴰ − πᴺ) — Check if cooperation is sustainable given patience level</div>
+          <div class="formula-card">Stackelberg leader profit: π₁* = (a−c)² / 8 — First-mover advantage in quantity game</div>
+          <div class="formula-card">Stackelberg follower profit: π₂* = (a−c)² / 16 — Leader earns twice follower's profit</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Strategic Substitutes (Cournot/Quantities)</span>: Best-response curves slope DOWN. Tough commitment → rival reduces → you gain more. Example: Boeing vs. Airbus.</li>
+            <li><span class="critical-term">Strategic Complements (Bertrand/Prices)</span>: Best-response curves slope UP. Tough commitment → rival also cuts → partly offsets your gain. Example: Chinese EV price war.</li>
+            <li><span class="critical-term">Tit-for-Tat</span>: Finite, reversible punishment. Forgiving — recovers from mistakes. Practical; robust in real markets.</li>
+            <li><span class="critical-term">Grim Trigger</span>: Permanent, irreversible punishment. Unforgiving — one mistake triggers permanent war. Theoretically severe; practically risky.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>Discount factor δ and discount rate r move in OPPOSITE directions: δ = 1/(1+r). High δ (close to 1) = patient firm = easy to sustain cooperation. Do not confuse them.</p>
+          <p>Real options and commitment are OPPOSITES. Commitment sacrifices flexibility for strategic power. Real options preserve flexibility for option value. Choose based on uncertainty level and information availability.</p>
+        </div>
+
+        <!-- Lecture 9 -->
+        <div class="review-section">
+          <h2>Lecture 9: Impediments to Coordination and Value Creation</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">4 impediments to coordination</span>: (1) misreads (mis-identifying rival's price or intent); (2) lumpiness of orders (infrequent interactions); (3) private transaction information (can't detect defection); (4) volatile demand (volume drops misread as price cuts)</li>
+            <li><span class="critical-term">Misread is the most insidious</span> — punishes cooperative behavior, triggering unnecessary retaliation</li>
+            <li><span class="critical-term">Deferred response</span> (wait-and-see) beats immediate tit-for-tat when misreads are probable</li>
+            <li><span class="critical-term">Price leadership, advance announcement, MFC clauses</span>: all reduce misreads or raise cost of secret concessions</li>
+            <li><span class="critical-term">B − C framework</span>: value created = B − C = (B − P) consumer surplus + (P − C) producer surplus</li>
+            <li><span class="critical-term">Consumer choice rule</span>: consumer picks product with highest B − P (surplus), not necessarily highest B or lowest P</li>
+            <li><span class="critical-term">Value Map</span>: plots firms in price-quality space; firms below the indifference curve offer more consumer surplus</li>
+          </ul>
+          <h3>Key Formulas</h3>
+          <div class="formula-card">Value Created = B − C — Assess whether a product/business is viable (B &gt; C required)</div>
+          <div class="formula-card">B − C = (B − P) + (P − C) — Split value between consumer and producer</div>
+          <div class="formula-card">Consumer chooses i if (Bᵢ − Pᵢ) &gt; (Bⱼ − Pⱼ) for all j — Purchase decisions; do not rank by B or P alone</div>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">MFC Clause</span>: Contractual — extends any discount to all protected buyers. Raises cost of selective price concessions.</li>
+            <li><span class="critical-term">Advance Price Announcement</span>: Public — gives rivals time to match before effective. Reduces risk of being undercut on a price increase.</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>Competitive advantage is about B − C relative to rivals, not about B or C in isolation. A firm with low cost but also low perceived benefit may still lose to a rival with higher B and slightly higher C.</p>
+          <p>B is the maximum willingness to pay — a consumer valuation, not a price. B − P (consumer surplus) drives purchase decisions, not B alone.</p>
+        </div>
+
+        <!-- Lecture 10 -->
+        <div class="review-section">
+          <h2>Lecture 10: Strategic Positioning</h2>
+          <h3>Must-Remember Facts</h3>
+          <ul>
+            <li><span class="critical-term">Cost leadership</span>: lower C while maintaining benefit PARITY or PROXIMITY</li>
+            <li><span class="critical-term">Benefit leadership</span>: higher B while maintaining cost PARITY or PROXIMITY</li>
+            <li><span class="critical-term">Stuck in the middle</span>: neither lowest cost nor highest benefit — typically unprofitable</li>
+            <li><span class="critical-term">Resource Based Theory</span>: durable advantage requires resources that are SCARCE and IMPERFECTLY MOBILE</li>
+            <li><span class="critical-term">4 impediments to imitation</span>: (1) legal restrictions (patents); (2) superior input access (INCO); (3) scale economies; (4) intangible barriers (causal ambiguity, historical circumstances, social complexity)</li>
+            <li><span class="critical-term">4 early mover advantages</span>: (1) learning curve; (2) reputation under buyer uncertainty; (3) switching costs; (4) network effects</li>
+            <li><span class="critical-term">Causal ambiguity</span>: the firm itself may not fully understand its source of advantage — hardest to imitate</li>
+            <li><span class="critical-term">Network effects</span>: value grows with number of users — self-reinforcing winner-take-all tendency</li>
+            <li><span class="critical-term">First mover is NOT guaranteed</span>: Google Glass failed; premature markets disadvantage pioneers</li>
+          </ul>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Cost Leader</span>: Lower C; maintain benefit parity/proximity. Examples: Yamaha, Casio watch.</li>
+            <li><span class="critical-term">Benefit Leader</span>: Higher B; maintain cost parity/proximity. Example: HaiDiLao (exceptional service).</li>
+            <li><span class="critical-term">Impediments to Imitation</span>: Prevent copying of existing advantage — legal, input access, scale, intangibles.</li>
+            <li><span class="critical-term">Early Mover Advantages</span>: Create advantage by being first — learning, reputation, switching costs, networks.</li>
+            <li><span class="critical-term">Network Effects</span>: Direct — value from being connected to other users.</li>
+            <li><span class="critical-term">Virtual Networks</span>: Indirect — value from complementary goods (PCs + software).</li>
+          </ul>
+          <h3>Common Exam Traps</h3>
+          <p>Scarcity and imperfect mobility are NECESSARY but NOT SUFFICIENT for sustainable advantage. Isolating mechanisms (impediments to imitation + early mover advantages) are also required — without them, even scarce resources can eventually be matched.</p>
+          <p>Social complexity is protective even when rivals FULLY UNDERSTAND the source of advantage. Toyota's rivals understand that trust-based supplier relationships are Toyota's advantage but still cannot replicate the social fabric quickly.</p>
+        </div>
+
+        <!-- Quick-Reference Formula Sheet -->
+        <div class="review-section">
+          <h2>Quick-Reference Formula Sheet</h2>
+          <div class="formula-card">TC = TFC + TVC — Total Cost (Lecture 1)</div>
+          <div class="formula-card">AC = TC / Q — Average Cost (Lecture 1)</div>
+          <div class="formula-card">MC = ΔTC / ΔQ — Marginal Cost (Lecture 1)</div>
+          <div class="formula-card">η = |%ΔQ / %ΔP| — Price Elasticity; η&lt;1 inelastic (Lecture 1)</div>
+          <div class="formula-card">MC &lt; AC → AC falling — Economies of Scale (Lecture 2)</div>
+          <div class="formula-card">TC(X,Y) &lt; TC(X,0) + TC(0,Y) — Scope Condition (Lecture 2)</div>
+          <div class="formula-card">Volume ∝ k³, Area ∝ k² — Cube-Square Rule (Lecture 3)</div>
+          <div class="formula-card">EV(Buy) = Σ pᵢ × Priceᵢ — Expected Value of Buying (Lecture 4)</div>
+          <div class="formula-card">EV(Make) = FC/unit + VC/unit — Expected Value of Making (Lecture 4)</div>
+          <div class="formula-card">QR = π₁ − π₂ — Quasi-Rent (Lecture 5 via L11)</div>
+          <div class="formula-card">Integrate if T + A &lt; 0 — T+A Decision Rule (Lecture 5)</div>
+          <div class="formula-card">CRN = Σ sᵢ (top N, %) — Concentration Ratio (Lecture 6)</div>
+          <div class="formula-card">HHI = Σ sᵢ² (% scale, NOT decimal) — HHI (Lecture 6)</div>
+          <div class="formula-card">B − C = (B − P) + (P − C) — Value Created (Lecture 9)</div>
+          <div class="formula-card">Consumer picks max (Bᵢ − Pᵢ) — Consumer Choice (Lecture 9)</div>
+          <div class="formula-card">δ ≥ (πᴰ − πᴹ) / (πᴰ − πᴺ) — Cooperation Condition (Lecture 8)</div>
+          <div class="formula-card">π₁* = (a−c)² / 8 — Stackelberg Leader Profit (Lecture 8)</div>
+          <div class="formula-card">π₂* = (a−c)² / 16 — Stackelberg Follower Profit (Lecture 8)</div>
+        </div>
+
+        <!-- Don't Forget Checklist -->
+        <div class="review-section">
+          <h2>"Don't Forget" Checklist</h2>
+          <ul>
+            <li><span class="critical-term">HHI uses percentage shares</span> (25, not 0.25). Using decimals gives a result 10,000× too small.</li>
+            <li><span class="critical-term">Sunk cost ≠ fixed cost</span>: fixed costs can be avoidable; sunk costs cannot. Always ask "can this be recovered?"</li>
+            <li><span class="critical-term">T in the T+A framework is always positive</span>: the market is always technically superior. Integrate because A turns negative (holdup savings dominate), never because internal production is cheaper.</li>
+            <li><span class="critical-term">Learning curve ≠ economies of scale</span>: scale = more output now; learning = more cumulative output over time. These have different strategic implications.</li>
+            <li><span class="critical-term">First mover advantage is not automatic</span>: requires that the market be ready and the firm can consolidate before followers arrive. Google Glass is the canonical counter-example.</li>
+            <li><span class="critical-term">Nash equilibrium can be collectively terrible</span>: Honda/Toyota "Build Large / Build Large" yields $0 each. Equilibrium = no one wants to deviate unilaterally, not that anyone is happy.</li>
+            <li><span class="critical-term">Deferred response can beat tit-for-tat</span>: when misreads are probable, waiting to gather more information before retaliating avoids punishing cooperative behavior.</li>
+            <li><span class="critical-term">B−P (consumer surplus), not B alone, drives consumer choice</span>: a product with higher quality can lose to a cheaper rival if consumer surplus is lower.</li>
+            <li><span class="critical-term">Accommodated entry is sometimes rational</span>: when the cost of deterrence exceeds the profit benefit of remaining a monopolist, letting entrants in is the profit-maximizing strategy.</li>
+            <li><span class="critical-term">DOJ merger thresholds</span>: post-merger HHI &gt; 2,500 AND increase &gt; 200 points. Both conditions must be met.</li>
+          </ul>
+        </div>
+
+        <!-- Supplementary Material -->
+        <div class="review-section">
+          <h2>Supplementary 11–12: Vertical Boundaries &amp; Integration</h2>
+          <h3>Must-Remember Terms</h3>
+          <ul>
+            <li><span class="critical-term">Quasi-rent</span>: QR = π₁ − π₂ (profit in best relationship minus profit in next-best). This is the MAXIMUM holdup exposure.</li>
+            <li><span class="critical-term">Incomplete contracts</span>: all real contracts are incomplete (fully complete contracts are prohibitively expensive). This is what makes holdup possible.</li>
+            <li><span class="critical-term">Design attributes</span>: technical fits between adjacent production stages; small errors are extremely costly — pushes toward integration</li>
+            <li><span class="critical-term">Agency costs</span>: internal shirking + monitoring costs of integration</li>
+            <li><span class="critical-term">Influence costs</span>: employees lobbying for capital allocation instead of creating value</li>
+            <li><span class="critical-term">Combined efficiency</span>: C = T + A; C &lt; 0 → integrate; C &gt; 0 → buy</li>
+          </ul>
+          <h3>Critical Distinctions</h3>
+          <ul>
+            <li><span class="critical-term">Rent</span>: Absolute economic profit from best available use. Accounting profit ≠ rent (must subtract opportunity cost).</li>
+            <li><span class="critical-term">Quasi-Rent</span>: Differential profit: best use minus next-best use. This is the measure of holdup vulnerability.</li>
+          </ul>
+          <h3>Supplementary 13: Competitors and Competition</h3>
+          <p>Same content as Lecture 6 with additional emphasis on the U.S. airline industry historical cycle and the insight that Bertrand competition at P = MC is contingent on non-binding capacity constraints.</p>
+          <h3>Supplementary 14: Course Outline</h3>
+          <p>Assessment: Test 30% | Case Presentation 20% | Participation 20% (discussion + pre-class exercises) | Two Online Assignments 30% (15% each, due Weeks 5 and 10). Primary text: Besanko, Dranove, Shanley, and Schaefer, <em>Economics and Strategy</em>, 7th Edition.</p>
+        </div>
+
+      </div>
+    </main>
+
+    <footer class="no-print">
+      <p>Tip: Use <kbd>Ctrl+P</kbd> / <kbd>Cmd+P</kbd> to print this page as a study sheet.</p>
+    </footer>
+  </div>
+
+  <script src="js/nav.js" defer></script>
+</body>
+</html>

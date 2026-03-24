@@ -1,0 +1,788 @@
+<!-- ============================================================
+     CHUNK 01 — Lectures 1 & 2
+     Study Map fragment: .topic-block elements only
+     No page shell (html/head/body/nav)
+     ============================================================ -->
+
+<!-- ══════════════════════════════════════════════════════════════
+     LECTURE 1 — Introduction and Economic Primers
+     ══════════════════════════════════════════════════════════════ -->
+<div class="topic-block" id="t-lecture-01">
+  <div class="topic-header" onclick="toggleTopic('t-lecture-01')">
+    <div class="topic-icon">🧱</div>
+    <div class="topic-text">
+      <div class="topic-eyebrow">Lecture 1 · Economic Foundations</div>
+      <div class="topic-title">Introduction and Economic Primers</div>
+      <div class="topic-desc">Accounting vs Economic Cost, Fixed &amp; Variable Costs, Sunk &amp; Avoidable Costs, Average &amp; Marginal Cost, Demand Curve &amp; Willingness to Pay, Marginal Benefit, Price Elasticity of Demand, Game Theory, Nash Equilibrium, Case Studies</div>
+    </div>
+    <div class="topic-right">
+      <span class="topic-pill">10 sub-topics</span>
+      <span class="chevron">▶</span>
+    </div>
+  </div>
+  <div class="topic-body">
+    <div class="subtopic-grid">
+
+      <!-- ── 1. Accounting vs Economic Cost ── -->
+      <div class="subtopic" id="s-accounting-vs-economic-cost-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-accounting-vs-economic-cost-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Accounting Cost vs. Economic Cost</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Before any strategic analysis can begin, you need to know which version of "cost" is actually relevant to decision-making. <strong>Accounting cost</strong> records historical cash expenditures as they appear in financial statements — useful for external reporting but misleading for internal choices. <strong>Economic cost</strong> goes deeper: it is the value of the <strong>best foregone alternative</strong> use of a resource, i.e., the <strong>opportunity cost</strong>. The difference matters enormously: a firm that owns its building pays zero rent in accounting terms, but it still bears an economic cost equal to the rental income it could have earned by leasing that space to someone else. Strategic decisions made using only accounting cost will systematically undervalue the resources a firm deploys.</p>
+
+          <div class="section-label">THE CONCEPT IN FULL</div>
+          <p class="prose">Economic cost captures the <em>full sacrifice</em> of a choice, not just the cash outflow. It has two components: <strong>explicit costs</strong> (actual cash payments for inputs such as wages, materials, and lease payments) and <strong>implicit costs</strong> (the opportunity value of resources the firm already owns and deploys — owner's time, owned capital, proprietary know-how). A firm earns <strong>economic profit</strong> only when revenue exceeds both explicit and implicit costs. Because accounting profit ignores implicit costs, a business can show a healthy accounting profit while simultaneously destroying economic value. This is the precise meaning of "competitive advantage" — a firm earns sustained economic profit, not merely positive accounting profit, which means it outperforms the next-best use of its resources.</p>
+
+          <div class="section-label">KEY DISTINCTIONS</div>
+          <ul class="bullets">
+            <li><strong>Accounting cost</strong> — Based on historical expenditure as recorded in financial statements. Governed by GAAP/IFRS. Relevant for tax, reporting, and external stakeholders, but not for internal strategic decisions.</li>
+            <li><strong>Economic cost</strong> — The value of the best foregone alternative. Always forward-looking and always includes what you give up by choosing one path over another. The correct concept for pricing, entry, exit, and investment decisions.</li>
+            <li><strong>Opportunity cost</strong> — The specific form economic cost takes: the value of the next-best use of a resource. A manager earning $80,000 salary who could have earned $120,000 elsewhere bears a $120,000 economic cost, not $80,000.</li>
+            <li><strong>Economic profit</strong> — Revenue minus total economic costs (including all opportunity costs). Zero economic profit means the firm is earning exactly what its resources could earn elsewhere — it is breaking even in an economic sense, not losing money.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>The entire course's concept of <strong>competitive advantage</strong> rests on economic profit, not accounting profit. A firm has a durable advantage only when it earns returns <em>above</em> economic cost — above what the same resources could earn in their best alternative deployment. Misclassifying accounting cost as economic cost leads firms to overestimate profitability and underestimate what rivals could earn by capturing the same resources, producing systematically wrong decisions about entry, exit, and investment.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Fixed &amp; Variable Costs</span>
+            <span class="link-tag">Related: Sunk &amp; Avoidable Costs</span>
+            <span class="link-tag">Related: Economic Profit &amp; Competitive Advantage (L10)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 2. Fixed and Variable Costs ── -->
+      <div class="subtopic" id="s-fixed-variable-costs-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-fixed-variable-costs-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Fixed and Variable Costs</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">The most fundamental division in cost analysis is between costs that change with how much you produce and costs that do not. <strong>Fixed costs (TFC)</strong> remain constant regardless of output level — rent, property taxes, general administrative overhead. <strong>Variable costs (TVC)</strong> scale with production — raw materials, piece-rate labour, packaging. The boundary between them is less crisp in practice than in textbooks: many costs are <strong>semifixed</strong>, fixed within a certain output range but jumping discontinuously once that range is exceeded (e.g., adding a second production shift). Critically, whether a cost is fixed or variable depends on the <strong>time horizon</strong> — in the long run, almost all costs become variable as firms can renegotiate leases, resize their workforce, and replace capital.</p>
+
+          <div class="section-label">THE TC = TFC + TVC FRAMEWORK</div>
+          <p class="prose">Total cost at any output level is the sum of what you must pay regardless of output (fixed) and what you pay because of output (variable). Graphically, TFC is a flat horizontal line — it does not move as Q changes. TVC starts at zero and rises with Q. TC is the vertical sum of both, starting not at the origin but at the TFC intercept. This decomposition is the basis for break-even analysis, leverage assessment, and pricing floors. A firm with very high TFC relative to TVC has <strong>high operating leverage</strong>: profits are very sensitive to volume changes because each additional unit sold contributes almost entirely to covering the fixed base.</p>
+
+          <div class="section-label">THE FORMULA</div>
+          <div class="formula-wrap">
+            <div class="formula">TC = TFC + TVC</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              TC = Total Cost (all costs at output level Q)<br>
+              TFC = Total Fixed Cost (invariant to Q; e.g., rent, equipment leases)<br>
+              TVC = Total Variable Cost (scales with Q; e.g., materials, direct labour)<br>
+              <strong>Intuition:</strong> Every dollar of cost a firm incurs is either one it would pay at zero output (fixed) or one it incurs specifically because it produces (variable). Separating them lets you identify which costs disappear if you shut down a product line and which remain regardless — a distinction that drives entry, exit, and pricing choices.
+            </div>
+          </div>
+
+          <div class="section-label">WORKED EXAMPLE</div>
+          <ul class="bullets">
+            <li><strong>Bubble tea shop scenario:</strong> Monthly rent = $5,000 (TFC). Ingredient cost = $2 per cup (variable). At Q = 1,000 cups: TVC = $2,000; TC = $7,000. At Q = 2,000 cups: TVC = $4,000; TC = $9,000. The fixed cost remains $5,000 regardless.</li>
+            <li><strong>Pricing floor implication:</strong> In the short run, a firm must charge at least its variable cost per unit to avoid losing money on each cup sold. The fixed cost is irrelevant to this decision because it is incurred regardless.</li>
+            <li><strong>Semifixed example:</strong> Adding a second production shift adds labour costs discontinuously — the cost jumps, does not slide gradually upward. This makes cost curves step-shaped in practice rather than smooth.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Fixed costs create <strong>scale sensitivity</strong>: the same fixed base spread over more units produces lower average costs. This is the mechanism behind economies of scale (Lecture 2) and is why high-fixed-cost businesses — airlines, semiconductor fabs, streaming platforms — are so aggressive about volume. But the fixed/variable boundary shifts with the time horizon, so <strong>long-run decisions must recognise that today's "fixed" cost is tomorrow's avoidable commitment</strong>.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Average &amp; Marginal Cost</span>
+            <span class="link-tag">Related: Economies of Scale (L2)</span>
+            <span class="link-tag">Related: Sunk &amp; Avoidable Costs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 3. Sunk and Avoidable Costs ── -->
+      <div class="subtopic" id="s-sunk-avoidable-costs-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-sunk-avoidable-costs-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Sunk Costs and Avoidable Costs</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Not all fixed costs are the same: some can be recovered or avoided if you change course, and some cannot. A <strong>sunk cost</strong> is a cost already incurred that cannot be recovered regardless of what decision you make going forward — it is gone whether you continue or stop. An <strong>avoidable cost</strong> is one that can be eliminated by taking a specific action, such as exiting a market or cancelling a product line. The strategic rule is absolute: <strong>sunk costs should never influence forward-looking decisions</strong>. The only costs that matter for any decision are those that differ between the alternatives — i.e., the avoidable costs. Ignoring this principle (committing the <strong>sunk cost fallacy</strong>) is one of the most common and costly errors in managerial decision-making.</p>
+
+          <div class="section-label">THE SUNK vs. AVOIDABLE DISTINCTION IN FULL</div>
+          <p class="prose">Sunk costs and fixed costs are related but not identical — this is a common confusion. A fixed cost does not vary with output, but it may still be avoidable in the future: a lease that can be cancelled is a fixed cost that is also avoidable. A non-refundable equipment purchase is a fixed cost that is sunk. The decision-relevant classification is always <em>avoidable vs. sunk</em>, not fixed vs. variable. When a firm asks "should we exit this market?", the relevant calculation is: Can we avoid these costs by leaving? If yes, they are avoidable and must be counted. If no, they are sunk and should be set aside. The sunk cost fallacy leads firms to continue projects because of what they have already spent — but past spending cannot be recovered; only future avoidable costs can be.</p>
+
+          <div class="section-label">KEY COMPONENTS AND STRATEGIC IMPLICATIONS</div>
+          <ul class="bullets">
+            <li><strong>Sunk cost</strong> — Already spent and unrecoverable. Examples: non-refundable equipment purchases, upfront R&amp;D spending on abandoned projects, branding expenditure. Strategically irrelevant to forward decisions — do not include in any incremental analysis.</li>
+            <li><strong>Avoidable cost</strong> — Can be eliminated if you exit, discontinue, or change course. Examples: a lease that can be cancelled with 3 months' notice, labour that can be laid off, supplier contracts that can be terminated. Always include these in exit/continuation analysis.</li>
+            <li><strong>Sunk cost fallacy</strong> — The behavioural error of continuing a failing project because of past investment. "We've spent $10 million on this — we can't quit now." The $10 million is sunk; the question is only whether future expected revenues exceed future avoidable costs.</li>
+            <li><strong>Commitment device function of sunk costs</strong> — A firm that has made large sunk investments in an industry signals credibly to rivals that it will not exit easily. This can deter entry and intensify rivalry. (Connects to Lecture 7 entry deterrence and Lecture 8 strategic commitment.)</li>
+            <li><strong>Sunk cost asymmetry (incumbent vs. entrant)</strong> — Established firms have already sunk entry costs; entrants must still pay them. This asymmetry is a structural advantage for incumbents, a key concept in Lecture 7.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>Only avoidable costs are decision-relevant.</strong> A firm deciding whether to exit a market should compare future expected revenue to future avoidable costs — period. Sunk costs have already shaped the competitive landscape (they are a barrier to rivals and a commitment for the firm) but they must not distort the forward-looking calculation. This principle recurs in Lecture 4 (make-or-buy: only avoidable costs make integration worthwhile), Lecture 7 (sunk cost asymmetry as entry barrier), and throughout competitive analysis.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Fixed &amp; Variable Costs</span>
+            <span class="link-tag">Related: Make-or-Buy Decision (L4)</span>
+            <span class="link-tag">Related: Entry Deterrence &amp; Sunk Cost Asymmetry (L7)</span>
+            <span class="link-tag">Related: Strategic Commitment (L8)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 4. Average and Marginal Cost ── -->
+      <div class="subtopic" id="s-average-marginal-cost-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-average-marginal-cost-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Average Cost and Marginal Cost</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Two distinct ways of measuring cost have completely different decision roles. <strong>Average cost (AC)</strong> tells you the per-unit cost at a given scale — it answers "how much does each unit cost on average at this volume?" <strong>Marginal cost (MC)</strong> answers a different question: "how much does it cost to produce one more unit right now?" These are not interchangeable. AC is useful for assessing overall profitability and understanding scale. MC is the decision-relevant cost for output choices at the margin: a rational firm should expand production as long as the revenue from the next unit exceeds the cost of producing it — which means comparing marginal revenue to <em>marginal</em> cost, never average cost.</p>
+
+          <div class="section-label">THE FORMULAS</div>
+          <div class="formula-wrap">
+            <div class="formula">AC = TC / Q</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              AC = Average Cost (per-unit cost at output Q)<br>
+              TC = Total Cost at output Q<br>
+              Q = Quantity of output<br>
+              <strong>Intuition:</strong> AC spreads the entire cost burden — fixed and variable — across all units produced. At low Q, the fixed cost portion per unit is large, pushing AC high. As Q rises, fixed costs are diluted across more units, pulling AC down. This is the mechanical engine of economies of scale.
+            </div>
+          </div>
+          <div class="formula-wrap">
+            <div class="formula">MC = ΔTC / ΔQ</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              MC = Marginal Cost (cost of producing one additional unit)<br>
+              ΔTC = Change in total cost from producing ΔQ additional units<br>
+              ΔQ = Change in output (typically 1 unit)<br>
+              <strong>Intuition:</strong> Because fixed costs do not change as Q increases by one unit, MC = ΔTVC / ΔQ. MC captures only the additional variable cost incurred, making it the correct comparison against marginal revenue. Using AC instead of MC for output decisions leads to systematic overproduction or underproduction.
+            </div>
+          </div>
+
+          <div class="section-label">THE AC-MC RELATIONSHIP</div>
+          <ul class="bullets">
+            <li><strong>When MC &lt; AC</strong> — Each new unit costs less than the average, so it pulls the average down. Average cost is falling. This is the region of <strong>economies of scale</strong>.</li>
+            <li><strong>When MC = AC</strong> — The marginal unit costs exactly the average. Average cost is at its <strong>minimum</strong> — the efficient scale (minimum efficient scale, MES).</li>
+            <li><strong>When MC &gt; AC</strong> — Each new unit costs more than the average, pulling it up. Average cost is rising. This is the region of <strong>diseconomies of scale</strong>.</li>
+            <li><strong>Worked example:</strong> Bubble tea shop — TC = $7,000 at Q = 1,000 cups → AC = $7.00/cup. Producing cup 1,001 costs $2.10 in additional ingredients and marginal wear → MC = $2.10. Since MC ($2.10) &lt; AC ($7.00), AC is still falling — the shop benefits from producing more.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Confusing AC and MC is one of the most consequential analytical errors in strategy. <strong>AC includes sunk and fixed costs spread across all units; MC does not.</strong> A firm that prices based on AC (to "recover" fixed costs) may price too high and lose volume — while a firm that understands MC can set a floor at variable cost and compete effectively even at prices that look unprofitable on a full-cost accounting basis. The AC-MC relationship is the mathematical backbone of the entire economies of scale analysis in Lecture 2.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Economies of Scale (L2)</span>
+            <span class="link-tag">Related: U-Shaped &amp; L-Shaped Cost Curves (L2)</span>
+            <span class="link-tag">Related: Pricing Strategy (L6)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 5. Demand Curve and Willingness to Pay ── -->
+      <div class="subtopic" id="s-demand-curve-wtp-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-demand-curve-wtp-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Demand Curve and Willingness to Pay</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Every pricing and value-creation analysis in this course starts from the same foundation: the <strong>demand curve</strong>, which is a schedule of the <strong>maximum price consumers are willing to pay</strong> for each unit of a good. The demand curve slopes downward because of <strong>diminishing marginal benefit</strong> — each additional unit consumed provides less additional value than the one before. The area under the demand curve above the price paid is <strong>consumer surplus</strong> — value that consumers capture but do not pay for. Understanding this structure lets you see immediately where pricing power comes from and how different pricing strategies capture different portions of the total value created.</p>
+
+          <div class="section-label">THE DEMAND CURVE AS A WILLINGNESS-TO-PAY LADDER</div>
+          <p class="prose">Think of the demand curve not as an abstract line but as a ranking of all potential buyers from highest to lowest willingness to pay (WTP). The height of the curve at any quantity Q tells you the WTP of the marginal buyer at that volume — the last consumer willing to enter the market at that price. A <strong>uniform price</strong> captures only a portion of the value consumers would pay: all buyers with WTP above the price pay the same price and retain the difference as consumer surplus. <strong>Price discrimination</strong> strategies — such as NAYUKI's "50% off second piece" promotion (one box S$18.90, two boxes S$28.35) — are designed to capture more of this area by charging different prices for different units or different consumers, exploiting the fact that marginal WTP declines with each additional unit purchased.</p>
+
+          <div class="section-label">KEY COMPONENTS</div>
+          <ul class="bullets">
+            <li><strong>Willingness to Pay (WTP)</strong> — The maximum a consumer will pay for a unit. Equal to the height of the demand curve at that quantity. Driven by preferences, income, substitutes, and complementary goods.</li>
+            <li><strong>Consumer Surplus</strong> — WTP minus price paid, summed across all buyers. The triangular area between the demand curve and the horizontal price line. Represents value captured by consumers, not the firm.</li>
+            <li><strong>Diminishing Marginal Benefit</strong> — Each successive unit consumed is worth less to the consumer than the previous one. This is why demand curves slope down — and why NAYUKI can price a second unit at half price and still find buyers who would not have purchased a second box at full price.</li>
+            <li><strong>Price Discrimination rationale:</strong> Because WTP varies across units and consumers, a firm that charges a single uniform price leaves money on the table. Strategies that charge different prices for different units (second-degree discrimination) or different consumer segments (third-degree discrimination) can extract more total revenue from the same demand curve.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>The demand curve is not just a supply-and-demand diagram — it is a <strong>map of the value available to be created and captured</strong>. In Lecture 9, this framework is formalised as B (benefit, measured by WTP) in the <strong>B−C value creation framework</strong>. Every strategy that raises B — better quality, brand strength, network effects — shifts the demand curve upward, expanding the total surplus available. Every pricing strategy is an attempt to capture more of that surplus for the firm rather than leaving it with consumers.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Marginal Benefit</span>
+            <span class="link-tag">Related: Price Elasticity of Demand</span>
+            <span class="link-tag">Related: B−C Value Creation Framework (L9)</span>
+            <span class="link-tag">Related: Benefit Leadership (L10)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 6. Marginal Benefit ── -->
+      <div class="subtopic" id="s-marginal-benefit-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-marginal-benefit-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Marginal Benefit and Diminishing Marginal Benefit</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Marginal benefit (MB)</strong> is the additional value a consumer receives from consuming one more unit of a good or service. In practice, it is measured by the consumer's <strong>willingness to pay for that extra unit</strong> — not the average value of all units consumed, but the incremental value of the next one. Crucially, MB typically declines as consumption increases: this is the principle of <strong>diminishing marginal benefit</strong>. The first cup of coffee is worth a great deal; the fourth in a day is worth much less. This declining schedule is precisely why the demand curve slopes downward — each additional unit is worth less to the buyer, so they will only purchase more if the price falls.</p>
+
+          <div class="section-label">MB IN FULL: THE LINK TO DEMAND</div>
+          <p class="prose">At any given quantity Q, the height of the demand curve equals the marginal benefit of that unit to the consumer. This means the demand curve and the MB schedule are the same thing, just described differently. Optimal consumption from the consumer's perspective occurs where MB equals the price: the consumer keeps buying until the additional benefit of the next unit equals what they must pay for it. This equimarginal principle is also how firms should think about output: expand as long as marginal revenue (what the firm receives) exceeds marginal cost (what the firm pays). The parallel between consumer MB and firm MC optimisation is not coincidental — both are applications of the same economic logic.</p>
+
+          <div class="section-label">KEY APPLICATIONS</div>
+          <ul class="bullets">
+            <li><strong>Why demand curves slope downward:</strong> Each successive unit yields lower MB, so consumers will only take more at a lower price. The slope of the demand curve directly reflects the rate of diminishing MB.</li>
+            <li><strong>Multi-unit pricing (NAYUKI):</strong> First box at S$18.90 reflects high MB for the first unit. Second box at ~S$9.45 (half price) reflects the lower MB of a second unit. The firm prices each unit at (approximately) its MB to the marginal buyer, capturing more consumer surplus than a single uniform price would allow.</li>
+            <li><strong>Consumer surplus as aggregate MB surplus:</strong> Consumer surplus is the sum, across all units purchased, of the difference between MB (what each unit was worth) and price (what was paid). High diminishing MB creates large potential consumer surplus — more room for the firm to capture value through discrimination.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Diminishing marginal benefit is not a technicality — it is the reason pricing strategy exists as a field. <strong>If MB were constant, every consumer would pay the same for every unit and uniform pricing would be optimal.</strong> Because MB declines, sophisticated pricing — bundles, tiered pricing, loyalty discounts, promotional "second unit" deals — can systematically extract value that a single price misses. This connects directly to consumer surplus analysis in Lecture 9 and to benefit leadership in Lecture 10.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Demand Curve &amp; Willingness to Pay</span>
+            <span class="link-tag">Related: Price Elasticity of Demand</span>
+            <span class="link-tag">Related: Consumer Surplus (L9)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 7. Price Elasticity of Demand ── -->
+      <div class="subtopic" id="s-price-elasticity-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-price-elasticity-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Price Elasticity of Demand</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Price elasticity of demand (η)</strong> measures how responsive quantity demanded is to a change in price. Specifically, it quantifies the percentage change in quantity demanded caused by a 1 percent change in price. Why does this matter strategically? Because it tells you directly whether raising price will increase or decrease revenue, and it determines how much pricing power a firm actually holds. A firm facing <strong>inelastic demand</strong> (η &lt; 1) can raise prices with relatively small volume loss — revenue increases. A firm facing <strong>elastic demand</strong> (η &gt; 1) will lose volume so rapidly from a price increase that total revenue falls. Understanding elasticity is therefore a prerequisite for every pricing decision in the course.</p>
+
+          <div class="section-label">THE FORMULA</div>
+          <div class="formula-wrap">
+            <div class="formula">η = |%ΔQ / %ΔP| = |(ΔQ/Q) / (ΔP/P)|</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              η = Price elasticity of demand (always reported as an absolute value, so η ≥ 0)<br>
+              %ΔQ = Percentage change in quantity demanded<br>
+              %ΔP = Percentage change in price<br>
+              <strong>Intuition:</strong> The formula measures the "bang-per-buck" of a price change from the demand side. A value above 1 means quantity reacts more than proportionally to price — consumers are price-sensitive. A value below 1 means quantity reacts less than proportionally — consumers are relatively price-insensitive. The absolute value convention ensures elasticity is always positive (price and quantity move in opposite directions by law of demand).
+            </div>
+          </div>
+
+          <div class="section-label">ELASTICITY THRESHOLDS AND REVENUE IMPLICATIONS</div>
+          <ul class="bullets">
+            <li><strong>η &lt; 1 (Inelastic demand)</strong> — A 1% price increase causes less than 1% quantity decline. Price increases raise total revenue. Consumers are relatively unresponsive — typical of branded goods, necessities, or products with few substitutes. Example: if η = 0.75 and price rises 3%, quantity falls only 2.25% (= 3 × 0.75). Revenue rises.</li>
+            <li><strong>η = 1 (Unit elastic)</strong> — A 1% price increase causes exactly 1% quantity decline. Total revenue is unchanged. This is the inflection point of the revenue function.</li>
+            <li><strong>η &gt; 1 (Elastic demand)</strong> — A 1% price increase causes more than 1% quantity decline. Price increases reduce total revenue. Typical of commodity goods or markets with many close substitutes.</li>
+            <li><strong>Drivers of high elasticity (elastic demand):</strong> Many close substitutes available; the good is a luxury rather than necessity; the good is a large fraction of the consumer's budget; consumers have time to adjust (long run is more elastic than short run).</li>
+            <li><strong>Strategic connection to market power:</strong> Firms with differentiated products, strong brands, or unique capabilities face more inelastic demand — they have genuine pricing power. Commodity producers face highly elastic demand and are price-takers.</li>
+          </ul>
+
+          <div class="section-label">PEPSI-COLA ILLUSTRATION</div>
+          <ul class="bullets">
+            <li><strong>Failed strategy:</strong> Pepsi priced its 12-oz bottle at twice the price of Coca-Cola's 6-oz bottle. Consumers did not perceive sufficient brand value difference to justify double the price — demand was elastic relative to the Pepsi-Coca-Cola price ratio, and the strategy failed.</li>
+            <li><strong>Successful strategy:</strong> Pepsi repriced its 12-oz bottle at the <em>same</em> price as Coca-Cola's 6-oz bottle, offering twice the volume. This dramatically improved the quantity-for-price ratio, exploited consumer sensitivity to value-for-money (especially during the Depression), and pulled Pepsi out of bankruptcy. The move effectively made Pepsi's offer highly inelastic within its new competitive positioning — consumers were getting a dominant value deal.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Elasticity is the quantitative translation of market power: <strong>a firm with pricing power is a firm facing inelastic demand</strong>. The sources of inelastic demand — brand differentiation, switching costs, network effects, lack of substitutes — are precisely the sources of competitive advantage explored in Lectures 6 and 10. A firm that raises B (benefit) raises the WTP for its product, rotating the demand curve to be steeper (more inelastic), which directly translates to more pricing power and sustainable margins.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Demand Curve &amp; Willingness to Pay</span>
+            <span class="link-tag">Related: Market Power &amp; Market Structure (L6)</span>
+            <span class="link-tag">Related: Benefit Leadership (L10)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 8. Game Theory ── -->
+      <div class="subtopic" id="s-game-theory-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-game-theory-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Game Theory and Strategic Interaction</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Game theory</strong> is the branch of economics that analyses optimal decision-making when multiple rational agents each try to anticipate the actions and reactions of others. The reason it belongs at the very start of a strategy course is simple: strategy, by definition, involves rivals. You cannot determine the best price to charge, the right capacity to build, or whether to enter a market without accounting for what your competitors will do in response. Game theory provides the formal framework for this interdependence, transforming qualitative intuitions like "they might retaliate" into precise, analysable predictions. It is not a separate topic from competitive strategy — it is the analytical backbone of all competitive analysis that follows.</p>
+
+          <div class="section-label">THE PAYOFF MATRIX (NORMAL FORM GAME)</div>
+          <p class="prose">The payoff matrix (also called the normal form) is the primary tool for simultaneous-move games — situations where two or more players make decisions at the same time without observing each other's choice. Rows represent one player's strategies; columns represent the other's. Each cell contains the payoffs to both players from that strategy combination, written as (Row Player, Column Player). The power of this representation is that it makes every possible outcome of the interaction visible simultaneously, allowing systematic identification of best responses and equilibria.</p>
+
+          <div class="section-label">HOW TO APPLY: FINDING BEST RESPONSES</div>
+          <ul class="bullets">
+            <li><strong>Step 1:</strong> For each strategy the column player might choose (each column), identify which row gives the row player the highest payoff. Mark that cell as a best response for the row player.</li>
+            <li><strong>Step 2:</strong> For each strategy the row player might choose (each row), identify which column gives the column player the highest payoff. Mark that cell as a best response for the column player.</li>
+            <li><strong>Step 3:</strong> A <strong>Nash equilibrium</strong> is any cell where both players are simultaneously playing their best response — a cell marked as a best response for both players at once.</li>
+            <li><strong>Dominant strategy:</strong> If one strategy is the best response for a player regardless of what the rival does, it is a <strong>dominant strategy</strong>. Rational players always play dominant strategies, so these are identified first.</li>
+            <li><strong>Strategic settings where this applies:</strong> Capacity investment (Honda-Toyota), pricing (Pepsi-Coca-Cola), market entry, R&amp;D races, advertising spending — any situation where the best action depends on what a rival does simultaneously.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Game theory's most important lesson is that <strong>the individually rational outcome is often collectively suboptimal</strong>. In the Honda-Toyota expansion game, both firms choosing "Build Large" yielded $0, $0 — worse than mutual restraint at $18, $18 — but neither firm could unilaterally switch without being exploited. This prisoner's dilemma structure recurs across the entire course: in price wars (L6), entry deterrence (L7), capacity races (L8), and coordination failures (L9). Understanding it is the first step to finding strategies that escape it.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Nash Equilibrium</span>
+            <span class="link-tag">Related: Cournot &amp; Bertrand Competition (L6)</span>
+            <span class="link-tag">Related: Strategic Commitment (L8)</span>
+            <span class="link-tag">Related: Coordination &amp; Folk Theorem (L8–L9)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 9. Nash Equilibrium ── -->
+      <div class="subtopic" id="s-nash-equilibrium-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-nash-equilibrium-01')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Nash Equilibrium</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">A <strong>Nash equilibrium</strong> is a set of strategies — one per player — such that <strong>no player can improve their own payoff by unilaterally changing their strategy</strong>, given what all other players are doing. It is the central solution concept of non-cooperative game theory, and it is the tool that predicts how strategic interactions settle. The equilibrium is stable because no individual has an incentive to deviate: each player is already playing their best response to the others. Notice that Nash equilibrium says nothing about the outcome being collectively optimal — a Nash equilibrium can leave all players worse off than some alternative outcome, as long as no single player can improve by deviating alone.</p>
+
+          <div class="section-label">THE HONDA-TOYOTA EXPANSION GAME</div>
+          <p class="prose">In the Honda-Toyota game, each firm chooses among "Do Not Expand," "Build a Small Plant," or "Build a Large Plant," simultaneously and without observing the rival's choice. The payoff matrix reveals the profit outcomes for all nine combinations. Finding the Nash equilibrium requires identifying what each firm would do if the rival chose each possible strategy, then finding the cell from which neither firm would deviate. The lesson: even if mutual restraint (Do Not Expand, Do Not Expand, yielding $18, $18 each) is collectively optimal, it may not be a Nash equilibrium — meaning it is unstable without coordination mechanisms. If "Build Large" is each firm's best response to "Build Large" by the other, then (Build Large, Build Large) may be the Nash equilibrium even if it yields $0, $0 — a classic prisoner's dilemma.</p>
+
+          <div class="section-label">KEY PROPERTIES AND APPLICATIONS</div>
+          <ul class="bullets">
+            <li><strong>Stability:</strong> At a Nash equilibrium, no player wants to deviate given the others' strategies. The equilibrium is self-enforcing — it does not require coordination or enforcement.</li>
+            <li><strong>Multiplicity:</strong> Games can have zero, one, or multiple Nash equilibria. When multiple equilibria exist, a further theory of equilibrium selection (focal points, communication) is needed — relevant in Lecture 9.</li>
+            <li><strong>Collective suboptimality:</strong> Nash equilibrium outcomes are often Pareto-inferior — everyone could be made better off if they coordinated on a different outcome. The prisoner's dilemma structure is endemic in competitive markets.</li>
+            <li><strong>Dominant strategy equilibrium:</strong> If both players have dominant strategies, the Nash equilibrium is found at their intersection — the easiest case to solve.</li>
+            <li><strong>Connection to repeated games:</strong> In one-shot games, Nash equilibrium typically yields competitive outcomes. In repeated games (Lecture 8), the folk theorem shows that cooperative outcomes can be sustained as Nash equilibria of the repeated game — tit-for-tat strategies make deviation unprofitable when the future matters sufficiently.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>Nash equilibrium is the prediction of how rational rivals will settle in any strategic interaction.</strong> Every competitive model in the rest of this course — Cournot output competition (L6), Bertrand price competition (L6), entry deterrence games (L7), Stackelberg quantity leadership (L8), and cooperative pricing (L8–L9) — derives its prediction from Nash equilibrium. If you can find the Nash equilibrium of a game, you know what rational competitors will do. If you can design the game — by changing the payoffs through commitment — you can shift the equilibrium in your favour.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Game Theory</span>
+            <span class="link-tag">Related: Cournot &amp; Bertrand Equilibria (L6)</span>
+            <span class="link-tag">Related: Entry Deterrence (L7)</span>
+            <span class="link-tag">Related: Strategic Commitment &amp; Folk Theorem (L8)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 10. Case Studies ── -->
+      <div class="subtopic" id="s-cases-01">
+        <div class="subtopic-hdr" onclick="toggleSub('s-cases-01')">
+          <div class="dot case"></div>
+          <div class="subtopic-title">Case Studies: NAYUKI, Pepsi vs. Coca-Cola, Honda-Toyota</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Three real-world cases anchor Lecture 1's theory in practice. Together they cover cost classification (NAYUKI cost structure), demand and price discrimination (NAYUKI multi-unit pricing), competitive pricing strategy and demand elasticity (Pepsi vs. Coca-Cola), and strategic interaction under uncertainty (Honda-Toyota expansion game). Each case is an application of at least one of the core frameworks — and each demonstrates that theory missteps, not just bad luck, explain business failures.</p>
+
+          <div class="section-label">CASE 1 — NAYUKI: COST STRUCTURE AND MULTI-UNIT PRICING</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> NAYUKI is a premium Chinese tea beverage chain with high-traffic retail locations. Its cost structure is dominated by fixed costs — prime-location rent, brand fit-out, equipment — with relatively low variable cost per cup. This creates high operating leverage: volume is everything.</li>
+            <li><strong>Pricing strategy:</strong> One box: S$18.90 (full price). Two boxes: S$28.35 (second box at ~50% off, or S$9.45). This is <strong>second-degree price discrimination</strong> exploiting diminishing marginal benefit: the first box is worth more to the consumer than the second, so pricing the second unit lower captures buyers who would not purchase a second box at full price, increasing total revenue without lowering the price on the first unit.</li>
+            <li><strong>Strategic lesson:</strong> Understanding how MB declines with consumption gives firms a pricing tool. A uniform price captures the area of the demand curve above the single price; tiered pricing captures more of the total area under the curve.</li>
+          </ul>
+
+          <div class="section-label">CASE 2 — PEPSI vs. COCA-COLA (1930s): COMPETITIVE PRICING AND ELASTICITY</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> Pepsi-Cola had filed for bankruptcy twice in 12 years by the 1930s. It had very low production costs (using recycled 12-oz beer bottles vs. Coca-Cola's 6-oz bottles) but faced the overwhelming brand dominance of Coca-Cola. The strategic question: how does a financially weak challenger survive against a dominant branded rival?</li>
+            <li><strong>Failed approach:</strong> Pricing the 12-oz Pepsi at twice the price of the 6-oz Coca-Cola. Rationally, twice the volume should be worth twice the price — but consumer perception of the Pepsi brand did not support paying a premium over Coke. Demand was elastic relative to the premium, and the strategy failed.</li>
+            <li><strong>Successful approach:</strong> Repricing the 12-oz Pepsi at the same price as the 6-oz Coca-Cola. Consumers perceived this as dramatically better value-for-money — twice the quantity for the same price. During the Depression, this quantity/price sensitivity was especially acute. The strategy pulled Pepsi out of bankruptcy.</li>
+            <li><strong>Strategic lesson:</strong> Pricing strategy must account for both elasticity (how sensitive consumers are to price) and perceived value. A cost advantage (cheap bottles) is only useful if converted into a value advantage that consumers can perceive and respond to. Inelastic demand requires differentiation; elastic demand rewards value-for-money positioning.</li>
+          </ul>
+
+          <div class="section-label">CASE 3 — HONDA-TOYOTA EXPANSION GAME: NASH EQUILIBRIUM IN PRACTICE</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> Both Honda and Toyota are considering capacity expansion in a growing market. Each must decide — without observing the other — whether to do nothing, build a small plant, or build a large plant. The payoff matrix captures all nine combinations of outcomes.</li>
+            <li><strong>Finding Nash equilibrium:</strong> For each possible rival strategy, identify each firm's best response. The Nash equilibrium is the cell where both firms are simultaneously playing best responses — the stable outcome from which neither would deviate alone.</li>
+            <li><strong>Key finding:</strong> The collectively optimal outcome (mutual restraint at $18, $18 each) may not be the Nash equilibrium if unilateral expansion is profitable. The (Build Large, Build Large) outcome at $0, $0 may be stable even though it destroys all profits — a prisoner's dilemma structure.</li>
+            <li><strong>Strategic lesson:</strong> Capacity decisions cannot be made as if rivals do not exist. The optimal strategy depends on what a rational rival will do. Identifying the Nash equilibrium before acting prevents the error of assuming rivals will accommodate your expansion with restraint.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>All three cases illustrate the same meta-lesson: <strong>strategy is analysis, not intuition</strong>. NAYUKI's pricing worked because its designers understood diminishing MB. Pepsi survived because it understood demand elasticity and consumer value perception. Honda or Toyota that correctly solves the expansion game avoids the trap of mutual overbuilding. Each failure mode — mispricing, misreading elasticity, ignoring rivals' responses — corresponds to a theoretical error that the frameworks in this lecture are designed to prevent.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Marginal Benefit &amp; Price Discrimination</span>
+            <span class="link-tag">Related: Price Elasticity of Demand</span>
+            <span class="link-tag">Related: Nash Equilibrium</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /subtopic-grid -->
+  </div><!-- /topic-body -->
+</div><!-- /topic-block t-lecture-01 -->
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     LECTURE 2 — Introduction to Horizontal Boundaries
+     ══════════════════════════════════════════════════════════════ -->
+<div class="topic-block" id="t-lecture-02">
+  <div class="topic-header" onclick="toggleTopic('t-lecture-02')">
+    <div class="topic-icon">📐</div>
+    <div class="topic-text">
+      <div class="topic-eyebrow">Lecture 2 · Horizontal Boundaries</div>
+      <div class="topic-title">Introduction to Horizontal Boundaries</div>
+      <div class="topic-desc">Horizontal Boundaries Defined, Economies of Scale, Diseconomies of Scale, AC-MC Relationship, U-Shaped Cost Curve, L-Shaped Cost Curve, Economies of Scope, Case Studies</div>
+    </div>
+    <div class="topic-right">
+      <span class="topic-pill">8 sub-topics</span>
+      <span class="chevron">▶</span>
+    </div>
+  </div>
+  <div class="topic-body">
+    <div class="subtopic-grid">
+
+      <!-- ── 1. Horizontal Boundaries Defined ── -->
+      <div class="subtopic" id="s-horizontal-boundaries-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-horizontal-boundaries-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Horizontal Boundaries: Definition and Strategic Stakes</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Every firm must answer two questions about the scope of its operations: How much output should it produce? And how many different products or markets should it serve? These are the questions of <strong>horizontal boundaries</strong> — the strategic dimensions describing a firm's <strong>size</strong> (volume in a given market) and <strong>scope</strong> (variety of products offered). Horizontal boundaries are distinct from <strong>vertical boundaries</strong>, which concern how many stages of the production chain a firm controls internally. Getting horizontal boundaries right means understanding the economic forces — specifically, the costs of scale and scope — that determine where the efficient frontier lies.</p>
+
+          <div class="section-label">WHY HORIZONTAL BOUNDARIES MATTER STRATEGICALLY</div>
+          <p class="prose">Horizontal boundary decisions are not just operational choices — they are strategic commitments that shape competitive position. A firm that grows too large may face diseconomies of scale, eroding its cost advantage. A firm that stays too small may fail to achieve minimum efficient scale, putting it at a cost disadvantage relative to larger rivals. A firm that diversifies into products where economies of scope do not exist will face higher costs than focused specialists. And the horizontal boundaries that firms adopt in equilibrium collectively determine market structure: whether an industry is characterised by a few large firms or many small ones depends largely on the scale and scope economics of production.</p>
+
+          <div class="section-label">KEY DIMENSIONS</div>
+          <ul class="bullets">
+            <li><strong>Size (horizontal scale)</strong> — How much of a single product a firm produces. Determined by economies and diseconomies of scale. Measured against minimum efficient scale (MES) — the output at which average cost is minimised.</li>
+            <li><strong>Scope (horizontal breadth)</strong> — How many related products or markets the firm serves. Determined by economies of scope — whether joint production is cheaper than separate production. A firm with genuine scope economies can profitably serve multiple markets; one without them faces a cost penalty for diversification.</li>
+            <li><strong>Market structure connection:</strong> When scale economies are large relative to market demand, only a few firms can achieve MES — industries become oligopolies or monopolies. When scale economies are modest, many small firms can coexist — industries remain fragmented. The shape of the cost curve (U vs. L) determines this relationship.</li>
+            <li><strong>Vertical vs. horizontal distinction:</strong> Vertical boundaries ask "which stages of production do we perform in-house?" Horizontal boundaries ask "how much do we produce and how many products do we offer?" Lectures 2–3 focus on horizontal; Lectures 4–5 focus on vertical.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>Horizontal boundaries are the output of the economics of scale and scope, not an input to them.</strong> A firm that understands its cost curve — where it achieves minimum average cost, whether scope savings exist — can set boundaries to maximise cost efficiency and competitive advantage. A firm that sets boundaries based on intuition or tradition risks being either too small to compete on cost or too large to manage effectively. These choices feed directly into Lecture 7's structural entry barriers (MES as barrier) and Lecture 10's impediments to imitation (scale economies as isolating mechanism).</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Economies of Scale</span>
+            <span class="link-tag">Related: Economies of Scope</span>
+            <span class="link-tag">Related: Minimum Efficient Scale</span>
+            <span class="link-tag">Related: Structural Entry Barriers (L7)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 2. Economies of Scale ── -->
+      <div class="subtopic" id="s-economies-of-scale-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-economies-of-scale-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Economies of Scale</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Economies of scale</strong> exist when a firm's <strong>average cost falls as its output rises</strong>. They are the primary economic force driving firms to grow larger, and they shape market structure by determining what the minimum viable size of a competitor is. Scale economies arise principally from the <strong>spreading of fixed costs</strong> over more units: the same plant, the same management team, the same R&amp;D investment, the same brand — all of these fixed investments cost the same whether you produce 1,000 or 1,000,000 units, so their per-unit burden shrinks as volume grows. Firms in industries with substantial economies of scale face intense pressure to grow, because rivals that achieve larger scale will have lower average costs and can undercut on price.</p>
+
+          <div class="section-label">THE MECHANICS OF SCALE ECONOMIES</div>
+          <p class="prose">The mathematical condition for economies of scale is simply that <strong>MC &lt; AC</strong>: when the cost of the marginal unit is less than the average cost of all previous units, adding that unit pulls the average down. This happens in the declining portion of the average cost curve. The primary driver at low output levels is fixed cost spreading — a $1,000,000 factory paid off across 10 units yields AC of $100,000; paid off across 1,000,000 units yields AC of $1. Beyond fixed cost spreading, operational efficiencies at larger scale (specialisation of labour, more efficient machinery, better capacity utilisation) can continue to push MC below AC.</p>
+
+          <div class="section-label">THE FORMULA (ECONOMIES OF SCALE CONDITION)</div>
+          <div class="formula-wrap">
+            <div class="formula">Economies of scale exist when: MC &lt; AC, which implies dAC/dQ &lt; 0</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              MC = Marginal cost (cost of one additional unit)<br>
+              AC = Average cost (TC / Q; cost per unit at current output)<br>
+              dAC/dQ = Rate of change of average cost with respect to output (negative = falling AC)<br>
+              <strong>Intuition:</strong> When each new unit costs less than what you have been spending on average, it must pull the average down — just as a student whose next exam score is below their current average lowers that average. The condition MC &lt; AC is the universal indicator of economies of scale, regardless of what specific mechanisms (fixed cost spreading, specialisation, etc.) are generating them.
+            </div>
+          </div>
+
+          <div class="section-label">QUANTITATIVE EXAMPLE</div>
+          <ul class="bullets">
+            <li><strong>Setup:</strong> Factory with fixed costs of $1,000,000 and variable cost per unit of $10.</li>
+            <li><strong>At Q = 1,000:</strong> TC = $1,010,000; AC = $1,010. MC = $10. Since MC ($10) &lt; AC ($1,010), AC is falling — strong economies of scale.</li>
+            <li><strong>At Q = 10,000:</strong> TC = $1,100,000; AC = $110. MC = $10. Still MC &lt; AC, so economies of scale continue.</li>
+            <li><strong>At Q = 100,000:</strong> TC = $2,000,000; AC = $20. MC = $10. Still below AC — economies of scale persist. If capacity constraints then push MC above $20 beyond 100,000 units, diseconomies begin.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>Economies of scale are simultaneously a <strong>cost advantage driver</strong> and a <strong>structural entry barrier</strong>. A firm that achieves large scale has lower AC than a smaller rival — a cost advantage that is self-reinforcing if it enables lower prices that drive further volume. And from the entrant's perspective, achieving MES quickly enough to compete is a prerequisite for survival. This dual role — internal efficiency driver and external competitive shield — is why scale economics threads through Lectures 2, 3, 7, and 10 of the course.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Diseconomies of Scale</span>
+            <span class="link-tag">Related: U-Shaped &amp; L-Shaped Cost Curves</span>
+            <span class="link-tag">Related: Minimum Efficient Scale</span>
+            <span class="link-tag">Related: Structural Entry Barriers (L7)</span>
+            <span class="link-tag">Related: Sources of Scale Economies (L3)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 3. Diseconomies of Scale ── -->
+      <div class="subtopic" id="s-diseconomies-of-scale-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-diseconomies-of-scale-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Diseconomies of Scale</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Diseconomies of scale</strong> occur when a firm's <strong>average cost rises as it expands output beyond the efficient scale</strong>. They represent the upper bound on efficient firm size in the traditional model: there is a point beyond which getting bigger makes you more expensive, not cheaper. The causes are different from the causes of economies of scale — diseconomies typically arise from <strong>capacity constraints</strong> (pushing physical plant beyond its design limits raises maintenance and per-unit wear costs), <strong>coordination failures</strong> (larger organisations require more management layers, communication channels, and bureaucratic processes), and <strong>organisational complexity</strong> (more complex product lines, geographies, and employee relationships create agency costs and decision-making delays).</p>
+
+          <div class="section-label">DISECONOMIES IN FULL: THE MOTOROLA CASE</div>
+          <p class="prose">Motorola's experience from the late 1980s through the 1990s is the textbook illustration of diseconomies of scale materialising in a high-technology firm. In 1989, revenues were $10 billion. By 1995, revenues had grown to $27 billion with $1.8 billion in profit — Motorola ranked 24th on the Fortune 500. By 2000, revenues reached $37 billion, but profit had collapsed to $1.3 billion and the Fortune 500 ranking had fallen to 109th. Revenue grew; profitability collapsed. This pattern — revenue growth outpacing profit growth, then reversing — is the empirical signature of diseconomies of scale: average costs rose faster than revenues as the organisation became too large to manage efficiently. Bureaucracy, complacency, and the cost of coordinating a vastly larger and more complex enterprise eroded the margins that a leaner Motorola had sustained.</p>
+
+          <div class="section-label">KEY SOURCES OF DISECONOMIES</div>
+          <ul class="bullets">
+            <li><strong>Capacity constraints:</strong> Physical plant and equipment have design limits. Operating beyond them increases per-unit cost through higher breakdown rates, maintenance expense, and overtime premiums. The marginal cost of output rises sharply.</li>
+            <li><strong>Coordination costs:</strong> As firms grow, communication chains lengthen, decision rights become diffuse, and information loss increases through hierarchical layers. Managing a $37 billion Motorola requires exponentially more coordination than managing a $10 billion one.</li>
+            <li><strong>Bureaucratic inefficiency:</strong> Larger organisations develop more rules, procedures, and approval processes that slow responsiveness and raise overhead costs. The same decision that takes one day in a start-up takes three weeks in a large corporation.</li>
+            <li><strong>Agency costs:</strong> Larger, more dispersed workforces face greater principal-agent problems — employees' objectives diverge more from owners', requiring costly monitoring, incentive systems, and control mechanisms.</li>
+            <li><strong>Motorola's specific failure:</strong> Revenues $10B (1989) → $27B at $1.8B profit (1995, Fortune #24) → $37B at $1.3B profit (2000, Fortune #109). Profitability per dollar of revenue fell dramatically — the hallmark of rising average costs.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>Growth is not inherently value-creating.</strong> Motorola's trajectory shows that revenue growth that exceeds an organisation's ability to coordinate efficiently produces diseconomies that can destroy more value than the growth creates. The strategic implication is that firms must actively manage organisational structure, decision rights, and complexity as they scale — and must honestly assess whether their industry's cost curve is U-shaped (eventually rising) or L-shaped (flat). Only if the curve is genuinely L-shaped can firms grow indefinitely without facing the right-hand side of the efficiency trap.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Economies of Scale</span>
+            <span class="link-tag">Related: U-Shaped Cost Curve</span>
+            <span class="link-tag">Related: Minimum Efficient Scale</span>
+            <span class="link-tag">Related: Motorola Case Study</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 4. AC-MC Relationship ── -->
+      <div class="subtopic" id="s-ac-mc-relationship-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-ac-mc-relationship-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">The AC-MC Relationship and Minimum Efficient Scale</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">The relationship between <strong>average cost (AC)</strong> and <strong>marginal cost (MC)</strong> is the mechanistic backbone of all scale economics. It is not just a textbook identity — it is a diagnostic tool that tells you exactly where on the cost curve a firm operates and whether expanding or contracting output will lower per-unit costs. The rule is simple and universal: <strong>when MC &lt; AC, AC is falling</strong> (economies of scale); <strong>when MC = AC, AC is at its minimum</strong> (minimum efficient scale); <strong>when MC &gt; AC, AC is rising</strong> (diseconomies of scale). A firm that can locate itself on this spectrum — and knows whether its cost curve is U-shaped or L-shaped — has a complete picture of its scale economics.</p>
+
+          <div class="section-label">THE RELATIONSHIP IN FULL</div>
+          <p class="prose">Think of it like a grade point average. If your new exam score (marginal) is below your current GPA (average), your GPA falls. If your new score is above it, your GPA rises. If your new score exactly equals your current GPA, it stays flat. Average cost works exactly the same way. This mathematical identity means that the shape of the AC curve is entirely determined by the relationship between MC and AC — and the <strong>minimum efficient scale (MES)</strong> is precisely the output at which MC crosses AC from below. Firms operating below MES face higher-than-necessary average costs. Firms operating above MES (in the U-shaped model) face rising average costs from diseconomies. This places MES at the centre of competitive analysis: rivals that achieve MES have a structural cost advantage over smaller competitors.</p>
+
+          <div class="section-label">KEY CONCEPTS AND DECISION RULES</div>
+          <ul class="bullets">
+            <li><strong>MC &lt; AC → Economies of scale region:</strong> Every additional unit pulls average cost down. The firm gains efficiency by expanding. Incentive is to grow.</li>
+            <li><strong>MC = AC → Minimum Efficient Scale (MES):</strong> Average cost is at its lowest point. This is the optimal firm size in the U-shaped model. It is the scale at which a new entrant must operate to compete on equal cost footing with incumbents.</li>
+            <li><strong>MC &gt; AC → Diseconomies of scale region:</strong> Every additional unit pushes average cost up. The firm loses efficiency by expanding further. Incentive is to reduce output or restructure.</li>
+            <li><strong>MES as entry barrier:</strong> If MES is large relative to total market demand, only a few firms can co-exist at efficient scale — the market becomes an oligopoly. If MES is small relative to demand, many firms can compete efficiently — the market remains fragmented. (Connects to Lecture 7.)</li>
+            <li><strong>Short run vs. long run:</strong> The MC-AC relationship differs across time horizons. The L-shaped vs. U-shaped debate is specifically about the <strong>long-run average cost curve</strong> — when all inputs, including capital, can be adjusted. In the short run, capacity constraints make the curve look U-shaped even in industries that are L-shaped in the long run.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>MES is the single most important output of scale analysis for competitive strategy. <strong>A market's structure — oligopoly vs. competitive fragmentation — is largely determined by the ratio of MES to total market demand.</strong> When MES/Market Demand is large, the market can support only a few efficient competitors. This ratio is the quantitative link between cost economics (Lectures 1–2) and market structure (Lecture 6), entry barriers (Lecture 7), and imitation barriers (Lecture 10).</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Economies of Scale</span>
+            <span class="link-tag">Related: U-Shaped &amp; L-Shaped Cost Curves</span>
+            <span class="link-tag">Related: Market Structure (L6)</span>
+            <span class="link-tag">Related: Structural Entry Barriers (L7)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 5. U-Shaped Cost Curve ── -->
+      <div class="subtopic" id="s-u-shaped-cost-curve-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-u-shaped-cost-curve-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">The U-Shaped Average Cost Curve</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">The <strong>U-shaped average cost curve</strong> is the traditional model of how per-unit costs evolve with output. It begins steeply negative — as low volumes of output must bear the full fixed cost burden, AC is extremely high. As output expands, fixed costs are spread over more units and AC falls, reaching a minimum at <strong>minimum efficient scale (MES)</strong>. Beyond MES, the curve turns upward: capacity constraints, coordination costs, and organisational complexity cause AC to rise again, giving the curve its distinctive U shape. This model implies that every industry has a unique <strong>optimal firm size</strong> — too small means cost disadvantage on the left side; too large means cost disadvantage on the right side.</p>
+
+          <div class="section-label">THE U-SHAPED CURVE IN FULL</div>
+          <p class="prose">The U-shaped model is the standard textbook treatment and has well-known theoretical foundations. On the left-hand declining portion, MC &lt; AC — the regime of economies of scale, driven by fixed cost spreading and operational efficiencies at larger scale. At the bottom of the U, MC = AC — this is MES, the efficient scale. On the right-hand rising portion, MC &gt; AC — the regime of diseconomies of scale, driven by capacity constraints and organisational complexity. The U-shape implies that incumbent firms operating at MES have a cost advantage over both smaller entrants (who are still on the declining portion) and larger competitors (who have over-expanded into diseconomies). In industries with steeply declining and rising portions, only firms near MES survive — this creates natural oligopolies or even natural monopolies.</p>
+
+          <div class="section-label">HOW TO APPLY THE U-SHAPED FRAMEWORK</div>
+          <ul class="bullets">
+            <li><strong>Identify MES:</strong> Where is the bottom of the cost curve? This is the efficient scale target for competitive strategy. Firms should plan to reach MES as quickly as possible — operating below it means cost disadvantage.</li>
+            <li><strong>Assess entry conditions:</strong> Can a new entrant achieve MES within a reasonable ramp-up period? If achieving MES requires large upfront investment or long time horizons, it functions as a structural entry barrier (Lecture 7).</li>
+            <li><strong>Evaluate merger rationale:</strong> If two firms below MES combine, they may reach MES — a genuine cost efficiency gain. If two firms already at MES combine, the merged firm may overshoot MES and enter diseconomies — destroying value despite scale.</li>
+            <li><strong>Natural monopoly condition:</strong> If the MES of a single firm is larger than total market demand, it is impossible for more than one firm to achieve efficient scale — a natural monopoly (utilities, some network industries).</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>The U-shaped model provides a precise answer to "how big should the firm be?" — but it rests on the assumption that diseconomies <em>do</em> eventually arise. <strong>If the empirical evidence says the curve is L-shaped (no significant right-hand upturn), the U-shaped model's prediction of an optimal firm size is wrong.</strong> This is why the U vs. L distinction matters so much: it determines whether competitive strategy should focus on finding the optimal size or on achieving threshold scale and then winning on non-cost dimensions.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Diseconomies of Scale</span>
+            <span class="link-tag">Related: L-Shaped Cost Curve</span>
+            <span class="link-tag">Related: Minimum Efficient Scale</span>
+            <span class="link-tag">Related: Natural Monopoly (L6)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 6. L-Shaped Cost Curve ── -->
+      <div class="subtopic" id="s-l-shaped-cost-curve-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-l-shaped-cost-curve-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">The L-Shaped Average Cost Curve</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">The <strong>L-shaped average cost curve</strong> is the empirically observed alternative to the U-shaped model in many real industries. In the L-shaped model, AC <strong>falls sharply at low output levels</strong> — just as in the U-shaped model — but then <strong>flattens out across a wide range of output</strong> rather than rising again. The curve looks like a capital "L" rotated slightly: a steep initial decline, then a long, roughly horizontal section with no significant upturn. The strategic implication is profound: there is no unique optimal firm size. Many output levels are equally efficient. Large firms do not necessarily face rising unit costs — they simply operate on the flat portion of the curve alongside equally efficient smaller rivals.</p>
+
+          <div class="section-label">THE EMPIRICAL EVIDENCE</div>
+          <p class="prose">The L-shaped model is not just theoretical speculation — it is supported by multiple empirical cost function studies. <strong>Joel Dean's</strong> pioneering cost function research and <strong>J. Johnston's</strong> empirical studies found that long-run average cost curves in many industries flatten rather than rise at large scale. <strong>Vinod Gupta's</strong> analysis of <strong>29 Indian manufacturing industries</strong> found that <strong>18 out of 29</strong> exhibited L-shaped cost curves — a majority. This evidence fundamentally challenges the universality of the U-shaped model and suggests that diseconomies of scale, while real in some industries (Motorola), are absent or mild in many others. Industries with very low marginal costs relative to fixed costs — software, capital-intensive manufacturing, network platforms — are especially likely to exhibit L-shaped curves.</p>
+
+          <div class="section-label">STRATEGIC IMPLICATIONS OF THE L-SHAPED CURVE</div>
+          <ul class="bullets">
+            <li><strong>No natural upper bound on efficient firm size:</strong> In L-shaped industries, there is no cost penalty for being large. Large and small firms can coexist on the flat portion of the curve with equal unit costs. The "optimal size" problem dissolves.</li>
+            <li><strong>Threshold scale is the strategic target:</strong> The key strategic imperative is to achieve the <em>initial</em> threshold scale — the output level where the steep portion of the curve flattens out — as quickly as possible. Before that point, the firm faces a cost disadvantage. After it, scale provides no further cost advantage or disadvantage.</li>
+            <li><strong>Compete on non-cost dimensions:</strong> Once threshold scale is achieved, competition shifts from cost reduction to other dimensions — innovation, quality, brand, customer experience. In U-shaped industries, firms must constantly manage size; in L-shaped industries, they can focus on differentiation.</li>
+            <li><strong>Market concentration:</strong> L-shaped curves allow large firms to survive without diseconomies, potentially leading to high concentration. But unlike natural monopoly, the flat portion means the market can support multiple large firms at equal cost — an oligopoly rather than monopoly outcome.</li>
+            <li><strong>Empirical test:</strong> Dean, Johnston, Gupta studies; 18/29 Indian manufacturing industries showed L-shaped curves. L-shaped outcomes are common in capital-intensive, network, and software industries.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>The L-shaped vs. U-shaped distinction is not academic — it fundamentally changes what competitive strategy looks like.</strong> In U-shaped industries, strategic focus is on reaching and staying at MES. In L-shaped industries, strategic focus is on reaching threshold scale fast, then winning on quality, innovation, and brand. Misidentifying a U-shaped industry as L-shaped (and over-expanding into diseconomies) or misidentifying an L-shaped industry as U-shaped (and obsessing over optimal size rather than differentiation) both lead to systematic strategic error.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: U-Shaped Cost Curve</span>
+            <span class="link-tag">Related: Economies of Scale</span>
+            <span class="link-tag">Related: Diseconomies of Scale</span>
+            <span class="link-tag">Related: Market Structure (L6)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 7. Economies of Scope ── -->
+      <div class="subtopic" id="s-economies-of-scope-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-economies-of-scope-02')">
+          <div class="dot"></div>
+          <div class="subtopic-title">Economies of Scope</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose"><strong>Economies of scope</strong> exist when it is <strong>cheaper for one firm to produce two goods jointly than for two separate firms each to produce one of those goods alone</strong>. Scope economies are the cost-side justification for multi-product firms and diversification strategies. They arise not from producing more of the same thing (that is scale) but from producing <em>different</em> things that <strong>share inputs, infrastructure, or capabilities</strong> — a brand that works across product lines, a distribution network that can carry multiple products, a factory that can switch between product types, customer relationships that enable cross-selling. When these shared assets exist, the incremental cost of adding a second product line to an existing firm is lower than building a second standalone firm from scratch.</p>
+
+          <div class="section-label">THE FORMAL CONDITION FOR ECONOMIES OF SCOPE</div>
+          <div class="formula-wrap">
+            <div class="formula">TC(Q_X, Q_Y) &lt; TC(Q_X, 0) + TC(0, Q_Y)</div>
+            <div class="formula-explain">
+              <strong>Variables:</strong><br>
+              TC(Q_X, Q_Y) = Total cost of jointly producing quantity Q_X of good X and Q_Y of good Y in one firm<br>
+              TC(Q_X, 0) = Total cost if only good X is produced (standalone production of X)<br>
+              TC(0, Q_Y) = Total cost if only good Y is produced (standalone production of Y)<br>
+              <strong>Intuition:</strong> The left side is what one multi-product firm pays. The right side is what two specialised firms together pay. If the single firm is cheaper, economies of scope exist — joint production saves cost. The savings come from inputs that are shared across both products: if producing X already requires an asset that also enables Y at low incremental cost, the firm has scope economies.
+            </div>
+          </div>
+
+          <div class="section-label">EQUIVALENT INCREMENTAL COST FORM</div>
+          <div class="formula-wrap">
+            <div class="formula">TC(Q_X, Q_Y) − TC(0, Q_Y) &lt; TC(Q_X, 0)</div>
+            <div class="formula-explain">
+              <strong>Intuition:</strong> The left side is the incremental cost of producing X when Y is already being produced. The right side is the standalone cost of producing only X. If adding X to an existing Y-producing firm costs less than building a new X-only firm, economies of scope are confirmed. This form is useful for decisions about whether to add a product line: compare the incremental cost of the addition against building a standalone operation.
+            </div>
+          </div>
+
+          <div class="section-label">REAL-WORLD EXAMPLES OF SCOPE ECONOMIES</div>
+          <ul class="bullets">
+            <li><strong>Tesco (groceries + financial services):</strong> Tesco already has store infrastructure, supply chain, customer traffic, loyalty card data, and brand trust. Adding financial services products (insurance, banking) to existing locations costs far less than a standalone bank would pay for the same customer reach. The shared inputs — stores, customer relationships, data — generate scope economies.</li>
+            <li><strong>Apple (hardware + software + services):</strong> Apple's design team, brand, distribution (App Store, retail), and customer ecosystem serve hardware (iPhone, Mac), software (iOS, macOS), and services (Apple Music, iCloud) simultaneously. Each product line benefits from the shared assets — scope economies make Apple's multi-product strategy cheaper than three separate companies.</li>
+            <li><strong>IKEA (furniture design + manufacturing + retail):</strong> IKEA's flat-pack concept, store format, supply chain, and brand serve its entire product range. The same logistics infrastructure carries sofas, kitchen cabinets, and lighting — scope economies across the full catalogue.</li>
+            <li><strong>Haidilao (hot-pot dinners + set lunches):</strong> Haidilao's restaurant infrastructure — premises, kitchen equipment, trained staff, brand — is fixed for evening dinner service. Offering set lunches during off-peak hours uses this already-paid capacity at near-zero incremental cost. The fixed assets are shared, creating scope economies between the two meal offerings.</li>
+          </ul>
+
+          <div class="section-label">SCOPE DISECONOMIES — WHEN DIVERSIFICATION DESTROYS VALUE</div>
+          <ul class="bullets">
+            <li><strong>Scope diseconomies exist</strong> when managing multiple product lines creates <em>more</em> complexity cost than the shared inputs save. If the coordination overhead of running two product lines exceeds the savings from shared assets, the firm is better off specialising.</li>
+            <li><strong>Common mistake:</strong> Assuming economies of scope always exist between "related" products. Relatedness is necessary but not sufficient. The shared input must be genuinely cheaper to access jointly than separately, and the complexity cost of joint operation must not offset the savings.</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p><strong>Economies of scope are the economic justification for multi-product firms — but only when shared inputs genuinely exist and the complexity cost of joint production does not exceed the savings.</strong> A firm that diversifies into a new product line without a credible source of scope economies will face higher costs than a focused specialist — it will pay the complexity premium of multi-product management without the benefit of shared inputs. The formal test — TC(Q_X, Q_Y) &lt; TC(Q_X, 0) + TC(0, Q_Y) — is the strategic filter: diversify only when this inequality holds.</p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Horizontal Boundaries</span>
+            <span class="link-tag">Related: Economies of Scale</span>
+            <span class="link-tag">Related: Umbrella Branding (L3)</span>
+            <span class="link-tag">Related: Make-or-Buy: Shared Inputs (L4)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 8. Case Studies ── -->
+      <div class="subtopic" id="s-cases-02">
+        <div class="subtopic-hdr" onclick="toggleSub('s-cases-02')">
+          <div class="dot case"></div>
+          <div class="subtopic-title">Case Studies: Motorola, Haidilao, Starbucks</div>
+          <span class="sub-chev">▶</span>
+        </div>
+        <div class="subtopic-body">
+          <p class="prose">Lecture 2's three cases ground the abstract cost curve frameworks in observable business outcomes. Motorola illustrates what happens when a firm enters the diseconomies region of the U-shaped curve and fails to manage organisational complexity. Haidilao shows how economies of scope operate in a restaurant context — using fixed assets across different time periods and product offerings. Starbucks raises the harder question of whether scale and scope strategies are universally applicable or contingent on market context.</p>
+
+          <div class="section-label">CASE 1 — MOTOROLA: DISECONOMIES OF SCALE IN A TECHNOLOGY LEADER</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> Motorola was a leading electronics and telecommunications manufacturer, growing rapidly in the late 1980s and early 1990s. The strategic question in 1996: can this growth continue profitably?</li>
+            <li><strong>The data:</strong> 1989 revenues: $10 billion. 1995: $27 billion revenue, $1.8 billion profit (Fortune 500 rank: 24th). 2000: $37 billion revenue, $1.3 billion profit (Fortune 500 rank: 109th). Revenue grew 37% from 1995 to 2000; profit fell 28%.</li>
+            <li><strong>Diagnosis:</strong> Motorola entered the rising portion of the U-shaped cost curve. Bureaucracy, complacency, and coordination costs outpaced revenue growth. Average costs rose faster than prices. The firm was on the right-hand side of the U — diseconomies of scale were actively destroying value even as revenue expanded.</li>
+            <li><strong>Strategic lesson:</strong> Technology leadership does not immunise a firm from diseconomies of scale. The organisational drivers of diseconomies — coordination overhead, bureaucracy, agency costs — grow with firm size regardless of industry. Firms must actively manage structure, decision rights, and process complexity to stay near MES and avoid the right-hand upturn.</li>
+          </ul>
+
+          <div class="section-label">CASE 2 — HAIDILAO: ECONOMIES OF SCOPE THROUGH CAPACITY UTILISATION</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> Haidilao is a premium hot-pot restaurant chain known for extremely high service standards. Its core business is dinner service, which requires substantial fixed investment in premises, kitchen equipment, trained staff, and brand.</li>
+            <li><strong>The scope economy:</strong> By offering set lunches, Haidilao uses capacity that would otherwise sit idle between dinner services. The fixed costs of the restaurant — rent, equipment, core staff — are already paid for the evening. The incremental cost of running lunch service is primarily additional ingredients and modest labour. TC(dinner + lunch) &lt; TC(dinner only) + TC(standalone lunch restaurant), because the shared fixed assets make joint production far cheaper.</li>
+            <li><strong>Strategic lesson:</strong> Economies of scope can be temporal as well as product-based. The same physical and human capital that serves dinner service also serves lunch, with very low incremental cost. This is why restaurants, hotels, and airlines all work hard to fill off-peak capacity — the incremental cost of an additional customer during off-peak hours is far below AC, making scope expansion highly profitable at the margin.</li>
+          </ul>
+
+          <div class="section-label">CASE 3 — STARBUCKS: SCALE AND SCOPE ACROSS MARKETS</div>
+          <ul class="bullets">
+            <li><strong>Business situation:</strong> Starbucks operates a global network of coffee outlets, using scale economies in sourcing and store operations, and scope economies across beverages, food, and merchandise. The strategic question: do these cost advantages translate equally across different national markets?</li>
+            <li><strong>Scale advantages:</strong> Purchasing power over coffee suppliers; standardised store formats that reduce design and fit-out cost; centralised training and brand management spread over thousands of stores worldwide. These are scale economies: the fixed costs of global infrastructure (sourcing relationships, brand, training) are spread over a very large volume of output.</li>
+            <li><strong>Scope advantages:</strong> Cross-selling food items, branded merchandise, and loyalty/payments services (Starbucks Rewards) alongside coffee. Each product benefits from shared store infrastructure, customer traffic, and brand. The incremental cost of adding food or merchandise to an existing Starbucks location is low because the fixed assets are already there.</li>
+            <li><strong>Market-contingency question:</strong> Scale and scope strategies that succeed in one market (US, UK) may face different competitive landscapes, consumer preferences (preference for local coffee culture, price sensitivity, product preferences), or regulatory environments in others (China, Southeast Asia). Horizontal boundary decisions may need to be adapted to local conditions — a global scale strategy may require local scope adjustments.</li>
+            <li><strong>Strategic lesson:</strong> Scale and scope economies are real, but their applicability depends on whether the shared assets actually translate across market contexts. The value of a Starbucks brand, for example, may differ substantially across cultures, changing the B side of the B−C equation even if C is held constant by scale. Strategy must account for both the cost side (scale/scope economics) and the demand side (elasticity, WTP in local markets).</li>
+          </ul>
+
+          <div class="insight-box">
+            <div class="label">KEY INSIGHT</div>
+            <p>The three cases together teach the same two lessons in different contexts: <strong>scale and scope economies are powerful but not automatic</strong>. Motorola shows that scale without organisational management produces diseconomies. Haidilao shows that scope economies require genuinely shared assets — and idle capacity is a hidden asset worth exploiting. Starbucks shows that even genuine scale and scope advantages require adaptation when market context changes. <strong>The cost curve framework tells you where efficiency lives; strategic judgment tells you how to get there and stay there.</strong></p>
+          </div>
+
+          <div class="link-tags">
+            <span class="link-tag">Related: Diseconomies of Scale</span>
+            <span class="link-tag">Related: Economies of Scope</span>
+            <span class="link-tag">Related: U-Shaped Cost Curve</span>
+            <span class="link-tag">Related: Horizontal Boundaries</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /subtopic-grid -->
+  </div><!-- /topic-body -->
+</div><!-- /topic-block t-lecture-02 -->

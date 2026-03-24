@@ -1,0 +1,510 @@
+{
+  "examId": "practice-exam-3",
+  "title": "Practice Exam 3",
+  "description": "Practice exam covering Lectures 3, 6, 9 (focus) with cross-coverage of all BSE3702 topics.",
+  "focusAreas": [
+    "Economies of Scale",
+    "Economies of Scope",
+    "Indivisibilities and Fixed Costs",
+    "R&D Economies",
+    "Specialization and Division of Labor",
+    "Density Economies",
+    "Inventory Economies",
+    "Purchasing Economies",
+    "Advertising Economies and Umbrella Branding",
+    "Cube-Square Rule",
+    "Learning Curve",
+    "Diseconomies of Scale",
+    "Market Structure",
+    "Competition Types",
+    "Concentration Measures",
+    "Perfect Competition",
+    "Monopoly",
+    "Monopolistic Competition",
+    "Oligopoly",
+    "Product Differentiation",
+    "Excess Capacity",
+    "Price Competition",
+    "Impediments to Coordination",
+    "Tit-for-Tat Strategy",
+    "Practices Facilitating Cooperative Pricing",
+    "Competitive Advantage",
+    "Value Creation",
+    "Consumer Surplus",
+    "Value Map",
+    "Strategic Positioning"
+  ],
+  "questions": [
+    {
+      "id": "practice-exam-3-q-001",
+      "type": "multiple-choice",
+      "question": "Which of the following best defines the cube-square rule and its strategic implication for industrial infrastructure?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "When a vessel's linear dimension doubles, its surface area increases by a factor of 8 while its volume increases by a factor of 4, making larger vessels more expensive per unit of capacity."},
+        {"id": "b", "text": "When a vessel's linear dimension doubles, its volume increases by a factor of 8 while its surface area increases by a factor of 4, making larger vessels cheaper per unit of capacity."},
+        {"id": "c", "text": "When a vessel's linear dimension doubles, both volume and surface area increase by the same factor, so capacity costs are scale-neutral."},
+        {"id": "d", "text": "When a vessel's linear dimension doubles, its volume increases by a factor of 4 while its surface area increases by a factor of 2, creating modest scale advantages."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The cube-square rule states that when linear dimensions scale by factor k, volume scales as k³ (cubed) and surface area as k² (squared). Doubling the dimension (k=2) gives volume ×8 and surface area ×4. Since construction cost scales with surface area and capacity with volume, larger vessels are disproportionately more cost-efficient per unit of capacity.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-002",
+      "type": "multiple-choice",
+      "question": "A cardiac surgery study found that each additional surgical procedure reduced patient mortality probability by 0.14%. This finding is best used to illustrate which concept?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Economies of scale, because higher surgical volume reduces the average cost per procedure."},
+        {"id": "b", "text": "The learning curve, because accumulated experience over time reduces per-unit costs and improves outcomes."},
+        {"id": "c", "text": "Diseconomies of scale, because larger hospitals face higher coordination costs that offset efficiency gains."},
+        {"id": "d", "text": "Purchasing economies, because high-volume hospitals obtain surgical supplies at lower unit prices."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The cardiac surgery study illustrates the learning curve (learning by doing): unit costs and error rates fall as a firm or individual accumulates cumulative experience over time. This is distinct from economies of scale, which operate at a point in time by producing more simultaneously rather than through accumulated experience across time.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-003",
+      "type": "multiple-choice",
+      "question": "Adam Smith's principle that 'the division of labor is limited by the extent of the market' implies which of the following for competitive strategy?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "Firms operating in larger markets should always integrate vertically to capture the full value of specialization."},
+        {"id": "b", "text": "As market size grows, increasingly specialized producers can emerge and achieve lower average costs than generalists, eroding the advantage of integrated firms."},
+        {"id": "c", "text": "Specialization is only relevant in manufacturing industries; service industries do not benefit from the division of labor."},
+        {"id": "d", "text": "The minimum efficient scale in larger markets is lower, allowing smaller firms to compete effectively regardless of their scope."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Adam Smith's principle means that larger markets support greater specialization. In a small community only a general surgeon may be viable, but a large city supports a dedicated thoracic surgeon with lower average costs for thoracic procedures. As markets grow, specialized niche providers emerge and can undercut generalists, forcing incumbents to match their efficiency or lose share.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-004",
+      "type": "multiple-choice",
+      "question": "Umbrella branding allows Samsung to market its Galaxy smartphones, TVs, and home appliances under a single brand. Which of the following accurately describes BOTH the benefit and the risk of this strategy?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "hard",
+      "options": [
+        {"id": "a", "text": "Benefit: lower per-product advertising costs because a single ad conveys quality signals across all products. Risk: a quality failure in one product can propagate brand damage to all products under the umbrella."},
+        {"id": "b", "text": "Benefit: guaranteed higher revenues per product due to cross-selling. Risk: regulatory antitrust scrutiny when brand reach becomes too large."},
+        {"id": "c", "text": "Benefit: absolute cost reduction from sharing physical manufacturing assets. Risk: economies of scope diminish once the product portfolio exceeds five distinct categories."},
+        {"id": "d", "text": "Benefit: elimination of all advertising expenditure for new product launches. Risk: competitors can freely imitate the umbrella branding structure."}
+      ],
+      "correctAnswer": "a",
+      "explanation": "Umbrella branding allows a single advertisement to convey quality signals across the entire product portfolio, reducing per-product advertising costs (an economies of scope benefit). The risk is illustrated by the Samsung Galaxy Note 7 battery fires: because all Samsung products share the umbrella brand, damage to one product's reputation threatened consumer confidence across the entire product line.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-005",
+      "type": "multiple-choice",
+      "question": "Anheuser-Busch places an ad in USA Today at $10 per thousand readers, reaching 1.75 million readers. Hudepohl places the same-rate ad in the Cincinnati Enquirer, reaching 150,000 readers. Which statement correctly compares their advertising economies?",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "Hudepohl achieves lower advertising cost per consumer reached because it spends less in absolute terms."},
+        {"id": "b", "text": "Both brewers pay the same cost per potential consumer reached, but Anheuser-Busch likely achieves a lower cost per actual consumer acquired because its larger customer base means more of those readers become paying customers."},
+        {"id": "c", "text": "Anheuser-Busch always achieves lower cost per consumer acquired because national media inherently converts readers into buyers more efficiently than local media."},
+        {"id": "d", "text": "The advertising cost per consumer is identical for both firms because they pay the same per-thousand rate."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "At the same per-thousand rate, cost per potential consumer reached is identical for both firms. However, Anheuser-Busch's larger market presence means a greater proportion of USA Today's 1.75 million readers are already or potentially its customers. Assuming similar conversion rates, its cost per actual consumer acquired is lower because its denominator (actual consumers gained) is proportionally larger relative to the ad spend.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-006",
+      "type": "short-answer",
+      "question": "Explain the key distinction between economies of scale and the learning curve, and give one example of each from Lecture 3.",
+      "sourceLecture": "Lecture 3",
+      "difficulty": "hard",
+      "correctAnswer": "Economies of scale operate at a point in time: producing more output simultaneously reduces average cost by spreading fixed costs (e.g., the cube-square rule means a larger oil pipeline carries more volume at proportionally less construction cost). The learning curve operates over time: accumulated cumulative experience reduces unit costs (e.g., each additional cardiac surgery procedure reduces patient mortality probability by 0.14%, reflecting learning by doing). Scale is about simultaneous output volume; learning is about cumulative past production.",
+      "acceptableKeywords": ["point in time", "cumulative experience", "fixed costs", "learning by doing", "simultaneous", "over time", "cardiac surgery", "cube-square", "pipeline", "NIO", "R&D"],
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-007",
+      "type": "multiple-choice",
+      "question": "The Herfindahl-Hirschman Index (HHI) for a market with eight firms holding shares of 25%, 25%, 20%, 10%, 5%, 5%, 5%, and 5% is:",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "1,500"},
+        {"id": "b", "text": "1,850"},
+        {"id": "c", "text": "2,100"},
+        {"id": "d", "text": "2,500"}
+      ],
+      "correctAnswer": "b",
+      "explanation": "HHI = 25² + 25² + 20² + 10² + 5² + 5² + 5² + 5² = 625 + 625 + 400 + 100 + 25 + 25 + 25 + 25 = 1,850. This falls in the moderately concentrated range (1,500–2,500) under U.S. DOJ guidelines.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-008",
+      "type": "multiple-choice",
+      "question": "In the Penguin Random House / Simon & Schuster merger case (2022), what was the relevant market the DOJ used to block the merger, and why did that market definition matter?",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "hard",
+      "options": [
+        {"id": "a", "text": "The entire U.S. book publishing market; a broad definition maximized the measured HHI increase."},
+        {"id": "b", "text": "The market for anticipated top-selling book rights (advances above $250,000); this narrow definition produced a post-merger HHI of 3,113 with an 891-point increase, exceeding both the 2,500 and 200-point thresholds."},
+        {"id": "c", "text": "The retail bookseller market; the DOJ was concerned about the combined entity's downstream pricing power over bookstores."},
+        {"id": "d", "text": "The academic textbook segment; combining the Big Five's educational divisions would have given undue market power in university procurement."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The DOJ defined the relevant market narrowly as the market for anticipated top-selling book rights (advances above $250,000), where only the Big Five publishers are viable bidders. This narrow definition produced a post-merger HHI of 3,113 with an 891-point increase—far above the 2,500 and 200-point thresholds that trigger a presumption of illegality under DOJ guidelines.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-009",
+      "type": "multiple-choice",
+      "question": "John Deere has confirmed orders for 10,000 engines and is offered an additional 10,000 units at $300 per engine, well below its average cost of $700. Under what condition should Deere accept this offer?",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Only if $300 exceeds the average cost of $700, to ensure all units are produced at a profit."},
+        {"id": "b", "text": "Only if Deere has excess capacity AND $300 exceeds its marginal (variable) cost of production for those units."},
+        {"id": "c", "text": "Never, because accepting below-average-cost orders will erode the firm's long-run financial position."},
+        {"id": "d", "text": "Only if the rival firm (Navistar) simultaneously exits the market, removing the competitive pressure."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "With excess capacity, fixed costs are already sunk. The relevant pricing floor drops from average total cost to marginal (variable) cost. If $300 exceeds marginal cost, accepting the additional 10,000 units increases profit contribution even though it shows an accounting loss. Managers who use average cost as the pricing floor will incorrectly turn down profitable orders.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-010",
+      "type": "multiple-choice",
+      "question": "Which of the following best describes the strategic logic behind JBS's capacity expansion in the U.S. beef-processing industry in 2007, even though industry margins were already negative?",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "hard",
+      "options": [
+        {"id": "a", "text": "JBS expanded to exploit a short-run Bertrand pricing advantage, knowing that marginal cost in beef processing is approximately zero."},
+        {"id": "b", "text": "JBS used capacity expansion as a Cournot-style strategic commitment to force rivals to cut back, capture market share, and establish a reputation for aggressive growth that would deter future entry."},
+        {"id": "c", "text": "JBS expanded because the U.S. DOJ had approved a horizontal merger allowing the combined entity to set industry-wide prices."},
+        {"id": "d", "text": "JBS's expansion was purely reactive, driven by falling cattle prices that made additional processing temporarily cheaper than normal."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "In Cournot-style oligopolies, capacity is a strategic commitment. JBS's expansion drove packer margins to minus $70 per head, causing Tyson to eventually close plants. By expanding first and bearing short-run losses, JBS forced rivals to withdraw, captured market share leadership, and established a reputation that would deter future rivals from expanding aggressively.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-011",
+      "type": "multiple-choice",
+      "question": "Which of the following market structures is most accurately associated with an HHI between 2,000 and 6,000, where each firm's pricing decisions materially affect rivals' profits?",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Perfect competition"},
+        {"id": "b", "text": "Monopolistic competition"},
+        {"id": "c", "text": "Oligopoly"},
+        {"id": "d", "text": "Monopoly"}
+      ],
+      "correctAnswer": "c",
+      "explanation": "Oligopoly is characterized by a small number of sellers such that each firm's pricing or output decisions appreciably affect market price and rivals' profits. The lecture associates oligopoly with HHI values typically between 2,000 and 6,000, distinguishing it from perfect competition and monopolistic competition (both below 2,000) and monopoly (above 6,000).",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-012",
+      "type": "short-answer",
+      "question": "Identify the three conditions that, when present together, produce fierce price competition even in markets that do not fully satisfy the requirements of perfect competition. Briefly explain why each condition intensifies rivalry.",
+      "sourceLecture": "Lecture 6",
+      "difficulty": "medium",
+      "correctAnswer": "The three conditions are: (1) Many sellers — a large number of sellers makes cartel formation difficult because low-cost producers may prefer low prices and small cheaters go undetected; (2) Homogeneous products — when buyers perceive products as identical, a price cut attracts existing customers, new buyers, and switchers from rivals, making price competition very potent; (3) Excess capacity — firms can rationally price below average total cost as long as price covers marginal cost, because fixed costs are already sunk, driving prices down destructively.",
+      "acceptableKeywords": ["many sellers", "homogeneous products", "excess capacity", "cartel", "switching", "marginal cost", "sunk", "fixed costs", "price cut", "undercutting"],
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-013",
+      "type": "multiple-choice",
+      "question": "In the B–C value creation framework, which of the following correctly describes consumer surplus and what drives a consumer's choice between two competing products?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Consumer surplus equals price minus cost (P – C); consumers choose the product with the lowest absolute price."},
+        {"id": "b", "text": "Consumer surplus equals maximum willingness to pay minus price (B – P); consumers choose the product offering the highest consumer surplus, not necessarily the lowest price or highest quality."},
+        {"id": "c", "text": "Consumer surplus equals benefit minus cost (B – C); consumers choose the product with the highest total value created."},
+        {"id": "d", "text": "Consumer surplus equals maximum willingness to pay minus cost (B – C); consumers choose the product with the highest willingness-to-pay level."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Consumer surplus = B – P (maximum willingness to pay minus actual price paid). Consumers choose the product that maximizes their surplus. In the Honda Accord vs. Nissan Leaf example, the Accord (CS = $9,500) is chosen over the Leaf (CS = $7,000) despite the Leaf having higher absolute benefit, because B – P is what drives the purchase decision, not B or P alone.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-014",
+      "type": "multiple-choice",
+      "question": "Which of the following is NOT one of the four structural impediments to tit-for-tat coordination identified in Lecture 9?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Misreads — incorrectly interpreting a rival's pricing action."},
+        {"id": "b", "text": "Lumpiness of orders — sales occur infrequently in large discrete batches."},
+        {"id": "c", "text": "Asymmetric cost structures — when rivals have fundamentally different cost bases."},
+        {"id": "d", "text": "Volatility of demand — fluctuations that make it hard to distinguish a rival's price cut from a common market downturn."}
+      ],
+      "correctAnswer": "c",
+      "explanation": "The four structural impediments to coordination identified in Lecture 9 are: (1) misreads, (2) lumpiness of orders, (3) limited availability of information about sales transactions, and (4) volatility of demand. Asymmetric cost structures is not listed as one of the four impediments, though it appears as the underlying explanation in the Dow Chemicals case (a misread about a cost-advantaged rival).",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-015",
+      "type": "multiple-choice",
+      "question": "In the Dow Chemicals reverse osmosis membrane case, what was the fundamental error Dow made in its competitive response, and what should it have done differently?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "hard",
+      "options": [
+        {"id": "a", "text": "Dow mistakenly assumed the Japanese rival was engaging in predatory pricing; it should have lobbied for antidumping tariffs immediately."},
+        {"id": "b", "text": "Dow treated what was actually a structural cost advantage (the rival's lower Mexican labor costs) as a defection from cooperative pricing, repeatedly attempting to restore coordination with a rival that had no incentive to cooperate; it should have adapted its own strategy (e.g., channel reconfiguration)."},
+        {"id": "c", "text": "Dow failed to invest in sufficient capacity to deter the Japanese entry; it should have committed to a Cournot-style capacity expansion before patents expired."},
+        {"id": "d", "text": "Dow's price of $405 per unit was too close to marginal cost, signalling weakness; it should have raised prices to signal quality leadership."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Dow repeatedly attempted to sustain coordination with the Japanese entrant, not realizing the rival's low price of ~$385 reflected genuine cost advantages from manufacturing in Mexico, not a defection from a cooperative pricing agreement. This is a classic misread. Once Dow discovered the rival's cost structure, the appropriate response was strategic adaptation (Dow shifted to direct-to-end-user sales, bypassing distributors) rather than continued futile attempts at coordination.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-016",
+      "type": "multiple-choice",
+      "question": "A most favored customer (MFC) clause guarantees buyers the lowest price the seller offers any other customer. How does this practice facilitate cooperative pricing among oligopolists?",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "MFC clauses allow sellers to legally communicate their intended prices to competitors through their contract terms, providing a transparent focal point for coordination."},
+        {"id": "b", "text": "MFC clauses raise the seller's cost of offering any secret price concession to a single buyer, because any discount must be extended to all MFC-protected customers simultaneously, thereby reducing the incentive to defect from cooperative pricing."},
+        {"id": "c", "text": "MFC clauses eliminate buyer bargaining power, allowing sellers to maintain higher prices without threat of losing individual accounts."},
+        {"id": "d", "text": "MFC clauses function as a commitment device that signals to rivals the seller's minimum willingness to sell, making prices fully transparent and auditable."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Although MFC clauses appear to protect buyers, their strategic effect is to raise the seller's cost of selectively discounting. Any price reduction offered to one buyer must be extended to all MFC-protected customers, making secret price cutting very expensive. This limits the ability of rivals to exploit lumpiness or private transactions to undercut the cooperative price, effectively functioning as a coordination-facilitating mechanism.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-017",
+      "type": "multiple-choice",
+      "question": "On the Value Map, a firm positioned above the market indifference curve (relative to competitors) is best described as:",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "Providing more consumer surplus than average competitors — a competitively strong position."},
+        {"id": "b", "text": "Pricing high relative to its benefit level — providing less consumer surplus than average competitors and therefore in a competitively vulnerable position."},
+        {"id": "c", "text": "Operating in a monopoly segment where no substitutes exist at any price-quality combination."},
+        {"id": "d", "text": "Offering superior quality (B) that justifies a premium price — indifferent to its competitive position because quality speaks for itself."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "On the Value Map, the indifference curve connects price-quality combinations that offer equal consumer surplus. A firm positioned above the curve is pricing high relative to its benefit level, delivering less consumer surplus than average market offerings. Consumers have better alternatives available, making this position competitively vulnerable — the firm should either lower price or raise benefit to move back toward or below the indifference curve.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-018",
+      "type": "short-answer",
+      "question": "Southwest Airlines, American Airlines, and JetBlue all compete in U.S. commercial aviation but occupy different strategic positions. Using the B–C framework, describe the distinct competitive advantage of each airline.",
+      "sourceLecture": "Lecture 9",
+      "difficulty": "medium",
+      "correctAnswer": "Southwest Airlines competes on low cost (low C): point-to-point routes, single aircraft type (Boeing 737), flexible labor, no hub-and-spoke — achieving industry-leading low operating costs while maintaining adequate consumer benefit. American Airlines competes on benefit/revenue optimization (higher B): hub-and-spoke network reach, SABRE reservation and yield management system, and frequent-flyer loyalty programs — attracting premium travelers willing to pay for network breadth. JetBlue blends moderate cost efficiency with differentiated benefit (higher B at moderate C): leather seats, satellite entertainment, and a value-conscious but experience-sensitive positioning that sits between Southwest and American on the value map.",
+      "acceptableKeywords": ["Southwest", "low cost", "point-to-point", "Boeing 737", "American", "hub-and-spoke", "SABRE", "frequent flyer", "JetBlue", "leather seats", "benefit", "cost", "B-C", "strategic positioning"],
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-019",
+      "type": "multiple-choice",
+      "question": "Which of the following correctly distinguishes a sunk cost from a fixed cost?",
+      "sourceLecture": "Lecture 1",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Sunk costs vary with output while fixed costs do not; both should be included in forward-looking decisions."},
+        {"id": "b", "text": "All fixed costs are sunk; sunk costs may be either fixed or variable depending on the production technology."},
+        {"id": "c", "text": "A sunk cost is irrecoverable regardless of future decisions, while a fixed cost does not vary with output but may be avoidable (e.g., a lease that can be cancelled); sunk costs should be ignored in forward-looking decisions."},
+        {"id": "d", "text": "Sunk costs and fixed costs are identical concepts used interchangeably in economic analysis."}
+      ],
+      "correctAnswer": "c",
+      "explanation": "A sunk cost has already been incurred and cannot be recovered regardless of future decisions — it should be ignored in forward-looking strategic choices. A fixed cost does not vary with output but may be avoidable (a lease that can be cancelled is a fixed but avoidable cost). Non-refundable equipment purchases are both fixed and sunk. The key strategic point: only avoidable costs are relevant for continuing vs. exit decisions.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-020",
+      "type": "multiple-choice",
+      "question": "In the Honda-Toyota expansion game (payoff matrix), the Nash equilibrium outcome of 'Build Large / Build Large' yields $0 each, while mutual restraint ('Do Not Expand / Do Not Expand') would yield $18 each. This scenario best illustrates:",
+      "sourceLecture": "Lecture 1",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "That Nash equilibrium always produces the socially optimal outcome for all players."},
+        {"id": "b", "text": "That rational individual strategy can produce collectively suboptimal outcomes — the Prisoner's Dilemma logic in a capacity game."},
+        {"id": "c", "text": "That dominant strategies never exist in capacity investment games with more than two options."},
+        {"id": "d", "text": "That firms should always choose the option that maximizes industry-wide profit rather than individual firm profit."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The Honda-Toyota game illustrates that Nash equilibrium (each firm playing its best response) can produce a collectively suboptimal outcome — each firm rationally choosing to build large, yielding $0 each, when mutual restraint would give $18 each. This is structurally equivalent to the Prisoner's Dilemma: individually rational choices lead to a worse collective result than cooperation would achieve.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-021",
+      "type": "multiple-choice",
+      "question": "Empirical evidence from Joel Dean's cost function studies and Vinod Gupta's analysis of 29 Indian manufacturing industries found that long-run average cost curves are frequently L-shaped rather than U-shaped. What is the key strategic implication of an L-shaped cost curve?",
+      "sourceLecture": "Lecture 2",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "There is a unique optimal firm size at the bottom of the L, and firms larger than this optimum face severe cost disadvantages."},
+        {"id": "b", "text": "Average costs fall sharply at low output and then flatten across a wide range, meaning there is no natural upper bound on efficient firm size — competitive advantage comes from reaching threshold scale quickly, then competing on non-cost dimensions."},
+        {"id": "c", "text": "Diseconomies of scale are more severe in L-shaped industries, requiring firms to actively manage bureaucracy to remain cost-competitive."},
+        {"id": "d", "text": "Industries with L-shaped cost curves are naturally monopolistic because only one firm can operate at the flat portion of the curve."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The L-shaped cost curve shows costs declining sharply at low output and then flattening over a wide range. Unlike the U-shaped curve, there is no significant upturn — no natural upper bound on efficient firm size. In such industries, the strategic priority is reaching threshold scale quickly (to escape the steep declining portion) and then competing on innovation, marketing, and service rather than searching for an elusive optimal size.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-022",
+      "type": "multiple-choice",
+      "question": "Nike outsources all footwear manufacturing to contractors in Asia, while IKEA purchased Romanian forest land and began chartering its own shipping vessels. Which make-or-buy fallacy is most relevant to explaining why IKEA's decision to own forests was rational despite the fallacy suggesting otherwise?",
+      "sourceLecture": "Lecture 4",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "The competitive advantage fallacy — IKEA rightly recognized that timber sourcing is a strategic activity and therefore should always be made internally."},
+        {"id": "b", "text": "The margin capture fallacy — IKEA's integration allowed it to capture the timber supplier's margin, directly reducing costs."},
+        {"id": "c", "text": "While the 'outsourcing reduces cost' fallacy warns against assuming integration always saves money, IKEA's decision was rational because external market procurement could not guarantee the supply security and sustainability control that IKEA's strategic goals required during volatile supply conditions — the fallacy does not mean integration is never correct."},
+        {"id": "d", "text": "The outsourcing cost reduction fallacy — IKEA correctly identified that external timber suppliers always charge above-cost prices, and integration eliminates this markup."}
+      ],
+      "correctAnswer": "c",
+      "explanation": "The 'outsourcing reduces cost' fallacy warns that outsourcing does not automatically reduce cost and that transaction costs must be considered. IKEA's forest acquisition was driven not by cost reduction per se, but by supply security, sustainability goals, and strategic control that market procurement couldn't guarantee during volatile conditions (2020–2022 supply chain crisis). The fallacy framework shows that integration is not inherently irrational — the decision depends on total costs including transaction costs and strategic risks of market dependence.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-023",
+      "type": "multiple-choice",
+      "question": "In the Property Rights Theory (PRT) of the firm, what determines whether forward integration, backward integration, or nonintegration is the optimal governance structure?",
+      "sourceLecture": "Lecture 5",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "The relative market shares of the upstream and downstream firms — the larger firm should own the smaller to minimize coordination costs."},
+        {"id": "b", "text": "The relative importance of each party's investment to total value creation — ownership should be assigned to the party whose investment is most critical, because ownership confers residual control rights that shape investment incentives."},
+        {"id": "c", "text": "The degree of product standardization — standardized products favor integration while differentiated products favor market exchange."},
+        {"id": "d", "text": "The regulatory environment — integration is preferred when antitrust law permits it and nonintegration when regulators require arms-length transactions."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Under PRT, the make-or-buy decision determines legal ownership of assets, and ownership matters because it confers residual control rights — all decision-making authority not explicitly allocated by contract. The theory predicts that ownership should be assigned to the party whose investment contributes more to value creation. Symmetric contributions favor nonintegration; asymmetric contributions (one party's investment dominates) favor integration by that party.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-024",
+      "type": "multiple-choice",
+      "question": "According to the DRS (Dunne, Roberts, and Samuelson) empirical findings on entry and exit, approximately what fraction of entrants exit within 10 years, and what does this imply for managers of new firms?",
+      "sourceLecture": "Lecture 7",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "About 10% of entrants exit within 10 years; managers should focus on maintaining steady profit margins rather than growth."},
+        {"id": "b", "text": "About 60% of entrants exit within 10 years; managers of new firms must plan for aggressive growth because survival and growth are tightly linked."},
+        {"id": "c", "text": "About 30% of entrants exit within 10 years; managers should focus on securing government subsidies to ensure survival."},
+        {"id": "d", "text": "About 80% of entrants exit within 10 years; managers should pursue immediate horizontal mergers to achieve incumbent scale."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "DRS found that approximately 60% of entrants leave within 10 years, while survivors roughly double in size. This implies that growth is a precondition for survival — not just a bonus. Managers of new firms must secure capital to grow aggressively, because small firms that fail to grow face the exit probability that the DRS data documents.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-025",
+      "type": "short-answer",
+      "question": "Distinguish between limit pricing and predatory pricing. In your answer, specify when each strategy is used (before or after entry), what target each is directed at, and one condition that determines whether each strategy is rational.",
+      "sourceLecture": "Lecture 7",
+      "difficulty": "hard",
+      "correctAnswer": "Limit pricing is used before entry, directed at potential entrants who have not yet entered the market. The incumbent sets a low price to make entry appear unprofitable. It is rational when the incumbent can credibly signal that post-entry prices will remain low (e.g., through excess capacity) and when monopoly profits exceed duopoly profits by enough to justify the current profit sacrifice. Predatory pricing is used after entry, directed at actual competitors already in the market. The incumbent prices below short-run marginal cost to drive the rival out, expecting to recoup losses through monopoly profits once the rival exits. It is rational only if the incumbent can actually outlast the rival and recoup losses post-exit, which is contested because deep-pocketed rivals may be able to outlast the incumbent.",
+      "acceptableKeywords": ["before entry", "after entry", "potential entrant", "actual entrant", "credible", "monopoly profit", "recoupment", "below marginal cost", "excess capacity", "signal", "blockaded"],
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-026",
+      "type": "multiple-choice",
+      "question": "The folk theorem in repeated game theory states that any price between monopoly price and marginal cost can be sustained as a Nash equilibrium when firms interact indefinitely with sufficiently low discount rates. What practical problem does this create, and what resolves it?",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "hard",
+      "options": [
+        {"id": "a", "text": "The folk theorem creates a legal problem because sustaining prices above marginal cost may constitute price-fixing; antitrust enforcement resolves it by reducing the feasible price range."},
+        {"id": "b", "text": "The folk theorem implies there are many possible cooperative equilibria, creating a coordination problem about which equilibrium to converge on; focal points (Schelling points) resolve this by providing a salient reference price that rivals can independently select without explicit communication."},
+        {"id": "c", "text": "The folk theorem only applies to Bertrand competition; in Cournot markets the equilibrium is unique, so the coordination problem does not arise."},
+        {"id": "d", "text": "The folk theorem creates a multiplicity of Nash equilibria, all of which are equally likely; randomization devices (mixed strategies) are the only way to resolve the coordination problem."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The folk theorem establishes the theoretical possibility of cooperation across a wide range of prices, but this creates a coordination problem: which equilibrium will firms converge on? Focal points (Schelling points) — salient, mutually understood reference prices such as round-number price points or cost-plus pricing rules — resolve the coordination problem by providing a natural convergence point that rivals can independently select without legally problematic explicit communication.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-027",
+      "type": "multiple-choice",
+      "question": "Anheuser-Busch purchased minority stakes in Grupo Modelo (Mexico) and Asia Brewery (Philippines) in the mid-1990s rather than making full acquisitions. This strategy is best understood as:",
+      "sourceLecture": "Lecture 8",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "A tapered integration strategy, combining partial internal production with external market sourcing to benchmark internal costs."},
+        {"id": "b", "text": "A real options strategy, where the small initial investment purchased the right — but not the obligation — to make larger investments once market potential was better understood, maximizing option value under high uncertainty."},
+        {"id": "c", "text": "A grim trigger commitment strategy, signalling to local competitors that Anheuser-Busch would permanently retaliate against any market share encroachment."},
+        {"id": "d", "text": "A strategic substitute play, forcing local brewers to reduce their own capacity in response to AB's market entry."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Purchasing minority stakes in local brewers is a real options strategy. The small initial investment gave Anheuser-Busch board representation, market intelligence, and the right — but not the obligation — to make much larger follow-on investments once market conditions in Mexico and the Philippines became clearer. This is the business analogue of a financial call option: limit downside while preserving upside, particularly valuable when uncertainty is high and full investment would be largely irreversible.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-028",
+      "type": "multiple-choice",
+      "question": "International Nickel (INCO) dominated the global nickel industry for three-quarters of a century by controlling the highest-grade deposits in western Canada. This advantage is best classified as which type of isolating mechanism?",
+      "sourceLecture": "Lecture 10",
+      "difficulty": "easy",
+      "options": [
+        {"id": "a", "text": "Causal ambiguity — competitors could not understand why INCO's nickel production was so cost-efficient."},
+        {"id": "b", "text": "Network effects — controlling Canadian deposits created a self-reinforcing customer base that made INCO's product more valuable."},
+        {"id": "c", "text": "Superior access to inputs — INCO secured the highest-quality inputs through ownership or long-term exclusive agreements, denying rivals equivalent access."},
+        {"id": "d", "text": "Social complexity — INCO's trust-based relationships with Canadian mining communities were too complex for rivals to replicate."}
+      ],
+      "correctAnswer": "c",
+      "explanation": "INCO's advantage is classified as superior access to inputs — an impediment to imitation. By controlling the highest-grade nickel deposits in western Canada through ownership or exclusive agreements, INCO denied rivals access to the most productive resources. Competitors simply could not replicate the cost and quality advantages that came from the physical scarcity and geographic concentration of premium-grade ore.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-029",
+      "type": "multiple-choice",
+      "question": "Toyota's supplier trust relationships are cited as an example of social complexity as a competitive advantage. Why is social complexity a particularly durable isolating mechanism compared to, say, a patent?",
+      "sourceLecture": "Lecture 10",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "Social complexity is durable because it is legally protected by intellectual property law, unlike operational processes that can be freely observed."},
+        {"id": "b", "text": "Social complexity is durable because competitors may fully understand its source yet still be unable to replicate the interpersonal and cultural fabric quickly — trust-based relationships built over decades cannot be purchased or reverse-engineered."},
+        {"id": "c", "text": "Social complexity is durable because it reduces Toyota's cost structure to zero marginal cost, making it impossible for any rival to undercut on price."},
+        {"id": "d", "text": "Social complexity is durable because it is rooted in causal ambiguity — Toyota itself does not understand why its supplier relationships create value."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "Social complexity is durable precisely because rivals can understand the source of the advantage (Toyota's trust-based supplier relationships enable collaborative problem-solving, JIT delivery, and continuous improvement) yet still be unable to replicate it quickly. The social fabric has been built over decades through historical path dependence. A patent eventually expires and can be challenged; social complexity is ongoing, self-reinforcing, and not transferable through any market transaction.",
+      "verified": true
+    },
+    {
+      "id": "practice-exam-3-q-030",
+      "type": "multiple-choice",
+      "question": "The holdup problem arises when a firm makes a relationship-specific investment and a trading partner subsequently exploits the firm's limited outside options. Which of the following best describes why vertical integration is a solution to the holdup problem?",
+      "sourceLecture": "Lecture 11",
+      "difficulty": "medium",
+      "options": [
+        {"id": "a", "text": "Vertical integration eliminates the need for any contracts, reducing legal costs that otherwise drive up total transaction costs."},
+        {"id": "b", "text": "Vertical integration transfers ownership and residual control rights to the investing party, removing the counterparty's ability to threaten withdrawal and thereby restoring full investment incentives."},
+        {"id": "c", "text": "Vertical integration allows the firm to use financial derivatives to hedge against input price risk, neutralizing the economic harm of holdup."},
+        {"id": "d", "text": "Vertical integration is a solution only when the investing firm is the downstream party; upstream holdup is best addressed through long-term fixed-price contracts."}
+      ],
+      "correctAnswer": "b",
+      "explanation": "The holdup problem occurs when a firm with a relationship-specific investment faces a trading partner who can exploit the investor's limited outside options by renegotiating terms opportunistically. Vertical integration resolves this by transferring asset ownership — and therefore all residual control rights — to the investing party. The former counterparty loses the ability to threaten denial of access, which eliminates the holdup risk and restores efficient investment incentives. Tata Steel's acquisition of Labrador Iron Mines illustrates this: by owning its iron ore source, Tata eliminated the holdup risk from the mining-to-steel relationship.",
+      "verified": true
+    }
+  ],
+  "metadata": {
+    "totalQuestions": 30,
+    "questionTypes": {
+      "multiple-choice": 26,
+      "short-answer": 4
+    },
+    "difficulty": {
+      "easy": 8,
+      "medium": 15,
+      "hard": 7
+    },
+    "generatedAt": "2026-03-25T05:45:00Z",
+    "verifiedAgainstNotes": true
+  },
+  "autoResolvedFlags": []
+}

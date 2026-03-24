@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Questions — BSE3702 — Economics of Strategy</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <style>
+    .questions-page {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: var(--padding-page);
+    }
+
+    .questions-page h1 {
+      color: var(--white);
+      margin-bottom: var(--spacing);
+    }
+
+    .questions-page > .subtitle {
+      color: var(--text-mute);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    /* Topic group */
+    .question-group {
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .question-group h2 {
+      font-size: 1.2rem;
+      color: var(--white);
+      padding-bottom: var(--spacing);
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: var(--spacing);
+    }
+
+    /* Individual question */
+    .question-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--spacing) var(--padding-card);
+      margin-bottom: var(--spacing);
+    }
+
+    .question-item p.question-text {
+      font-weight: 600;
+      margin: 0 0 var(--spacing);
+      line-height: 1.5;
+    }
+
+    /* Spoiler-style answer reveal */
+    .question-item details {
+      margin-top: var(--spacing);
+    }
+
+    .question-item summary {
+      cursor: pointer;
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-weight: 500;
+      padding: 0.3rem 0;
+      list-style: none;
+    }
+
+    .question-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .question-item summary::before {
+      content: "\25B8 ";
+    }
+
+    .question-item details[open] > summary::before {
+      content: "\25BE ";
+    }
+
+    .answer-content {
+      margin-top: var(--spacing);
+      padding: var(--spacing);
+      background: var(--bg-sub);
+      border-radius: var(--radius-sm);
+      border-left: 3px solid var(--accent);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .questions-page {
+        padding: var(--spacing);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="questions-page">
+    <header role="banner">
+      <h1>Sample Questions</h1>
+      <p class="subtitle">Quick self-test — click "Show Answer" to check your understanding</p>
+    </header>
+
+    <main role="main">
+
+      <!-- Lecture 1 -->
+      <div class="question-group">
+        <h2>Lecture 1 — Introduction and Economic Primers</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What is the difference between accounting cost and economic cost, and why does it matter for strategic decisions?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Accounting cost records historical expenditures as they appear in financial statements. Economic cost captures the opportunity cost — the value of the best foregone alternative use of the same resources. A firm that owns its building incurs no rent in accounting terms but still faces an economic cost equal to what it could earn by leasing that space. Strategic decisions should rely on economic cost because it reflects the true sacrifice of a choice, not just cash outflows.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. How do sunk costs differ from fixed costs, and what is the strategic implication of this distinction?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Fixed costs do not vary with output level, but they may or may not be recoverable — for example, a lease that can be cancelled is a fixed but avoidable cost. Sunk costs are irrecoverable regardless of the decision made, such as a non-refundable equipment purchase. The strategic implication is that only avoidable costs should influence forward-looking decisions; sunk costs are irrelevant and should be ignored, even though managers often irrationally let them drive continuation of losing projects.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. What is marginal cost, and why is it the relevant cost for output decisions rather than average cost?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Marginal cost (MC) is the change in total cost from producing one additional unit of output. A firm should expand production as long as the marginal revenue from the extra unit exceeds its marginal cost, because that comparison captures the incremental impact on profit. Average cost (AC), by contrast, includes fixed costs spread over all existing units and is not decision-relevant at the margin; using AC as the pricing floor can lead firms to turn down profitable incremental orders.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What is price elasticity of demand, and how does it affect a firm's ability to raise prices?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Price elasticity of demand (η) measures the percentage change in quantity demanded resulting from a 1% change in price: η = |%ΔQ / %ΔP|. When η &lt; 1 (inelastic demand), consumers are relatively unresponsive to price changes, so a firm can raise its price with limited loss of volume and increase total revenue. When η &gt; 1 (elastic demand), consumers are highly price-sensitive, and a price increase reduces revenue. Firms with differentiated products typically face more inelastic demand and therefore enjoy greater pricing power.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. What is a Nash equilibrium, and how does it apply to the Honda-Toyota expansion game?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A Nash equilibrium is a strategy profile in which no player can improve their payoff by unilaterally changing their own strategy, given what all other players are doing. In the Honda-Toyota expansion game, both firms choose capacity levels simultaneously without knowing the rival's decision but knowing the rival is rational. The Nash equilibrium is found by identifying each firm's best response to every possible strategy of the rival; the equilibrium may not maximize industry-wide profit, as the "Build Large / Build Large" outcome can yield lower joint profits than mutual restraint.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 2 -->
+      <div class="question-group">
+        <h2>Lecture 2 — Introduction to Horizontal Boundaries</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What are a firm's horizontal boundaries, and what economic forces primarily determine them?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Horizontal boundaries describe two dimensions: how much of a market's total product a firm produces (size) and what variety of related products it offers (scope). These boundaries are primarily determined by economies of scale — which govern optimal firm size — and economies of scope — which govern whether it is cheaper to produce multiple goods jointly than separately. Together, these cost forces shape how large and how diversified firms optimally become.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. Explain the relationship between marginal cost and average cost in determining whether economies of scale exist.</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Economies of scale exist when average cost (AC) is falling as output rises. This occurs whenever marginal cost (MC) is below average cost, because each additional unit costs less than the average of all previous units, pulling the average down. When MC equals AC, average cost is at its minimum — the minimum efficient scale. When MC exceeds AC, average cost rises and diseconomies of scale are present. This MC-AC relationship is the mechanistic basis for identifying a firm's position on the cost curve.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. How does the L-shaped average cost curve differ from the U-shaped model, and what does each imply for optimal firm size?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The U-shaped model predicts that average cost falls initially as fixed costs are spread, reaches a minimum at the minimum efficient scale, and then rises as capacity constraints and organizational complexity create diseconomies — implying a unique optimal firm size. The L-shaped curve, supported by empirical studies including Joel Dean's cost function research and Vinod Gupta's analysis of Indian manufacturing industries, shows that average cost falls sharply at low output and then flattens rather than rising. This means many industries do not impose a natural upper bound on efficient firm size, and competitive advantage must be sought on non-cost dimensions rather than at a specific scale target.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What are economies of scope, and what formal condition must hold for them to exist?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Economies of scope arise when it is cheaper for a single firm to produce two goods jointly than for two separate firms each specializing in one: TC(Q_X, Q_Y) &lt; TC(Q_X, 0) + TC(0, Q_Y). They arise from shared inputs — brand reputation, distribution infrastructure, manufacturing equipment, or customer data — that can be applied across product lines without proportional cost increases. Firms like Tesco (groceries and financial services) and Apple (hardware, software, and services) exploit scope economies across their product portfolios.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 3 -->
+      <div class="question-group">
+        <h2>Lecture 3 — Sources of Horizontal Boundaries</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What are indivisibilities, and how do they cause economies of scale?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Indivisibilities are inputs that cannot be scaled below a minimum feasible size regardless of how little output the firm produces — examples include a factory, an R&D department, or an airline route. Because these inputs impose a fixed cost regardless of output volume, spreading that cost over more units as production grows reduces average cost. This is the most fundamental mechanism behind economies of scale: capital-intensive industries with large indivisible inputs exhibit the strongest scale economies.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. How does the cube-square rule create a structural cost advantage for large-scale physical infrastructure?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The cube-square rule states that when the linear dimensions of a three-dimensional vessel are scaled by factor k, volume grows as k³ while surface area grows only as k². Since container costs tend to scale with surface area (material cost) while capacity scales with volume, doubling the diameter of an oil pipeline roughly quadruples its carrying capacity while less than doubling its material cost. This physics-based relationship gives large pipelines, warehouses, and industrial vessels a structural unit-cost advantage that is independent of organizational factors.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. How do learning curve effects differ from economies of scale, and why is it important not to confuse them?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Economies of scale reduce costs by producing more output simultaneously at a given point in time. Learning curve effects reduce costs through the accumulation of cumulative experience over time — as workers and processes become more efficient with practice. A firm can enjoy scale economies with no learning (standardized chemical processes) or learning advantages with no scale economies (complex artisanal production). Confusing the two leads to flawed strategy: scale advantages can be replicated by a competitor who builds a large plant, while learning advantages require the rival to invest time and volume to close the experience gap.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What is umbrella branding, and what are its benefits and risks?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Umbrella branding is a strategy in which multiple products are sold under a single brand name. The benefit is that advertising for one product simultaneously signals quality for all others under the umbrella, reducing per-product advertising costs — an economy of scope from shared brand equity. New products are also easier to launch under an established brand. The risk, illustrated by Samsung's Galaxy Note 7 battery recall, is that brand damage from one product propagates to all products sharing the umbrella, because the same channel that transmits positive quality signals also transmits negative ones during crises.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. What are the three primary sources of diseconomies of scale?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The three primary sources of diseconomies of scale are: (1) Labor costs — larger firms tend to pay higher wages and benefits (Korean firms with 1,000+ employees paid roughly 16% more than those with under 300 employees); (2) Spreading specialized resources too thin — talented executives or key capabilities that drove success in one context may be diluted or misapplied as the firm expands into new ones; and (3) Bureaucracy — internal departments in large firms compete for resources and may work at cross-purposes, raising coordination costs and slowing decision-making. These forces set an upper bound on efficient firm scale.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 4 -->
+      <div class="question-group">
+        <h2>Lecture 4 — The Vertical Boundaries of the Firm</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What is the vertical chain, and what is the make-or-buy decision?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The vertical chain is the full sequence of production and distribution activities — from raw material acquisition through component manufacturing, final assembly, and retail — that collectively create and deliver a product to the end consumer. The make-or-buy decision is a firm's choice at each link in this chain: whether to perform the activity internally (make) using its own assets and employees, or contract with an independent external firm (buy). This decision defines the vertical boundaries of the firm and is considered one of the central issues in business strategy.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. Why is the claim that "making instead of buying captures the supplier's profit margin" considered a fallacy?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>This is a fallacy because a supplier's profit margin often reflects genuine efficiency advantages — economies of scale, specialization, or learning — that the integrating firm cannot replicate. If the firm integrates backward and cannot match the specialist supplier's productivity, it may actually increase its unit costs rather than capture the margin. The apparent "margin" is not free money but a return for superior performance; backward integration sacrifices the benefit of that performance without guaranteeing equivalent internal capability.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. What are the main benefits of relying on external markets rather than integrating an activity in-house?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The main benefits of using the market include: access to economies of scale and specialization that the firm cannot achieve internally (since a market firm aggregates demand across many customers); stronger performance incentives because suppliers must compete to retain contracts rather than benefiting from the security of internal allocation; and avoidance of the bureaucratic costs and agency problems associated with managing large internal hierarchies. Nike's outsourcing of all footwear manufacturing illustrates how buying enables a firm to preserve capital and management focus for higher-value activities like brand and design.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What is vertical foreclosure, and under what conditions might a firm pursue it?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Vertical foreclosure occurs when a vertically integrated firm uses its control over an upstream input or downstream distribution channel to deny or disadvantage rival firms at another level of the vertical chain. A firm might pursue it when it controls a bottleneck resource — such as a unique distribution network or scarce input — and can use that control to raise rivals' costs or lock them out of key markets. Whether foreclosure increases profits depends on the specific market structure; it is subject to antitrust scrutiny in most jurisdictions and may be limited by the acquisition price and rivals' ability to develop alternative channels.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 5 -->
+      <div class="question-group">
+        <h2>Lecture 5 — Integration and Its Alternatives</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What does the Property Rights Theory say about who should own assets in a vertical chain?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The Property Rights Theory (PRT) holds that asset ownership should be assigned to the party whose non-contractible investment is most critical to value creation. Because contracts are inherently incomplete — they cannot specify every contingency — the asset owner retains residual rights of control over all unspecified decisions. Giving ownership to the party with the most critical investment maximizes their incentive to invest, since they capture more of the returns. When both parties' investments contribute comparably, nonintegration is preferred to preserve investment incentives on both sides.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. How does the tradeoff between technical efficiency and agency efficiency determine the optimal make-or-buy choice?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Technical efficiency measures whether the least-cost production process is being used; specialized market suppliers typically outperform internal production through scale and learning economies, making market exchange technically superior (T &gt; 0 always). Agency efficiency measures the minimization of coordination, holdup, and transaction costs; at low asset specificity, market exchange is also agency-efficient, but as specificity rises, holdup risk under market contracting grows and integration becomes agency-superior (A turns negative). Vertical integration is optimal only when the agency cost savings from integration (A becoming strongly negative) outweigh the production cost premium (T), which occurs above a threshold level of asset specificity k*.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. What is tapered integration, and what strategic advantages does it offer?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Tapered integration is a hybrid strategy in which a firm produces some portion of an input internally while purchasing the remainder from external suppliers, or sells output through both its own channels and independent distributors. Coca-Cola and Pepsi use this approach in bottling, owning some plants while contracting with independent bottlers for the rest. The strategic advantages include: using internal operations as a cost benchmark that disciplines external supplier negotiations; maintaining credibility to threaten full integration if suppliers behave opportunistically; and preserving supply flexibility without the full capital commitment of complete vertical integration.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. How does franchising differ from full vertical integration, and what problem does it solve for firms seeking rapid expansion?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>In franchising, independent franchisees invest their own capital to build and operate outlets, paying fees for the right to use the franchisor's brand, systems, and standards. Unlike full vertical integration, the franchisor does not own the physical assets and therefore does not bear the capital risk of expansion. This solves the capital constraint problem: hotel chains like Marriott and Hilton can rapidly expand their branded network without heavy capital outlays by leveraging franchisees' funds, while maintaining brand quality control through contractual requirements on design, products, and supplier sourcing.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. How does a joint venture differ from a strategic alliance?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A strategic alliance is a cooperative arrangement between independent firms involving joint activity, information sharing, and coordination, relying on trust and reciprocity rather than detailed contracts, with no new entity created — the Barnes &amp; Noble and Starbucks partnership is an example. A joint venture creates a new, jointly owned independent organization to pursue a shared objective, making it more appropriate when complementary assets from two firms must be genuinely pooled. GXS Bank — created by Grab and Singtel to combine Grab's transaction data with Singtel's financial services infrastructure — illustrates a joint venture where shared ownership is essential to the business model.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 6 -->
+      <div class="question-group">
+        <h2>Lecture 6 — Competitors and Competition</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What is the Herfindahl-Hirschman Index (HHI), and how is it used in antitrust analysis?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The HHI is the sum of the squared market shares of all firms in an industry, expressed on a 0–10,000 scale. A pure monopoly yields HHI = 10,000; highly fragmented markets yield values near zero. U.S. DOJ guidelines classify markets as unconcentrated (below 1,500), moderately concentrated (1,500–2,500), or highly concentrated (above 2,500). A merger that raises HHI by more than 200 points into the highly concentrated zone triggers a presumption of illegality — this standard was directly applied in blocking the proposed Penguin Random House / Simon &amp; Schuster merger in 2022, where the post-merger HHI would have reached 3,113, an increase of 891 points.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. What three conditions intensify price competition, and why does each do so?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The three conditions are: (1) Many sellers — a large number of competitors makes cartel formation and coordination difficult, and low-cost producers may prefer independent low-price strategies; (2) Homogeneous products — when buyers perceive products as identical, a price cut attracts not only more purchases from existing customers but also switchers from rivals, making price the decisive competitive weapon; (3) Excess capacity — with sunk fixed costs, a firm can rationally price below average cost as long as price covers variable cost, because idle capacity has no incremental fixed cost. These conditions amplify each other; the combination of all three produces the most destructive price wars.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. How does excess capacity affect pricing decisions, and what is the relevant pricing floor for a firm with idle capacity?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>When a firm operates below full capacity, its fixed costs are already sunk — they will be incurred regardless of whether the firm accepts additional orders. The relevant pricing floor therefore falls from average total cost to marginal (variable) cost. As illustrated by the Deere engine example, Deere could rationally offer engines at $300 — well below the $700 average cost — as long as $300 exceeded marginal cost, because every unit sold above marginal cost contributes positively to covering the already-incurred fixed costs and increases profit relative to not producing.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. How do vertical differentiation and horizontal differentiation each reduce competitive pressure?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Vertical differentiation involves unambiguous quality differences — all consumers agree one product is better at equal prices — allowing the higher-quality producer to command a sustained price premium because it is not a close substitute for lower-quality alternatives. Horizontal differentiation involves variation along characteristics where consumer preferences differ (geography, taste), so no product is universally preferred. Geographic location, for example, means consumers face switching costs (time and inconvenience) that prevent full migration to a lower-priced competitor. Both forms reduce substitutability and thereby give firms pricing power insulated from rivals' moves.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 7 -->
+      <div class="question-group">
+        <h2>Lecture 7 — Entry and Exit</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What are the key empirical findings of Dunne, Roberts, and Samuelson (DRS) about entry and exit in U.S. manufacturing?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>DRS documented four key patterns across more than 250,000 U.S. manufacturing firms: (1) entry and exit are pervasive across industries; (2) entrants and exiters are smaller than incumbents and survivors; (3) most entrants fail quickly — approximately 60% leave within 10 years; and (4) rates of entry and exit vary significantly by industry. These findings have direct strategic implications: incumbents must account for future unknown competitors, growth capital is critical for new firms because survival and growth are tightly linked, and diversifying entrants (established firms entering new markets) are more dangerous because they enter at incumbent scale rather than the smaller scale typical of greenfield firms.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. Explain Bain's typology of entry conditions: blockaded, accommodated, and deterred entry.</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>In blockaded entry, structural barriers are so strong that the incumbent need not take any action — existing market conditions alone make entry unprofitable for outsiders, as with firms holding absolute resource control or comprehensive patents. In accommodated entry, structural barriers are low and strategic deterrence is either ineffective or too costly, so it is rational for the incumbent to accept new competitors — common in high-growth markets where demand is expanding fast enough to support multiple profitable firms. In deterred entry, structural barriers are insufficient alone but the incumbent can profitably deploy an entry-deterring strategy (limit pricing, capacity expansion, predatory pricing) that makes entry unprofitable for outsiders.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. How does limit pricing differ from predatory pricing?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Limit pricing targets potential entrants before they enter the market: the incumbent sets a sufficiently low price to signal that post-entry competition will be intense and entry will not be profitable. It operates at the pre-entry stage. Predatory pricing targets firms that have already entered: the incumbent prices below short-run marginal cost to drive out an actual rival, expecting to recoup losses through monopoly profits once the rival exits. Limit pricing is about shaping expectations to prevent entry; predatory pricing is about using losses strategically to force exit of an existing competitor. Both carry legal risks when intent to monopolize can be demonstrated.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. Why does sunk cost asymmetry give incumbents a structural advantage over entrants?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Sunk costs that incumbents have already paid and cannot recover represent brand-new incremental costs for any potential entrant. An incumbent's factory, brand-building expenditure, or relationship capital is already sunk and does not affect its forward-looking pricing or investment calculus. An entrant, however, must pay these costs afresh, raising the bar for profitable entry. This asymmetry reinforces other structural barriers such as economies of scale and marketing advantage: the entrant must simultaneously pay entry costs, achieve scale, and build customer relationships that the incumbent secured long ago at costs it no longer bears.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 8 -->
+      <div class="question-group">
+        <h2>Lecture 8 — Commitment and Competing Across Time</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What makes an action a genuine strategic commitment, and why can inflexibility be a source of competitive strength?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A strategic commitment must be irreversible, visible, understandable, and credible, with long-run impact that is difficult to reverse. Inflexibility is paradoxically a source of strength because it credibly alters rivals' expectations: by eliminating the option to retreat, a firm converts a simultaneous-move game into a Stackelberg-type sequential game in which it has a first-mover advantage. The historical examples of Hernán Cortés burning his ships and Xiang Yu destroying his supplies illustrate that removing the exit option makes maximum effort the only rational choice, which in turn signals extreme resolve to rivals and changes competitive equilibria in the committing firm's favor.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. How do strategic substitutes and strategic complements differ, and why does the distinction matter for evaluating commitments?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>When actions are strategic substitutes, one firm's increase induces the rival to decrease — best-response functions slope downward, as with quantities in Cournot competition. When actions are strategic complements, one firm's increase induces the rival to increase — best-response functions slope upward, as with prices in Bertrand competition. The distinction is critical for evaluating commitments because the strategic effect (the change in profit from rivals' responses) has opposite signs. A tough commitment under strategic substitutes causes rivals to pull back, amplifying the committing firm's gain; the same tough commitment under strategic complements triggers a matching response from rivals, partly offsetting the direct benefit.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. What is the tit-for-tat strategy, and what properties make it effective at sustaining cooperative pricing?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Tit-for-tat is a repeated-game strategy in which a firm cooperates in the first period and then mirrors exactly what the rival did in the previous period — matching cooperation with cooperation and defection with defection. Three properties make it effective: it is "nice" (starts by cooperating rather than defecting), "provocable" (immediately punishes any defection), and "forgiving" (returns to cooperation as soon as the rival resumes cooperative behavior). The Philip Morris vs. B.A.T. price war in Costa Rica (1993–1994) illustrates the devastating losses when tit-for-tat breaks down: neither firm gained market share, while Philip Morris lost $8 million and B.A.T. lost $20 million.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What is the Folk Theorem, and what coordination problem does it create for oligopolists?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The Folk Theorem states that if firms expect to interact indefinitely and have sufficiently low discount rates (i.e., they are patient enough to value future profits), then any price between the monopoly price and marginal cost can be sustained as a Nash equilibrium of the repeated game. This creates a coordination problem: while cooperation is theoretically possible across a wide range of prices, there are many possible equilibria, and firms cannot easily agree on which one to adopt without explicit (and legally risky) communication. Focal points — salient, mutually understood reference prices such as round numbers — resolve this by providing a natural coordination point that rivals can converge on independently.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. What is a real option, and why might staging a large investment into smaller steps preserve strategic value?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A real option exists when a decision-maker has the opportunity to tailor a future decision to information that is currently unknown but will be revealed over time — it is the business analogue of a financial call option. Anheuser-Busch's purchase of minority stakes in breweries in emerging markets (Grupo Modelo in Mexico, Asia Brewery in the Philippines) illustrates this: small initial investments purchased the right — but not the obligation — to deepen commitment once market potential became clearer. Staging large investments preserves option value when uncertainty is high and the investment is largely irreversible, allowing the firm to avoid locking in before resolving uncertainty while still maintaining a foothold.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 9 -->
+      <div class="question-group">
+        <h2>Lecture 9 — Impediments to Coordination and Value Creation</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What are the four structural impediments to coordination in repeated pricing games?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The four impediments are: (1) Misreads — a firm incorrectly interprets a rival's price move, punishing cooperative behavior and triggering unnecessary retaliation; (2) Lumpiness of orders — infrequent large transactions weaken the "shadow of the future," making the short-run gain from undercutting a big contract more attractive than the long-run cost of lost cooperation; (3) Limited information about transactions — private or opaque pricing (e.g., complex discount structures) prevents firms from detecting defection, removing the enforcement mechanism; (4) Volatile demand — fluctuations make it hard to distinguish a rival's genuine price cut from a common demand downturn, causing misreads and retaliatory spirals.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. What is the value creation formula (B − C), and how is the created value divided between buyer and seller?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Value created equals the consumer's maximum willingness to pay (B) minus the cost of producing and delivering the product (C): Value Created = B − C. This total surplus is divided by the transaction price (P): the consumer captures B − P as consumer surplus, while the seller captures P − C as producer surplus (margin). A purchase only occurs when consumer surplus is non-negative (B ≥ P). A firm can create more value than rivals by achieving a lower C (cost leadership) or a higher B (benefit leadership), and it can capture more of that value by pricing closer to B — but doing so reduces consumer surplus and may cost sales to rivals offering higher surplus.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. How does the Value Map help compare competitive positions across firms in an industry?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The Value Map plots competing products in price-quality (P-B) space, with an upward-sloping indifference curve connecting all price-quality combinations that deliver equal consumer surplus to the representative buyer. Firms positioned below the indifference curve offer more consumer surplus than the market average and are competitively strong; firms above the curve offer less surplus and are vulnerable. By tracking where rivals sit on this map, managers can identify which competitors are over-pricing relative to their benefit level and evaluate whether a strategic move (price cut, quality increase, or both) would improve competitive positioning.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. What role do Most Favored Customer (MFC) clauses play in facilitating pricing coordination?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A Most Favored Customer clause contractually guarantees a buyer that it will pay no more than the lowest price the seller charges any other customer in a contemporaneous or retroactive period. Although these clauses appear to benefit buyers, they raise the seller's cost of offering selective price concessions — any discount to one buyer must be extended to all MFC-protected customers, making secret price cuts prohibitively expensive. This reduces the incentive to defect from cooperative pricing through private discounts, functioning as a credible commitment device that supports coordination without requiring explicit price-fixing agreements.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Lecture 10 -->
+      <div class="question-group">
+        <h2>Lecture 10 — Strategic Positioning</h2>
+
+        <div class="question-item">
+          <p class="question-text">1. What is the difference between cost leadership and benefit leadership as generic strategies?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A cost leader creates a larger B − C surplus than rivals by achieving a lower cost (C) while maintaining benefit parity or proximity — slightly lower but still competitive consumer benefits. Examples include Yamaha pianos versus Steinway and Casio watches. A benefit leader creates a larger B − C surplus by delivering higher consumer benefit (B) while maintaining cost parity or proximity. HaiDiLao hot pot is an example: it incurs substantially higher service costs to deliver exceptional customer experiences that raise willingness to pay far above rivals. Both strategies create competitive advantage through a superior B − C gap, but through opposite levers.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. What is the Resource Based Theory of the Firm, and what two conditions are necessary for a resource to support sustained competitive advantage?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The Resource Based Theory holds that sustainable competitive advantage derives from possessing resources and capabilities that rivals cannot easily acquire or replicate. The two necessary conditions are scarcity — the resource is not widely available to competitors — and imperfect mobility — the resource cannot be freely purchased in open markets. However, these two conditions are not sufficient on their own; the firm also needs isolating mechanisms (such as legal restrictions, causal ambiguity, or network effects) that actively prevent rivals from duplicating or neutralizing the advantage over time.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. What is causal ambiguity, and why is it particularly effective as a barrier to imitation?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Causal ambiguity exists when a firm's source of superior performance is imperfectly understood — even by those within the firm itself. Much organizational know-how is tacit, meaning it resides in embodied skills, routines, and collective wisdom that cannot be fully articulated or transferred. This makes replication almost impossible because rivals cannot identify precisely what to copy. Even when a competitor knows that, say, Toyota's supplier relationships drive its cost and quality advantage, it cannot easily recreate the decades of trust-based, path-dependent social fabric that generates that advantage.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">4. How do network effects create early mover advantages that are self-reinforcing?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A product exhibits network effects when its value to each user increases with the total number of users. An early mover that accumulates a large user base first makes its product more valuable, attracting still more users and widening the gap with latecomers. This creates a self-reinforcing cycle: higher adoption drives higher value, which drives higher adoption. Virtual network effects arise from complementary goods — as more consumers adopt a platform, demand for compatible applications increases, making the platform more valuable to all users and harder for alternative platforms to displace.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. Why is first mover advantage not guaranteed, and what conditions are required for it to materialize?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>First mover advantage requires that the market be ready to adopt the product, that the technology be sufficiently mature, and that the firm can consolidate its position before well-resourced followers arrive. Google Glass illustrates first mover disadvantage: immature technology, unresolved privacy concerns, high customer education costs, and ambiguity about the product's purpose led to failure in 2015, while later entrants learned from Google's experience at no cost. Being first imposes all the pioneering risks and costs while later entrants free-ride on market development, making early moving advantageous only when the firm can quickly build barriers (learning curves, switching costs, network effects) that prevent followers from catching up.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- Supplementary Topics -->
+      <div class="question-group">
+        <h2>Supplementary Topics</h2>
+
+        <!-- From lecture-11: Vertical Boundaries (Teacher Edition) -->
+        <div class="question-item">
+          <p class="question-text">1. What is the holdup problem, and how do quasi-rents make it possible?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The holdup problem occurs when a trading partner attempts to renegotiate terms after one party has made a relationship-specific investment, seeking to appropriate the quasi-rent — the difference between the value of the investment in its current use (π₁) and its value in the next-best alternative (π₂). Because the investing firm would still prefer π₂ over abandoning the relationship entirely, the opportunistic partner can extract up to π₁ − π₂ through renegotiation while leaving the firm just willing to remain. Holdup is possible when contracts are incomplete (failing to specify remedies for every contingency) and quasi-rents exist, which is why relationship-specific assets are the root cause of transaction cost problems.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">2. What are design attributes, and why do they favor vertical integration over market contracting?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Design attributes are characteristics of a product or process that must relate to each other in a precise fashion, where small errors can be extremely costly. Examples include the color matching of Benetton's seasonal fabric lineup, the technical specification fit of an automobile's sunroof glass, and the timing alignment of a marketing campaign with a bottler's increased production run. These tight interdependencies are very difficult to coordinate through arm's-length contracts because market firms lack the authority to mandate adjustments and legal remedies cannot fully compensate for coordination failures. The Boeing 787 Dreamliner case illustrates the catastrophic cost overruns and delays that resulted from attempting to coordinate design attributes across many independent global suppliers.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">3. Why do agency costs and influence costs argue against excessive vertical integration?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>Agency costs arise when employees or managers within an integrated firm shirk — failing to act in the firm's best interests — because the competitive discipline of market contracts no longer applies. Influence costs arise when internal divisions expend resources lobbying the central office for favorable capital allocation rather than creating value. Both costs erode the profit benefits of integration and tend to grow as the integrated firm becomes larger and more complex. Market firms avoid these problems because competitive pressure automatically disciplines performance; internal hierarchies must replicate this discipline through monitoring systems and incentive structures that are costly to design and imperfect in practice.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- From lecture-12: Integration Alternatives (Teacher Edition) -->
+        <div class="question-item">
+          <p class="question-text">4. How does the combined differential efficiency curve (C = T + A) determine the optimal make-or-buy choice as asset specificity rises?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>The combined differential efficiency C is the net efficiency advantage of market exchange over vertical integration, calculated as C = T + A, where T is the differential technical efficiency (always positive, because outside specialists typically produce at lower cost) and A is the differential agency efficiency (positive at low asset specificity, negative at high asset specificity as holdup risk under market exchange dominates). As asset specificity rises, T declines (specialist suppliers have fewer alternative buyers and lose their scale advantage) while A turns sharply negative (holdup risk escalates). When C falls below zero — above threshold asset specificity k* — vertical integration becomes the efficient governance form.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">5. Under what four conditions is a strategic alliance preferred over a detailed contract or full integration?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>A strategic alliance is preferred when: (1) high uncertainty prevents detailed contracting because contingencies cannot be fully anticipated; (2) transaction complexity means contract law cannot fill the gaps that inevitably arise; (3) relationship-specific assets create holdup risk that full integration would eliminate but where the costs of integration outweigh its benefits; and (4) the transaction requires a local partner with unique relationships in a specific regulatory or market environment that the firm cannot replicate. When two or more of these conditions hold, trust and reciprocity — the foundations of a strategic alliance — can substitute for contractual completeness more efficiently than either pure contracts or full ownership.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- From lecture-13: Competitors and Competition (Original) -->
+        <div class="question-item">
+          <p class="question-text">6. How does Bertrand competition drive prices to marginal cost, and under what condition does this result break down?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>In Bertrand competition, firms selling homogeneous goods compete by setting prices simultaneously. Any firm pricing above marginal cost invites a rival to undercut it and capture the entire market, so equilibrium price equals marginal cost. This result breaks down when capacity constraints bind: if demand exceeds the lowest-cost producer's capacity, that producer cannot serve the full market, prices spike above marginal cost to reflect scarcity. The 2014 U.S. polar vortex illustrates this: electricity prices that normally hovered near $50/MWh — close to marginal cost — spiked fivefold when record cold exhausted available generation capacity, eliminating the competitive constraint that normally keeps prices low.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="question-item">
+          <p class="question-text">7. Why does homogeneous product competition create especially intense price pressure, and what strategic options does a firm have to escape it?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>When buyers perceive products as identical, a price cut generates revenue from three sources simultaneously: existing customers buying more, new customers entering the market, and customers switching from competitors. The switching effect is uniquely powerful because it directly transfers rivals' volume, amplifying the gain from any price reduction. Firms can escape this dynamic through product differentiation — vertical differentiation based on unambiguous quality differences that command a premium across all buyers, or horizontal differentiation based on location, taste, or other idiosyncratic attributes that reduce cross-firm substitutability and give each firm some pricing power over its own customer segment.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- From lecture-14: Course Outline -->
+        <div class="question-item">
+          <p class="question-text">8. How does the course structure BSE3702's content into four thematic blocks, and what strategic logic connects them?</p>
+          <details>
+            <summary>Show Answer</summary>
+            <div class="answer-content">
+              <p>BSE3702 organizes strategy into four sequential blocks: (1) Firm Boundaries — decisions about which activities to perform internally (vertical) and across which markets (horizontal), grounded in transaction cost economics and scale/scope analysis; (2) Competition — analysis of market structure, pricing dynamics, entry, and exit using industrial organization tools; (3) Strategic Positioning and Sustaining Advantage — how firms create and protect superior value (B − C) through generic strategies and isolating mechanisms; and (4) Organization Design — how internal incentive structures align employee behavior with firm objectives. The logic is progressive: boundary choices determine where the firm competes, competitive analysis reveals the environment it faces, positioning decisions determine how it creates value, and organizational design determines whether it can execute that strategy effectively.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/nav.js" defer></script>
+</body>
+</html>

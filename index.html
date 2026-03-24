@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BSE3702 — Economics of Strategy</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <style>
+    .hero {
+      text-align: center;
+      padding: var(--spacing-lg) var(--padding-card);
+      background: var(--bg-sub);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: var(--white);
+      margin-bottom: var(--spacing);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-mute);
+      max-width: 640px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .quick-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: var(--spacing-lg);
+      padding: var(--spacing-lg) var(--padding-card);
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .quick-link-card {
+      display: flex;
+      flex-direction: column;
+      padding: var(--padding-card);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-decoration: none;
+      color: inherit;
+      transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .quick-link-card:hover,
+    .quick-link-card:focus-visible {
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      transform: translateY(-2px);
+      border-color: var(--border-hi);
+    }
+
+    .quick-link-card .icon {
+      font-size: 2rem;
+      margin-bottom: var(--spacing);
+    }
+
+    .quick-link-card h2 {
+      font-size: 1.1rem;
+      color: var(--white);
+      margin: 0 0 var(--spacing);
+    }
+
+    .quick-link-card p {
+      font-size: 0.9rem;
+      color: var(--text-mute);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: var(--padding-card);
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: var(--spacing-lg);
+    }
+  </style>
+</head>
+<body>
+  <header class="hero" role="banner">
+    <h1>BSE3702 — Economics of Strategy</h1>
+    <p>A comprehensive study guide covering vertical and horizontal boundaries, competitive dynamics, entry and exit, and strategic positioning.</p>
+  </header>
+
+  <main>
+    <nav class="quick-links" aria-label="Study resources">
+      <a href="study-map.html" class="quick-link-card">
+        <div class="icon">🗺️</div>
+        <h2>Study Map</h2>
+        <p>Expand topic blocks to reveal full concept explanations, frameworks, and formulas across all 10 lectures.</p>
+      </a>
+      <a href="flashcards.html" class="quick-link-card">
+        <div class="icon">🃏</div>
+        <h2>Flashcards</h2>
+        <p>Flip through key terms and definitions by lecture deck, or study the full master deck of all cards.</p>
+      </a>
+      <a href="last-minute-review.html" class="quick-link-card">
+        <div class="icon">⚡</div>
+        <h2>Last-Minute Review</h2>
+        <p>Quick-scan reference with key terms, formulas, and must-know concepts — printable for exam day.</p>
+      </a>
+      <a href="sample-questions.html" class="quick-link-card">
+        <div class="icon">💬</div>
+        <h2>Sample Questions</h2>
+        <p>Self-test with comprehension questions grouped by lecture. Reveal answers at your own pace.</p>
+      </a>
+      <a href="practice-exams.html" class="quick-link-card">
+        <div class="icon">📝</div>
+        <h2>Practice Exams</h2>
+        <p>Three full-length practice exams with multiple choice questions covering the entire course.</p>
+      </a>
+    </nav>
+  </main>
+
+  <footer>
+    <p>Built with study-site-builder</p>
+  </footer>
+
+  <script src="js/nav.js" defer></script>
+</body>
+</html>

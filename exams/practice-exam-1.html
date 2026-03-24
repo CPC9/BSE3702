@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Exam 1 — BSE3702 — Economics of Strategy</title>
+  <link rel="stylesheet" href="../css/theme.css">
+  <style>
+    /* ── Page Layout ─────────────────────────────────────────── */
+    .exam-page {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: var(--padding-page);
+    }
+
+    .exam-header {
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .exam-header h1 {
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      color: var(--text-mute);
+      font-size: 0.9rem;
+      margin-bottom: var(--spacing);
+    }
+
+    .exam-meta span {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.25rem 0.6rem;
+    }
+
+    .exam-description {
+      color: var(--text-mute);
+      margin-bottom: var(--spacing-lg);
+      line-height: 1.6;
+    }
+
+    /* ── Controls ────────────────────────────────────────────── */
+    .exam-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: var(--spacing-lg);
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: var(--bg-hover, #2a2a2a);
+      border-color: var(--accent);
+      color: var(--white);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #000;
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.85;
+      color: #000;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .filter-label {
+      color: var(--text-mute);
+      font-size: 0.85rem;
+    }
+
+    select.filter-select {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      padding: 0.4rem 0.6rem;
+      font-size: 0.9rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* ── Progress Bar ────────────────────────────────────────── */
+    .progress-bar-wrap {
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      color: var(--text-mute);
+      font-size: 0.85rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .progress-bar {
+      height: 6px;
+      background: var(--border);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 3px;
+      transition: width 0.3s ease;
+    }
+
+    /* ── Question Cards ──────────────────────────────────────── */
+    #question-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing);
+    }
+
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.15s;
+    }
+
+    .question-card.answered-correct {
+      border-color: #22c55e;
+    }
+
+    .question-card.answered-wrong {
+      border-color: #ef4444;
+    }
+
+    .question-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: var(--spacing) var(--padding-card) 0.5rem;
+      gap: 1rem;
+    }
+
+    .question-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 99px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-mc     { background: #1e3a5f; color: #60a5fa; }
+    .badge-sa     { background: #2d1a4a; color: #c084fc; }
+    .badge-easy   { background: #14532d; color: #4ade80; }
+    .badge-medium { background: #78350f; color: #fbbf24; }
+    .badge-hard   { background: #450a0a; color: #f87171; }
+
+    .question-number {
+      font-size: 0.8rem;
+      color: var(--text-mute);
+      white-space: nowrap;
+    }
+
+    .question-body {
+      padding: 0.5rem var(--padding-card) var(--spacing);
+    }
+
+    .question-text {
+      font-weight: 600;
+      line-height: 1.55;
+      margin-bottom: var(--spacing);
+      color: var(--white);
+    }
+
+    /* ── MC Options ──────────────────────────────────────────── */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: var(--spacing);
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.6rem 0.8rem;
+      background: var(--bg-option, #1a1a1a);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--text);
+      transition: background 0.12s, border-color 0.12s;
+      width: 100%;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: var(--bg-hover, #222);
+      border-color: var(--accent);
+      color: var(--white);
+    }
+
+    .option-btn .option-id {
+      font-weight: 700;
+      min-width: 1.1rem;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+
+    .option-btn.selected-correct {
+      background: #14532d;
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+
+    .option-btn.selected-wrong {
+      background: #450a0a;
+      border-color: #ef4444;
+      color: #f87171;
+    }
+
+    .option-btn.reveal-correct {
+      background: #14532d;
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    /* ── Short Answer ────────────────────────────────────────── */
+    .short-answer-area {
+      margin-bottom: var(--spacing);
+    }
+
+    .short-answer-area textarea {
+      width: 100%;
+      min-height: 90px;
+      background: var(--bg-option, #1a1a1a);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      padding: 0.6rem 0.8rem;
+      resize: vertical;
+      box-sizing: border-box;
+      transition: border-color 0.15s;
+    }
+
+    .short-answer-area textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .sa-submit-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+
+    /* ── Explanation / Answer Reveal ─────────────────────────── */
+    .answer-reveal {
+      margin-top: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      background: #0f1f0f;
+      border-left: 3px solid #22c55e;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      font-size: 0.88rem;
+      color: #a7f3d0;
+      line-height: 1.55;
+      display: none;
+    }
+
+    .answer-reveal.visible {
+      display: block;
+    }
+
+    .answer-reveal strong {
+      color: #4ade80;
+    }
+
+    .keywords-row {
+      margin-top: 0.5rem;
+      font-size: 0.82rem;
+      color: #6ee7b7;
+    }
+
+    .keywords-row span {
+      display: inline-block;
+      background: #14532d;
+      border-radius: 99px;
+      padding: 0.1rem 0.5rem;
+      margin: 0.1rem 0.2rem 0.1rem 0;
+    }
+
+    /* ── Score Summary ───────────────────────────────────────── */
+    .score-summary {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--spacing) var(--padding-card);
+      margin-bottom: var(--spacing-lg);
+      display: none;
+    }
+
+    .score-summary.visible {
+      display: block;
+    }
+
+    .score-summary h2 {
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .score-stat {
+      background: #111;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.6rem 0.8rem;
+      text-align: center;
+    }
+
+    .score-stat .stat-value {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .score-stat .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-mute);
+      margin-top: 0.2rem;
+    }
+
+    /* ── Source tag ──────────────────────────────────────────── */
+    .source-tag {
+      font-size: 0.75rem;
+      color: var(--text-mute);
+      margin-top: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+  <script src="../js/nav.js"></script>
+
+  <main class="exam-page">
+    <!-- Header -->
+    <div class="exam-header">
+      <h1>Practice Exam 1</h1>
+      <div class="exam-meta">
+        <span>BSE3702</span>
+        <span>30 Questions</span>
+        <span>26 Multiple-Choice · 4 Short-Answer</span>
+        <span>Focus: Lectures 1, 4, 7, 10</span>
+      </div>
+      <p class="exam-description">
+        Practice exam covering Lectures 1, 4, 7, 10 (focus) with cross-coverage of all BSE3702 topics.
+        Select an answer to check immediately. Use the filters below to focus on specific question types or difficulty levels.
+      </p>
+    </div>
+
+    <!-- Controls -->
+    <div class="exam-controls">
+      <button class="btn btn-primary" id="btn-reveal-all">Reveal All Answers</button>
+      <button class="btn" id="btn-reset">Reset Exam</button>
+
+      <div class="filter-group">
+        <span class="filter-label">Type:</span>
+        <select class="filter-select" id="filter-type">
+          <option value="all">All Types</option>
+          <option value="multiple-choice">Multiple-Choice</option>
+          <option value="short-answer">Short-Answer</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Difficulty:</span>
+        <select class="filter-select" id="filter-difficulty">
+          <option value="all">All Difficulties</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Lecture:</span>
+        <select class="filter-select" id="filter-lecture">
+          <option value="all">All Lectures</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-bar-wrap">
+      <div class="progress-label">
+        <span id="progress-text">0 of 30 answered</span>
+        <span id="score-text">Score: —</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+    </div>
+
+    <!-- Score Summary (shown after all answered) -->
+    <div class="score-summary" id="score-summary">
+      <h2>Results</h2>
+      <div class="score-grid" id="score-grid"></div>
+      <button class="btn" id="btn-reset-bottom">Try Again</button>
+    </div>
+
+    <!-- Question Cards -->
+    <div id="question-list"></div>
+  </main>
+
+  <script>
+    const EXAM_DATA_PATH = '../data/exam-1.json';
+
+    let questions = [];
+    let state = {}; // { [id]: { answered: bool, correct: bool|null } }
+
+    // ── Load data ────────────────────────────────────────────────
+    fetch(EXAM_DATA_PATH)
+      .then(r => r.json())
+      .then(data => {
+        questions = data.questions;
+        init();
+      })
+      .catch(err => {
+        document.getElementById('question-list').innerHTML =
+          '<p style="color:#f87171">Failed to load exam data. Make sure exam-1.json is accessible.</p>';
+        console.error(err);
+      });
+
+    function init() {
+      // Build initial state
+      questions.forEach(q => { state[q.id] = { answered: false, correct: null }; });
+
+      // Populate lecture filter
+      const lectures = [...new Set(questions.map(q => q.sourceLecture))].sort();
+      const sel = document.getElementById('filter-lecture');
+      lectures.forEach(l => {
+        const opt = document.createElement('option');
+        opt.value = l;
+        opt.textContent = l;
+        sel.appendChild(opt);
+      });
+
+      // Render
+      renderAll();
+
+      // Attach filter listeners
+      ['filter-type', 'filter-difficulty', 'filter-lecture'].forEach(id => {
+        document.getElementById(id).addEventListener('change', applyFilters);
+      });
+
+      // Buttons
+      document.getElementById('btn-reveal-all').addEventListener('click', revealAll);
+      document.getElementById('btn-reset').addEventListener('click', resetExam);
+      document.getElementById('btn-reset-bottom').addEventListener('click', resetExam);
+    }
+
+    // ── Render ───────────────────────────────────────────────────
+    function renderAll() {
+      const list = document.getElementById('question-list');
+      list.innerHTML = '';
+      questions.forEach((q, i) => {
+        list.appendChild(buildCard(q, i + 1));
+      });
+      updateProgress();
+    }
+
+    function buildCard(q, num) {
+      const card = document.createElement('div');
+      card.className = 'question-card';
+      card.dataset.id = q.id;
+      card.dataset.type = q.type;
+      card.dataset.difficulty = q.difficulty;
+      card.dataset.lecture = q.sourceLecture;
+
+      const typeBadge = q.type === 'multiple-choice'
+        ? '<span class="badge badge-mc">MC</span>'
+        : '<span class="badge badge-sa">Short Answer</span>';
+
+      const diffBadge = `<span class="badge badge-${q.difficulty}">${q.difficulty}</span>`;
+
+      let bodyHTML = `<p class="question-text">${escHtml(q.question)}</p>`;
+
+      if (q.type === 'multiple-choice') {
+        bodyHTML += '<div class="options-list">';
+        q.options.forEach(opt => {
+          bodyHTML += `
+            <button class="option-btn" data-qid="${q.id}" data-oid="${opt.id}" onclick="handleMCSelect(this, '${q.id}', '${opt.id}')">
+              <span class="option-id">${opt.id}</span>
+              <span>${escHtml(opt.text)}</span>
+            </button>`;
+        });
+        bodyHTML += '</div>';
+        // Explanation hidden until answered
+        bodyHTML += `<div class="answer-reveal" id="reveal-${q.id}">
+          <strong>Correct answer: ${q.correctAnswer.toUpperCase()}</strong><br>
+          ${escHtml(q.explanation)}
+        </div>`;
+      } else {
+        // Short answer
+        bodyHTML += `
+          <div class="short-answer-area">
+            <textarea id="textarea-${q.id}" placeholder="Type your answer here…" rows="4"></textarea>
+            <div class="sa-submit-row">
+              <button class="btn btn-primary" onclick="handleSAReveal('${q.id}')">Check Answer</button>
+            </div>
+          </div>
+          <div class="answer-reveal" id="reveal-${q.id}">
+            <strong>Model Answer:</strong><br>
+            ${escHtml(q.correctAnswer)}
+            <div class="keywords-row">
+              <strong>Key terms:</strong>
+              ${q.acceptableKeywords.map(k => `<span>${escHtml(k)}</span>`).join('')}
+            </div>
+          </div>`;
+      }
+
+      card.innerHTML = `
+        <div class="question-card-header">
+          <div class="question-meta-row">
+            ${typeBadge}
+            ${diffBadge}
+            <span class="source-tag">${escHtml(q.sourceLecture)}</span>
+          </div>
+          <span class="question-number">Q${num}</span>
+        </div>
+        <div class="question-body">${bodyHTML}</div>`;
+
+      return card;
+    }
+
+    // ── MC Interaction ───────────────────────────────────────────
+    function handleMCSelect(btn, qid, oid) {
+      if (state[qid].answered) return;
+
+      const q = questions.find(x => x.id === qid);
+      const correct = oid === q.correctAnswer;
+
+      state[qid].answered = true;
+      state[qid].correct = correct;
+
+      // Disable all buttons for this question
+      document.querySelectorAll(`[data-qid="${qid}"]`).forEach(b => {
+        b.disabled = true;
+      });
+
+      // Mark selected button
+      btn.classList.add(correct ? 'selected-correct' : 'selected-wrong');
+
+      // Highlight the correct answer if wrong
+      if (!correct) {
+        const correctBtn = document.querySelector(`[data-qid="${qid}"][data-oid="${q.correctAnswer}"]`);
+        if (correctBtn) correctBtn.classList.add('reveal-correct');
+      }
+
+      // Show explanation
+      const reveal = document.getElementById(`reveal-${qid}`);
+      if (reveal) reveal.classList.add('visible');
+
+      // Update card border
+      const card = document.querySelector(`.question-card[data-id="${qid}"]`);
+      if (card) card.classList.add(correct ? 'answered-correct' : 'answered-wrong');
+
+      updateProgress();
+      checkCompletion();
+    }
+
+    // ── Short Answer Interaction ─────────────────────────────────
+    function handleSAReveal(qid) {
+      if (state[qid].answered) return;
+      state[qid].answered = true;
+      state[qid].correct = null; // self-graded
+
+      const reveal = document.getElementById(`reveal-${qid}`);
+      if (reveal) reveal.classList.add('visible');
+
+      const ta = document.getElementById(`textarea-${qid}`);
+      if (ta) ta.disabled = true;
+
+      const card = document.querySelector(`.question-card[data-id="${qid}"]`);
+      if (card) card.style.borderColor = '#a78bfa';
+
+      updateProgress();
+      checkCompletion();
+    }
+
+    // ── Reveal All ───────────────────────────────────────────────
+    function revealAll() {
+      questions.forEach(q => {
+        if (!state[q.id].answered) {
+          state[q.id].answered = true;
+          state[q.id].correct = q.type === 'multiple-choice' ? false : null;
+
+          const reveal = document.getElementById(`reveal-${q.id}`);
+          if (reveal) reveal.classList.add('visible');
+
+          if (q.type === 'multiple-choice') {
+            document.querySelectorAll(`[data-qid="${q.id}"]`).forEach(b => { b.disabled = true; });
+            const correctBtn = document.querySelector(`[data-qid="${q.id}"][data-oid="${q.correctAnswer}"]`);
+            if (correctBtn) correctBtn.classList.add('reveal-correct');
+          } else {
+            const ta = document.getElementById(`textarea-${q.id}`);
+            if (ta) ta.disabled = true;
+          }
+        }
+      });
+      updateProgress();
+      checkCompletion();
+    }
+
+    // ── Reset ────────────────────────────────────────────────────
+    function resetExam() {
+      questions.forEach(q => { state[q.id] = { answered: false, correct: null }; });
+      document.getElementById('score-summary').classList.remove('visible');
+      renderAll();
+      applyFilters();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ── Progress ─────────────────────────────────────────────────
+    function updateProgress() {
+      const answered = Object.values(state).filter(s => s.answered).length;
+      const total = questions.length;
+      const mcAnswered = questions.filter(q => q.type === 'multiple-choice' && state[q.id].answered);
+      const correct = mcAnswered.filter(q => state[q.id].correct === true).length;
+      const mcTotal  = questions.filter(q => q.type === 'multiple-choice').length;
+
+      document.getElementById('progress-text').textContent = `${answered} of ${total} answered`;
+      document.getElementById('progress-fill').style.width = `${(answered / total) * 100}%`;
+
+      if (mcAnswered.length > 0) {
+        document.getElementById('score-text').textContent =
+          `MC Score: ${correct} / ${mcAnswered.length}`;
+      } else {
+        document.getElementById('score-text').textContent = 'Score: —';
+      }
+    }
+
+    function checkCompletion() {
+      const answered = Object.values(state).filter(s => s.answered).length;
+      if (answered < questions.length) return;
+
+      const mcQs = questions.filter(q => q.type === 'multiple-choice');
+      const correct = mcQs.filter(q => state[q.id].correct === true).length;
+      const pct = Math.round((correct / mcQs.length) * 100);
+
+      const saQs = questions.filter(q => q.type === 'short-answer');
+
+      const grid = document.getElementById('score-grid');
+      grid.innerHTML = `
+        <div class="score-stat">
+          <div class="stat-value">${correct}/${mcQs.length}</div>
+          <div class="stat-label">MC Correct</div>
+        </div>
+        <div class="score-stat">
+          <div class="stat-value">${pct}%</div>
+          <div class="stat-label">MC Score</div>
+        </div>
+        <div class="score-stat">
+          <div class="stat-value">${saQs.length}</div>
+          <div class="stat-label">Short Answers</div>
+        </div>
+        <div class="score-stat">
+          <div class="stat-value">${questions.length}</div>
+          <div class="stat-label">Total Questions</div>
+        </div>`;
+
+      document.getElementById('score-summary').classList.add('visible');
+      document.getElementById('score-summary').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // ── Filters ──────────────────────────────────────────────────
+    function applyFilters() {
+      const type = document.getElementById('filter-type').value;
+      const diff = document.getElementById('filter-difficulty').value;
+      const lect = document.getElementById('filter-lecture').value;
+
+      document.querySelectorAll('.question-card').forEach(card => {
+        const show =
+          (type === 'all' || card.dataset.type === type) &&
+          (diff === 'all' || card.dataset.difficulty === diff) &&
+          (lect === 'all' || card.dataset.lecture === lect);
+        card.style.display = show ? '' : 'none';
+      });
+    }
+
+    // ── Utility ──────────────────────────────────────────────────
+    function escHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+  </script>
+</body>
+</html>
