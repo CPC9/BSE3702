@@ -1,29 +1,29 @@
-/* Warm Ivory Theme */
-/* Warm cream with gold accents — textbook feel for daytime study */
+/* Midnight Blue Theme */
+/* Deep navy with electric blue accents — sleek night-study feel */
 
 :root {
   /* Colors */
-  --bg: #faf6f0;
-  --bg-card: #ffffff;
-  --bg-sub: #f5f0e8;
-  --bg-deep: #ede5d8;
-  --border: rgba(200, 150, 62, 0.2);
-  --border-hi: rgba(200, 150, 62, 0.4);
-  --text: #2c2416;
-  --text-mute: #6b5d4d;
-  --text-dim: #9a8b7a;
-  --accent: #c8963e;
-  --accent-hi: #d4a84f;
-  --white: #1a1408;
-  --formula-bg: #f5f0e8;
-  --formula-border: rgba(200, 150, 62, 0.2);
-  --correct: #2e7d32;
-  --correct-bg: rgba(46, 125, 50, 0.1);
-  --incorrect: #c62828;
-  --incorrect-bg: rgba(198, 40, 40, 0.1);
+  --bg: #0d1b2a;
+  --bg-card: #1a2744;
+  --bg-sub: #162035;
+  --bg-deep: #0a1520;
+  --border: rgba(99, 179, 237, 0.15);
+  --border-hi: rgba(99, 179, 237, 0.35);
+  --text: #e2e8f0;
+  --text-mute: #94a3b8;
+  --text-dim: #64748b;
+  --accent: #4299e1;
+  --accent-hi: #63b3ed;
+  --white: #f0f6ff;
+  --formula-bg: #162035;
+  --formula-border: rgba(99, 179, 237, 0.2);
+  --correct: #48bb78;
+  --correct-bg: rgba(72, 187, 120, 0.12);
+  --incorrect: #fc8181;
+  --incorrect-bg: rgba(252, 129, 129, 0.12);
 
   /* Typography */
-  --font-primary: 'Georgia', 'Cambria', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: 'SF Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace;
 
   /* Layout */
